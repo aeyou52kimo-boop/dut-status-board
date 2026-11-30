@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DUT 狀態看板</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="title">DUT 狀態看板</div>
+    <div class="sub"><span id="updated">載入中…</span> <span id="savestat" class="savestat"></span></div>
+  </div>
+  <div class="actions">
+    <button id="btnRefresh" class="ghost" title="重新整理">⟳</button>
+    <button id="btnEdit" class="pri">編輯模式</button>
+  </div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-tab="overview" class="on">總覽</button>
+  <button data-tab="lines">線體</button>
+  <button data-tab="timeline">FAIL 時間表</button>
+  <button data-tab="manage">管理</button>
+</nav>
+<main>
+  <div id="err" class="err" hidden></div>
+  <section id="tab-overview"></section>
+  <section id="tab-lines" hidden></section>
+  <section id="tab-timeline" hidden></section>
+  <section id="tab-manage" hidden></section>
+</main>
+<div id="modal" class="modal" hidden><div class="sheet" id="sheet"></div></div>
+<div id="toast" class="toast" hidden></div>
+<script src="xlsx.full.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
