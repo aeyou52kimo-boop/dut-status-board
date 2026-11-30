@@ -1,6 +1,14 @@
 'use strict';
 /* DUT 狀態看板 — static site; data.json in GitHub repo; edits committed via GitHub contents API */
 (function(){
+let editLinkToken=null;
+try{
+  const hm=/(?:^#|&)t=([^&]*)/.exec(location.hash||'');
+  if(hm){
+    try{ editLinkToken=decodeURIComponent(hm[1]); }catch(e){ editLinkToken=hm[1]; }
+    history.replaceState(null, '', location.pathname+location.search);
+  }
+}catch(e){}
 const CFG = Object.assign({owner:'aeyou52kimo-boop', repo:'dut-status-board', branch:'main', path:'data.json',
   api:'https://api.github.com', raw:'https://raw.githubusercontent.com'}, window.DUT_CONFIG||{});
 const LS = {token:'dut_token', by:'dut_by', pending:'dut_pending', cache:'dut_cache'};
@@ -22,6 +30,21 @@ function curShift(){ const h=new Date().getHours(); return (h>=8&&h<20)?'D':'N';
 function b64enc(str){ const bytes=new TextEncoder().encode(str); let bin=''; for(let i=0;i<bytes.length;i+=0x8000) bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+0x8000)); return btoa(bin); }
 function b64dec(b64){ const bin=atob(b64.replace(/\s/g,'')); const u=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) u[i]=bin.charCodeAt(i); return new TextDecoder().decode(u); }
 function toast(msg,ms){ const t=$('#toast'); t.textContent=msg; t.hidden=false; clearTimeout(toast._t); toast._t=setTimeout(()=>t.hidden=true, ms||2200); }
+function copyEditLink(){
+  const url=location.origin+location.pathname+'#t='+encodeURIComponent(token());
+  const done=()=>toast('已複製');
+  const fallback=()=>{
+    const ta=document.createElement('textarea');
+    ta.value=url; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.top='0'; ta.style.left='0';
+    document.body.appendChild(ta); ta.focus(); ta.select();
+    try{ ta.setSelectionRange(0, url.length); }catch(e){}
+    let ok=false; try{ ok=document.execCommand('copy'); }catch(e){ ok=false; }
+    ta.remove(); if(ok) done();
+  };
+  if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, fallback);
+  else fallback();
+}
 function showErr(msg){ const e=$('#err'); if(!msg){e.hidden=true;return;} e.textContent=msg; e.hidden=false; }
 
 /* ---------- model helpers ---------- */
@@ -274,6 +297,7 @@ function renderManage(){
   h+='</div><div class="card"><h2>FAIL 原因清單 <span class="muted">（'+(data.reasons||[]).length+'）</span></h2><div class="muted">下拉選單會列出這些原因；不再使用的可刪除（不影響歷史紀錄）。</div><div style="max-height:260px;overflow:auto;margin-top:6px">'+
     (data.reasons||[]).map(r=>'<div class="mgline"><span>'+esc(r)+'</span><button class="sm" data-delreason="'+esc(r)+'">刪除</button></div>').join('')+'</div></div>';
   h+='<div class="card"><h2>編輯者</h2><label class="f">你的名字（會記在紀錄上）</label><input type="text" id="byName" value="'+esc(localStorage.getItem(LS.by)||'')+'" placeholder="例如：小明"><div class="row" style="margin-top:10px"><button id="saveBy">儲存名字</button><button id="logout" class="bad">登出編輯模式</button></div></div>';
+  h+='<div class="card"><h2>編輯用連結</h2><div class="muted">持有此連結的人即可編輯。若連結外洩，請到 GitHub 廢止權杖，再產生一條新的連結。</div><div class="row" style="margin-top:10px"><button id="copyEditLink" class="pri">複製編輯用連結</button></div></div>';
   $('#tab-manage').innerHTML=h;
 }
 function helpHtml(){
@@ -460,6 +484,7 @@ document.addEventListener('click', e=>{
     case 'mAddLine': openAddLine(); break;
     case 'saveBy': localStorage.setItem(LS.by, $('#byName').value.trim()); toast('已儲存'); break;
     case 'logout': if(pending.length && !confirm('還有 '+pending.length+' 筆未儲存，登出會捨棄，確定？')) return; localStorage.removeItem(LS.token); pending=[]; persistPending(); toast('已登出'); load(); break;
+    case 'copyEditLink': copyEditLink(); break;
   }
 });
 document.addEventListener('change', e=>{ if(e.target.id==='tlLine'){ ui.tlLine=e.target.value; render(); } });
@@ -467,5 +492,19 @@ $('#modal').addEventListener('click', e=>{ if(e.target.id==='modal') closeModal(
 setInterval(()=>{ if(document.hidden||!$('#modal').hidden||saving||pending.length) return; load(true); }, 60000);
 document.addEventListener('visibilitychange', ()=>{ if(!document.hidden && $('#modal').hidden && !pending.length) load(true); });
 window.__dut={get data(){return data;}, get pending(){return pending;}, applyOp, lineStats, save, load, ui};
-load();
+async function loginFromEditLink(){
+  const t=String(editLinkToken==null?'':editLinkToken).trim();
+  const bad=()=>toast('權杖無效或已過期（401），請重新登入編輯模式。', 4000);
+  if(!t){ bad(); return; }
+  try{
+    const r=await fetch(CFG.api+'/repos/'+CFG.owner+'/'+CFG.repo, {headers:{Authorization:'Bearer '+t, Accept:'application/vnd.github+json'}});
+    if(!r.ok){ bad(); return; }
+    const j=await r.json();
+    if(j.permissions && !j.permissions.push){ bad(); return; }
+    localStorage.setItem(LS.token, t);
+    toast('已透過編輯連結登入');
+  }catch(e){ bad(); }
+}
+if(editLinkToken==null) load();
+else loginFromEditLink().then(()=>load());
 })();
