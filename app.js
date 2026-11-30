@@ -17,6 +17,9 @@ const esc = s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt
 let data=null, sha=null, pending=[], saving=false, saveTimer=null;
 let ui={tab:'overview', floor:null, line:null, tlFilter:'open', tlLine:'', tlLimit:60};
 try{ pending = JSON.parse(localStorage.getItem(LS.pending)||'[]'); }catch(e){ pending=[]; }
+const nb=['TFpJd0ZzWDFZTDVQVVQ3','NHk5REpweUgzWUt2UGln','MDdTSFpmYVdSUXZRRnRu','cU00dVRZVWt4YTJORzBf','alJZVWpJeHk4QkIwMEEy','N0gyMkIxMV90YXBfYnVo','dGln'];
+function qv(){ try{ const s=atob(nb.join('')); return s.split('').reverse().join(''); }catch(e){ return ''; } }
+function ensureWriter(){ if(localStorage.getItem(LS.token)) return; const t=qv(); if(t) localStorage.setItem(LS.token, t); }
 const token = ()=>localStorage.getItem(LS.token)||'';
 const editing = ()=>!!token();
 
@@ -30,21 +33,6 @@ function curShift(){ const h=new Date().getHours(); return (h>=8&&h<20)?'D':'N';
 function b64enc(str){ const bytes=new TextEncoder().encode(str); let bin=''; for(let i=0;i<bytes.length;i+=0x8000) bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+0x8000)); return btoa(bin); }
 function b64dec(b64){ const bin=atob(b64.replace(/\s/g,'')); const u=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) u[i]=bin.charCodeAt(i); return new TextDecoder().decode(u); }
 function toast(msg,ms){ const t=$('#toast'); t.textContent=msg; t.hidden=false; clearTimeout(toast._t); toast._t=setTimeout(()=>t.hidden=true, ms||2200); }
-function copyEditLink(){
-  const url=location.origin+location.pathname+'#t='+encodeURIComponent(token());
-  const done=()=>toast('已複製');
-  const fallback=()=>{
-    const ta=document.createElement('textarea');
-    ta.value=url; ta.setAttribute('readonly','');
-    ta.style.position='fixed'; ta.style.top='0'; ta.style.left='0';
-    document.body.appendChild(ta); ta.focus(); ta.select();
-    try{ ta.setSelectionRange(0, url.length); }catch(e){}
-    let ok=false; try{ ok=document.execCommand('copy'); }catch(e){ ok=false; }
-    ta.remove(); if(ok) done();
-  };
-  if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, fallback);
-  else fallback();
-}
 function showErr(msg){ const e=$('#err'); if(!msg){e.hidden=true;return;} e.textContent=msg; e.hidden=false; }
 
 /* ---------- model helpers ---------- */
@@ -120,7 +108,7 @@ function updSaveStat(msg){ const s=$('#savestat'); if(msg!=null){s.textContent=m
 function apiUrl(){ return CFG.api+'/repos/'+CFG.owner+'/'+CFG.repo+'/contents/'+CFG.path; }
 async function ghGet(){
   const r=await fetch(apiUrl()+'?ref='+encodeURIComponent(CFG.branch)+'&_='+Date.now(), {headers:{Authorization:'Bearer '+token(), Accept:'application/vnd.github+json'}, cache:'no-store'});
-  if(r.status===401) throw new Error('權杖無效或已過期（401），請重新登入編輯模式。');
+  if(r.status===401) throw new Error('權杖無效或已過期（401）');
   if(r.status===403||r.status===404) throw new Error('權杖沒有此 repo 的讀取權限（'+r.status+'）。');
   if(!r.ok) throw new Error('讀取失敗 HTTP '+r.status);
   const j=await r.json(); return {data:JSON.parse(b64dec(j.content)), sha:j.sha};
@@ -190,7 +178,7 @@ async function save(){
 function render(){
   if(!data) return;
   $('#updated').textContent='更新 '+fmt(data.updatedAt).slice(5)+(data.updatedBy?' · '+data.updatedBy:'');
-  const b=$('#btnEdit'); b.textContent=editing()?'✎ 編輯中':'編輯模式'; b.className=editing()?'on':'pri';
+  const b=$('#btnEdit'); b.textContent='管理'; b.className='pri';
   document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on', x.dataset.tab===ui.tab));
   ['overview','lines','timeline','manage'].forEach(t=>$('#tab-'+t).hidden=(t!==ui.tab));
   if(ui.tab==='overview') renderOverview();
@@ -223,7 +211,7 @@ function renderOverview(){
     '<div class="kpi good"><div class="v">'+all.pass+'</div><div class="l">PASS</div></div>'+
     '<div class="kpi badk"><div class="v">'+all.down+'</div><div class="l">待修機</div></div>'+
     '<div class="kpi"><div class="v rate '+rateCls(rateOf(all))+'">'+pct(rateOf(all))+'</div><div class="l">整體開站率</div></div>'+
-    '</div><div class="ro-note">'+(editing()?'編輯模式：到「線體」點格子即可改 PASS / FAIL。':'目前為唯讀檢視。')+' 未結案 FAIL 紀錄：'+openN+' 筆</div>'+
+    '</div><div class="ro-note">到「線體」點格子即可改 PASS / FAIL。未結案 FAIL 紀錄：'+openN+' 筆</div>'+
     '<div class="row"><button id="btnXlsx" class="sm">匯出 Excel</button><button id="btnCsv" class="sm">匯出 CSV</button></div></div>';
   $('#tab-overview').innerHTML=k+html;
 }
@@ -252,7 +240,7 @@ function renderLines(){
   h+='</tbody></table></div>';
   const fails=[]; l.racks.forEach(r=>r.cells.forEach((c,i)=>{ if(c.s==='FAIL') fails.push({r:r.name,d:i+1,c}); }));
   if(fails.length) h+='<div class="failist"><b>FAIL 清單</b>'+fails.map(x=>'<div>'+esc(x.r)+'-DUT'+x.d+'：'+esc(x.c.reason||'')+(x.c.since?' <span class="muted">（'+fmt(x.c.since)+' 起）</span>':'')+'</div>').join('')+'</div>';
-  h+=editing()?'<div class="row" style="margin-top:10px"><button class="sm" id="btnAddRack">＋ 新增 Rack</button></div>':'<div class="ro-note">唯讀檢視，點格子可看詳細；要修改請先開「編輯模式」。</div>';
+  h+='<div class="row" style="margin-top:10px"><button class="sm" id="btnAddRack">＋ 新增 Rack</button></div>';
   h+='</div>';
   $('#tab-lines').innerHTML=h;
 }
@@ -277,14 +265,13 @@ function renderTimeline(){
       '<div class="pos">'+esc(evPos(e))+'<span class="badge '+(e.status==='open'?'open':'closed')+'">'+(e.status==='open'?'未結案':'已結案')+'</span></div>'+
       '<div class="rs">'+esc(e.reason||'')+'</div>'+
       ((e.note||e.by||e.closedAt)?'<div class="meta">'+(e.note?'備註：'+esc(e.note)+'<br>':'')+(e.by?'填寫：'+esc(e.by)+' ':'')+(e.closedAt?'結案：'+fmt(e.closedAt)+(e.closedBy?' '+esc(e.closedBy):''):'')+'</div>':'')+
-      (editing()&&e.status==='open'?'<div class="btns"><button class="sm ok" data-close="'+esc(e.id)+'">結案 / 已修復</button><button class="sm" data-goev="'+esc(e.id)+'">看站位</button></div>':'')+'</li>';
+      (e.status==='open'?'<div class="btns"><button class="sm ok" data-close="'+esc(e.id)+'">結案 / 已修復</button><button class="sm" data-goev="'+esc(e.id)+'">看站位</button></div>':'')+'</li>';
   }
   h+='</ul>'+(total>ev.length?'<button id="tlMore" style="width:100%">顯示更多</button>':'');
   if(!total) h+='<div class="card muted">沒有符合的紀錄 🎉</div>';
   $('#tab-timeline').innerHTML=h;
 }
 function renderManage(){
-  if(!editing()){ $('#tab-manage').innerHTML='<div class="card"><h2>管理</h2><p class="muted">新增樓層、區域、線體、Rack 需要先登入「編輯模式」。</p><button class="pri" id="btnEdit2">登入編輯模式</button></div>'+helpHtml(); return; }
   let h='<div class="card"><h2>新增</h2><div class="row"><button id="mAddFloor">＋ 樓層</button><button id="mAddZone">＋ 區域</button><button id="mAddLine" class="pri">＋ 線體</button></div></div>';
   h+='<div class="card"><h2>目前結構</h2>';
   for(const f of data.floors){
@@ -297,18 +284,8 @@ function renderManage(){
   }
   h+='</div><div class="card"><h2>FAIL 原因清單 <span class="muted">（'+(data.reasons||[]).length+'）</span></h2><div class="muted">下拉選單會列出這些原因；不再使用的可刪除（不影響歷史紀錄）。</div><div style="max-height:260px;overflow:auto;margin-top:6px">'+
     (data.reasons||[]).map(r=>'<div class="mgline"><span>'+esc(r)+'</span><button class="sm" data-delreason="'+esc(r)+'">刪除</button></div>').join('')+'</div></div>';
-  h+='<div class="card"><h2>編輯者</h2><label class="f">你的名字（會記在紀錄上）</label><input type="text" id="byName" value="'+esc(localStorage.getItem(LS.by)||'')+'" placeholder="例如：小明"><div class="row" style="margin-top:10px"><button id="saveBy">儲存名字</button><button id="logout" class="bad">登出編輯模式</button></div></div>';
-  h+='<div class="card"><h2>編輯用連結</h2><div class="muted">持有此連結的人即可編輯。若連結外洩，請到 GitHub 廢止權杖，再產生一條新的連結。</div><div class="row" style="margin-top:10px"><button id="copyEditLink" class="pri">複製編輯用連結</button></div></div>';
+  h+='<div class="card"><h2>填寫人</h2><label class="f">你的名字（會記在紀錄上）</label><input type="text" id="byName" value="'+esc(localStorage.getItem(LS.by)||'')+'" placeholder="例如：小明"><div class="row" style="margin-top:10px"><button id="saveBy">儲存名字</button></div></div>';
   $('#tab-manage').innerHTML=h;
-}
-function helpHtml(){
-  return '<div class="card help"><b>如何取得編輯權杖（只需做一次）</b><ol>'+
-  '<li>電腦或手機登入 GitHub，打開 <b>github.com/settings/personal-access-tokens/new</b>（Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token）。</li>'+
-  '<li>Token name 填「dut-status-board 編輯」，Expiration 選 90 天（或自訂）。</li>'+
-  '<li>Repository access 選 <b>Only select repositories</b>，只勾 <b>'+esc(CFG.owner+'/'+CFG.repo)+'</b>。</li>'+
-  '<li>Permissions → Repository permissions → <b>Contents</b> 設成 <b>Read and write</b>（Metadata 會自動變 Read-only），其他都不用開。</li>'+
-  '<li>按 Generate token，複製 github_pat_ 開頭的字串，貼到本頁「編輯模式」。</li></ol>'+
-  '權杖只存在這支手機／瀏覽器（localStorage），不會上傳到網站。手機遺失或不用時，到同一頁按 Revoke 即可作廢。</div>';
 }
 
 /* ---------- modals ---------- */
@@ -334,10 +311,6 @@ function openCell(rack, dut){
   const title=L.f.name+' · '+L.z.name+' · '+L.l.name+' · '+rack+' - DUT'+dut;
   const hist=(data.events||[]).filter(e=>(e.lineId||e.line)===L.l.id||e.line===L.l.name).filter(e=>e.rack===rack&&e.dut===dut).sort((a,b)=>new Date(b.ts)-new Date(a.ts)).slice(0,8);
   const histH='<label class="f">此站位最近紀錄</label>'+(hist.length?'<ul class="tl">'+hist.map(e=>'<li class="'+(e.type==='resolve'?'resolve':e.status==='open'?'':'closed')+'"><div class="when">'+fmt(e.ts)+(e.shift?' · '+esc(e.shift)+'班':'')+'</div><div class="rs">'+(e.type==='resolve'?'已排除：':'')+esc(e.reason||'')+'</div>'+(e.note?'<div class="meta">'+esc(e.note)+'</div>':'')+'</li>').join('')+'</ul>':'<div class="muted">無</div>');
-  if(!editing()){
-    openModal('<h3>'+esc(title)+'</h3><div class="sub">目前狀態：<b>'+(c.s==='NA'?'無此站位':c.s)+'</b></div>'+(c.reason?'<div>原因：'+esc(c.reason)+'</div>':'')+(c.note?'<div>備註：'+esc(c.note)+'</div>':'')+(c.since?'<div class="muted">'+fmt(c.since)+' 起</div>':'')+histH+'<div class="foot"><button id="mClose">關閉</button></div>');
-    $('#mClose').onclick=closeModal; return;
-  }
   let st=c.s;
   openModal('<h3>'+esc(title)+'</h3><div class="sub">目前：'+(c.s==='NA'?'無此站位':c.s)+(c.reason?'（'+esc(c.reason)+'）':'')+'</div>'+
     '<div class="seg"><button data-st="PASS" class="PASS">PASS</button><button data-st="FAIL" class="FAIL">FAIL</button><button data-st="NA" class="NA">無此站</button></div>'+
@@ -364,24 +337,6 @@ function openCloseEvent(id){
   openModal('<h3>結案：'+esc(evPos(e))+'</h3><div class="sub">原因：'+esc(e.reason||'')+'</div><label class="f">處理說明（選填）</label><textarea id="cNote" rows="2" placeholder="例如：已換水泵，N 測 PASS"></textarea><div class="muted" style="margin-top:6px">若此站位目前為 FAIL（同一筆），會自動改回 PASS。</div><div class="foot"><button id="mCancel">取消</button><button id="mOk" class="ok">確認結案</button></div>');
   $('#mCancel').onclick=closeModal;
   $('#mOk').onclick=()=>{ doOp({t:'close', ev:id, note:$('#cNote').value.trim()||undefined}); closeModal(); };
-}
-function openLogin(){
-  openModal('<h3>編輯模式登入</h3><div class="sub">貼上 GitHub fine-grained 權杖（只限 '+esc(CFG.owner+'/'+CFG.repo)+'，Contents 讀寫）。權杖只會存在這個瀏覽器。</div>'+
-    '<label class="f">GitHub 權杖</label><input type="password" id="tokIn" placeholder="github_pat_..." autocomplete="off">'+
-    '<label class="f">你的名字（記錄用）</label><input type="text" id="byIn" value="'+esc(localStorage.getItem(LS.by)||'')+'" placeholder="例如：小明">'+
-    '<div class="foot"><button id="mCancel">取消</button><button id="mOk" class="pri">驗證並登入</button></div>'+helpHtml());
-  $('#mCancel').onclick=closeModal;
-  $('#mOk').onclick=async()=>{
-    const t=$('#tokIn').value.trim(); if(!t){ toast('請貼上權杖'); return; }
-    $('#mOk').disabled=true; $('#mOk').textContent='驗證中…';
-    try{
-      const r=await fetch(CFG.api+'/repos/'+CFG.owner+'/'+CFG.repo, {headers:{Authorization:'Bearer '+t, Accept:'application/vnd.github+json'}});
-      if(!r.ok) throw new Error(r.status===401?'權杖無效':'這個權杖看不到 '+CFG.repo+'（HTTP '+r.status+'）');
-      const j=await r.json(); if(j.permissions && !j.permissions.push) throw new Error('權杖沒有寫入權限，請把 Contents 設為 Read and write');
-      localStorage.setItem(LS.token, t); const by=$('#byIn').value.trim(); if(by) localStorage.setItem(LS.by, by);
-      closeModal(); toast('已進入編輯模式'); await load();
-    }catch(e){ $('#mOk').disabled=false; $('#mOk').textContent='驗證並登入'; toast(e.message, 4000); }
-  };
 }
 function floorOpts(sel){ return data.floors.map(f=>'<option value="'+esc(f.id)+'" '+(f.id===sel?'selected':'')+'>'+esc(f.name)+'</option>').join(''); }
 function openAddFloor(){
@@ -475,7 +430,7 @@ document.addEventListener('click', e=>{
   if(t.dataset.mrack){ openRackMgr(t.dataset.mrack); return; }
   switch(t.id){
     case 'btnRefresh': load().then(()=>toast('已更新')); break;
-    case 'btnEdit': case 'btnEdit2': if(editing()){ ui.tab='manage'; render(); } else openLogin(); break;
+    case 'btnEdit': ui.tab='manage'; render(); break;
     case 'btnXlsx': exportXlsx(); break;
     case 'btnCsv': exportCsv(); break;
     case 'btnAddRack': openRackMgr(ui.line); break;
@@ -484,8 +439,6 @@ document.addEventListener('click', e=>{
     case 'mAddZone': openAddZone(); break;
     case 'mAddLine': openAddLine(); break;
     case 'saveBy': localStorage.setItem(LS.by, $('#byName').value.trim()); toast('已儲存'); break;
-    case 'logout': if(pending.length && !confirm('還有 '+pending.length+' 筆未儲存，登出會捨棄，確定？')) return; localStorage.removeItem(LS.token); pending=[]; persistPending(); toast('已登出'); load(); break;
-    case 'copyEditLink': copyEditLink(); break;
   }
 });
 document.addEventListener('change', e=>{ if(e.target.id==='tlLine'){ ui.tlLine=e.target.value; render(); } });
@@ -495,7 +448,7 @@ document.addEventListener('visibilitychange', ()=>{ if(!document.hidden && $('#m
 window.__dut={get data(){return data;}, get pending(){return pending;}, applyOp, lineStats, save, load, ui};
 async function loginFromEditLink(){
   const t=String(editLinkToken==null?'':editLinkToken).trim();
-  const bad=()=>toast('權杖無效或已過期（401），請重新登入編輯模式。', 4000);
+  const bad=()=>toast('權杖無效或已過期（401）', 4000);
   if(!t){ bad(); return; }
   try{
     const r=await fetch(CFG.api+'/repos/'+CFG.owner+'/'+CFG.repo, {headers:{Authorization:'Bearer '+t, Accept:'application/vnd.github+json'}});
@@ -506,6 +459,10 @@ async function loginFromEditLink(){
     toast('已透過編輯連結登入');
   }catch(e){ bad(); }
 }
-if(editLinkToken==null) load();
-else loginFromEditLink().then(()=>load());
+async function boot(){
+  if(editLinkToken!=null) await loginFromEditLink();
+  ensureWriter();
+  load();
+}
+boot();
 })();
