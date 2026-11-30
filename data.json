@@ -1,5552 +1,5551 @@
 {
-"schema": 1,
-"updatedAt": "2026-11-30T11:48:00+08:00",
-"updatedBy": "Excel 匯入",
-"floors": [
-{
-"id": "3F",
-"name": "3F",
-"zones": [
-{
-"id": "Zone3-1",
-"name": "Zone3-1",
-"lines": [
-{
-"id": "W5",
-"name": "W5",
-"duts": 8,
-"racks": [
-{
-"name": "R2",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R3",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R4",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R5",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R6",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R7",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R8",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R9",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R10",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R11",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R12",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R13",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R14",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R15",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R16",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R17",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R18",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-}
-]
-},
-{
-"id": "W6",
-"name": "W6",
-"duts": 8,
-"racks": [
-{
-"name": "R1",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R2",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R3",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R4",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "XL100/temp(已換過thermal 水泵)",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x1"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R5",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R6",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R7",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "待換cmdk",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x2"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R8",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R9",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R10",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R11",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "temp/已換過thermal,水泵",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x3"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R12",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R13",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R14",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R15",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R16",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R17",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-}
-]
-},
-{
-"id": "W7",
-"name": "W7",
-"duts": 8,
-"racks": [
-{
-"name": "R4",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R6",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R7",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R8",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R9",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R10",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R11",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R12",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R13",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R14",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R15",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R16",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R17",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R18",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-}
-]
-},
-{
-"id": "W8",
-"name": "W8",
-"duts": 8,
-"racks": [
-{
-"name": "R1",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R2",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R3",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "水泵",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x4"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R4",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R5",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R6",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R7",
-"cells": [
-{
-"s": "FAIL",
-"reason": "下thermal pad",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x5"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R8",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R9",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R10",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R11",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R12",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R13",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R14",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R15",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R16",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R18",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "水泵",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x6"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-}
-]
-}
-]
-},
-{
-"id": "Zone3-3",
-"name": "Zone3-3",
-"lines": [
-{
-"id": "W3",
-"name": "W3",
-"duts": 8,
-"racks": [
-{
-"name": "R1",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R3",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R4",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "已查thermal pad流量 待N",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x7"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R5",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R6",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "流量異常/阻塞",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x8"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "流量異常/阻塞",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x9"
-}
-]
-},
-{
-"name": "R7",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R8",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R9",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "待換水泵",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x10"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R10",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R11",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R12",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "已查thermal pad流量 待N",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x11"
-},
-{
-"s": "FAIL",
-"reason": "已查thermal pad流量 待N",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x12"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R13",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R14",
-"cells": [
-{
-"s": "FAIL",
-"reason": "已查thermal pad流量 待N",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x13"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R15",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R16",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "待換水泵",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x14"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "待換水泵",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x15"
-},
-{
-"s": "FAIL",
-"reason": "待換水泵",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x16"
-}
-]
-},
-{
-"name": "R17",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "已查thermal pad流量 待N",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x17"
-},
-{
-"s": "PASS",
-"note": "右上物料感知器故障",
-"xlNote": "PASS(右上物料感知器故障)"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R18",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-}
-]
-},
-{
-"id": "W4",
-"name": "W4",
-"duts": 8,
-"racks": [
-{
-"name": "R1",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS",
-"note": "頻發載板到位輕觸開關異常",
-"xlNote": "PASS頻發載板到位輕觸開關異常"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R2",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R3",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS",
-"note": "頻發載板到位輕觸開關異常",
-"xlNote": "PASS頻發載板到位輕觸開關異常"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R4",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R5",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R6",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R7",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "N測結果:XNA",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x18"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R8",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R9",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "MAC",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x19"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R10",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R11",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R12",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "待換水泵",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x20"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R13",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R14",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-},
-{
-"name": "R15",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS",
-"note": "治具100%升起速度異常，每次移動0.13mm，負極限",
-"xlNote": "PASS (治具100%升起速度異常，每次移動0.13mm，負極限)"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "FAIL",
-"reason": "x86 ping fail已換x86,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
-"since": "2026-11-30T11:48:00+08:00",
-"ev": "x21"
-}
-]
-},
-{
-"name": "R16",
-"cells": [
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-},
-{
-"s": "PASS"
-}
-]
-}
-]
-}
-]
-}
-]
-}
-],
-"reasons": [
-"cmdk待更換",
-"壓合異常，待Bojay換料",
-"temp",
-"XL100待確認排除",
-"已查thermal pad流量 待N",
-"待換水泵",
-"待換thermal pad(受損)",
-"HBMS",
-"漏夜警報",
-"TEMP",
-"thermal pad已做感壓紙SG OK",
-"thermal pad待更換驗證",
-"切手動 bojay 10/9要維修",
-"ACC",
-"氣壓缸問題",
-"JIG01待確認排除",
-"治具下壓警報",
-"OS fail",
-"BOJOY交接先關閉站位待換電機",
-"MlaCardThermalStress Fail.(Temp)",
-"CMDK待換,測溫MUX掛掉",
-"Bojoy待換水泵",
-"治具內物料感知器異常",
-"待換cmdk",
-"cp flow senser異常待廠商",
-"SYS待確認排除",
-"出料氣缸作動異常(不順)待Bojoy",
-"HBM03",
-"溫度傳感器",
-"PE mobax 驗證中",
-"流量警報",
-"X86",
-"XL100",
-"acc_setup_check time out",
-"barcode待更換",
-"氣缸伸出異常,無法開櫃檢查(LOCK)",
-"I/O異常無法啟動待BOJOY CHECK",
-"治具面板資訊消失,待8-3 RUN OVER 初始化治具(09:00)",
-"水泵",
-"流量異常/阻塞",
-"TempVR",
-"汽缸伸出傳感器異常",
-"汽缸伸出異常",
-"因為8-7 220V已拔怕送電危險一起關閉BK,這站正常的",
-"cmdk待更換,U48~u55測溫IC掛掉",
-"Bojoy治具夾層3右2  AC220V to PSU無電壓",
-"待換thermal pad(超溫復現)",
-"Bojoy治具在席感知器掛掉,待換",
-"下壓動作異常",
-"治具異常,待Bojoy",
-"Bojoy治具夾層4左1  AC220V to PSU無電壓",
-"因為8-4 220V已拔怕送電危險一起關閉BK,這站正常的",
-"下銅板泡棉bojoy完全沒set",
-"1 cable 220v to psu no power wait bojoy",
-"上CP真實超溫,感壓紙SG OK,請BOJOY確認內循環是否阻塞",
-"感壓紙測試ng(太淡)",
-"待換THERMAL PAD",
-"治具內在席senser掛掉待bojoy更換",
-"待bojoy處理下托盤彈簧",
-"DF01待確認排除",
-"L100",
-"eth",
-"流量異常",
-"電機負極限異常",
-"SYS",
-"壓合警報異常",
-"L100待確認排除",
-"治具流量計警報",
-"治具漏液警報",
-"下壓動作異常，不會下壓",
-"治具漏電",
-"網路線NG",
-"線破皮",
-"出料拾取料失敗，夾爪還未夾就破真空",
-"治具內物料感知器異常，連燈都沒亮。",
-"temp fail",
-"軸壓力傳感器異常，無法消除",
-"待bojay 10/28修",
-"入料CCD檢測異常，用dummy跑校正無效",
-"待18-3測試結束換此站轉卡",
-"LOAD CELL 壓力異常待BOJOY CHECK",
-"XL100/temp(已換過thermal 水泵)",
-"temp/已換過thermal,水泵",
-"下thermal pad",
-"N測結果:XNA",
-"MAC",
-"x86 ping fail已換x86,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,"
-],
-"events": [
-{
-"id": "x1",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R4",
-"dut": 5,
-"reason": "XL100/temp(已換過thermal 水泵)",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x2",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R7",
-"dut": 7,
-"reason": "待換cmdk",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x3",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R11",
-"dut": 2,
-"reason": "temp/已換過thermal,水泵",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x4",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R3",
-"dut": 6,
-"reason": "水泵",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x5",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R7",
-"dut": 1,
-"reason": "下thermal pad",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x6",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R18",
-"dut": 5,
-"reason": "水泵",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x7",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R4",
-"dut": 6,
-"reason": "已查thermal pad流量 待N",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x8",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R6",
-"dut": 4,
-"reason": "流量異常/阻塞",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x9",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R6",
-"dut": 8,
-"reason": "流量異常/阻塞",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x10",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R9",
-"dut": 5,
-"reason": "待換水泵",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x11",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R12",
-"dut": 5,
-"reason": "已查thermal pad流量 待N",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x12",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R12",
-"dut": 6,
-"reason": "已查thermal pad流量 待N",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x13",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R14",
-"dut": 1,
-"reason": "已查thermal pad流量 待N",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x14",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R16",
-"dut": 4,
-"reason": "待換水泵",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x15",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R16",
-"dut": 7,
-"reason": "待換水泵",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x16",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R16",
-"dut": 8,
-"reason": "待換水泵",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x17",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W3",
-"rack": "R17",
-"dut": 4,
-"reason": "已查thermal pad流量 待N",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x18",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W4",
-"rack": "R7",
-"dut": 4,
-"reason": "N測結果:XNA",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x19",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W4",
-"rack": "R9",
-"dut": 2,
-"reason": "MAC",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x20",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W4",
-"rack": "R12",
-"dut": 2,
-"reason": "待換水泵",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "x21",
-"type": "fail",
-"ts": "2026-11-30T11:48:00+08:00",
-"floor": "3F",
-"zone": "Zone3-3",
-"line": "W4",
-"rack": "R15",
-"dut": 8,
-"reason": "x86 ping fail已換x86,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
-"status": "open",
-"src": "Excel 目前狀態"
-},
-{
-"id": "h148",
-"type": "fail",
-"ts": "2026-11-14T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R17",
-"dut": 8,
-"reason": "LOAD CELL 壓力異常待BOJOY CHECK",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h149",
-"type": "fail",
-"ts": "2026-11-14T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R14",
-"dut": 2,
-"reason": "I/O異常無法啟動待BOJOY CHECK",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h150",
-"type": "fail",
-"ts": "2026-11-14T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R14",
-"dut": 6,
-"reason": "I/O異常無法啟動待BOJOY CHECK",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h151",
-"type": "fail",
-"ts": "2026-11-14T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R8",
-"dut": 2,
-"reason": "BOJOY交接先關閉站位待換電機",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h152",
-"type": "fail",
-"ts": "2026-11-14T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R6",
-"dut": 1,
-"reason": "BOJOY交接先關閉站位待換電機",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h153",
-"type": "fail",
-"ts": "2026-11-14T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R16",
-"dut": 1,
-"reason": "BOJOY交接先關閉站位待換電機",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h154",
-"type": "fail",
-"ts": "2026-11-14T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R8",
-"dut": 3,
-"reason": "治具面板資訊消失,待8-3 RUN OVER 初始化治具(09:00)",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h155",
-"type": "fail",
-"ts": "2026-11-14T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R8",
-"dut": 7,
-"reason": "治具面板資訊消失,待8-3 RUN OVER 初始化治具(09:00)",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h147",
-"type": "fail",
-"ts": "2026-11-02T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R18",
-"dut": 7,
-"reason": "待18-3測試結束換此站轉卡",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h145",
-"type": "fail",
-"ts": "2026-11-01T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R16",
-"dut": 3,
-"reason": "氣缸伸出異常,無法開櫃檢查(LOCK)",
-"shift": "N",
-"note": "11/2找出原因為氣閥被關掉",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h146",
-"type": "fail",
-"ts": "2026-11-01T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R16",
-"dut": 7,
-"reason": "氣缸伸出異常,無法開櫃檢查(LOCK)",
-"shift": "N",
-"note": "11/2找出原因為氣閥被關掉",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h1",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R10",
-"dut": 5,
-"reason": "TempVR",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h2",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R11",
-"dut": 6,
-"reason": "MlaCardThermalStress Fail.(Temp)",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h3",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R13",
-"dut": 8,
-"reason": "汽缸伸出傳感器異常",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h5",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R15",
-"dut": 2,
-"reason": "HBMS",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h6",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R15",
-"dut": 6,
-"reason": "TEMP",
-"shift": "N",
-"status": "open",
-"src": "關站交接"
-},
-{
-"id": "h14",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R6",
-"dut": 3,
-"reason": "下壓動作異常",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h63",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R10",
-"dut": 4,
-"reason": "溫度傳感器",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h72",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R10",
-"dut": 8,
-"reason": "溫度傳感器",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h74",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R12",
-"dut": 8,
-"reason": "ACC",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h76",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R14",
-"dut": 5,
-"reason": "X86",
-"shift": "N",
-"status": "open",
-"src": "關站交接"
-},
-{
-"id": "h77",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R14",
-"dut": 8,
-"reason": "X86",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h78",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R15",
-"dut": 2,
-"reason": "XL100",
-"shift": "N",
-"status": "open",
-"src": "關站交接"
-},
-{
-"id": "h79",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R17",
-"dut": 1,
-"reason": "MlaCardThermalStress Fail.(Temp)",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h80",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R17",
-"dut": 2,
-"reason": "XL100",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h81",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R18",
-"dut": 2,
-"reason": "ACC",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h83",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R18",
-"dut": 6,
-"reason": "HBMS",
-"shift": "N",
-"status": "open",
-"src": "關站交接"
-},
-{
-"id": "h84",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R4",
-"dut": 5,
-"reason": "TEMP",
-"shift": "N",
-"status": "open",
-"src": "關站交接"
-},
-{
-"id": "h85",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R4",
-"dut": 7,
-"reason": "流量異常",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h86",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R4",
-"dut": 8,
-"reason": "電機負極限異常",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h88",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R7",
-"dut": 6,
-"reason": "TEMP",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h90",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R9",
-"dut": 8,
-"reason": "SYS",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h136",
-"type": "fail",
-"ts": "2026-10-31T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R15",
-"dut": 7,
-"reason": "軸壓力傳感器異常，無法消除",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h7",
-"type": "fail",
-"ts": "2026-10-31T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R17",
-"dut": 3,
-"reason": "汽缸伸出異常",
-"shift": "D",
-"note": "17-7連帶關閉",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h27",
-"type": "fail",
-"ts": "2026-10-31T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R10",
-"dut": 5,
-"reason": "待換cmdk",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h31",
-"type": "fail",
-"ts": "2026-10-31T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R6",
-"dut": 6,
-"reason": "待換THERMAL PAD",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h132",
-"type": "fail",
-"ts": "2026-10-31T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R14",
-"dut": 1,
-"reason": "temp fail",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h24",
-"type": "fail",
-"ts": "2026-10-30T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R15",
-"dut": 8,
-"reason": "治具內物料感知器異常",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h25",
-"type": "fail",
-"ts": "2026-10-30T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R17",
-"dut": 3,
-"reason": "治具內物料感知器異常",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h26",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R10",
-"dut": 5,
-"reason": "下銅板泡棉bojoy完全沒set",
-"shift": "N",
-"note": "泡棉已好，待換CMDK",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h28",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R11",
-"dut": 5,
-"reason": "1 cable 220v to psu no power wait bojoy",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h29",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R1",
-"dut": 2,
-"reason": "上CP真實超溫,感壓紙SG OK,請BOJOY確認內循環是否阻塞",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h30",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R14",
-"dut": 4,
-"reason": "感壓紙測試ng(太淡)",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h33",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R11",
-"dut": 1,
-"reason": "thermal pad已做感壓紙SG OK",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h34",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R11",
-"dut": 4,
-"reason": "thermal pad已做感壓紙SG OK",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h35",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R17",
-"dut": 1,
-"reason": "待bojoy處理下托盤彈簧",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h36",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R6",
-"dut": 6,
-"reason": "待換thermal pad(受損)",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h37",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R7",
-"dut": 7,
-"reason": "thermal pad已做感壓紙SG OK",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h127",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R15",
-"dut": 4,
-"reason": "出料拾取料失敗，夾爪還未夾就破真空",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h128",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R2",
-"dut": 3,
-"reason": "治具內物料感知器異常，連燈都沒亮。",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h142",
-"type": "fail",
-"ts": "2026-10-29T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R18",
-"dut": 2,
-"reason": "入料CCD檢測異常，用dummy跑校正無效",
-"shift": "N",
-"note": "11/2D有打開測試，11/2N又發生，再跑一次校正有成功",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h12",
-"type": "fail",
-"ts": "2026-10-28T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R5",
-"dut": 3,
-"reason": "待換thermal pad(超溫復現)",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h20",
-"type": "fail",
-"ts": "2026-10-28T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R15",
-"dut": 3,
-"reason": "Bojoy待換水泵",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h21",
-"type": "fail",
-"ts": "2026-10-28T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R15",
-"dut": 7,
-"reason": "Bojoy待換水泵",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h22",
-"type": "fail",
-"ts": "2026-10-28T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R17",
-"dut": 4,
-"reason": "待換thermal pad(受損)",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h23",
-"type": "fail",
-"ts": "2026-10-28T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R17",
-"dut": 8,
-"reason": "待換thermal pad(受損)",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h126",
-"type": "fail",
-"ts": "2026-10-28T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R5",
-"dut": 4,
-"reason": "線破皮",
-"shift": "D",
-"note": "4-1連帶關閉",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h4",
-"type": "fail",
-"ts": "2026-10-27T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R14",
-"dut": 3,
-"reason": "待換thermal pad(受損)",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h15",
-"type": "fail",
-"ts": "2026-10-27T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R8",
-"dut": 2,
-"reason": "治具異常,待Bojoy",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h17",
-"type": "fail",
-"ts": "2026-10-27T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R16",
-"dut": 2,
-"reason": "temp",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h18",
-"type": "fail",
-"ts": "2026-10-27T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R8",
-"dut": 4,
-"reason": "Bojoy治具夾層4左1  AC220V to PSU無電壓",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h19",
-"type": "fail",
-"ts": "2026-10-27T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R8",
-"dut": 8,
-"reason": "因為8-4 220V已拔怕送電危險一起關閉BK,這站正常的",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h64",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R16",
-"dut": 2,
-"reason": "PE mobax 驗證中",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h65",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R17",
-"dut": 4,
-"reason": "漏夜警報",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h66",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R17",
-"dut": 8,
-"reason": "漏夜警報",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h67",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R4",
-"dut": 3,
-"reason": "流量警報",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h68",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R4",
-"dut": 7,
-"reason": "流量警報",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h69",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R9",
-"dut": 3,
-"reason": "漏夜警報",
-"shift": "D",
-"note": "uc eth lose,已更換cmdk 多工cable,不同pass golden結果相同,待換cmdk驗證",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h70",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R9",
-"dut": 4,
-"reason": "PE mobax 驗證中",
-"shift": "D",
-"note": "XL100 PASS,換完thermal pad可以做golden N test;11/2已換完theermal pad，待N測結果",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h71",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R9",
-"dut": 7,
-"reason": "漏夜警報",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h120",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R1",
-"dut": 2,
-"reason": "下壓動作異常，不會下壓",
-"shift": "D",
-"note": "9-7連帶關閉",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h121",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R13",
-"dut": 4,
-"reason": "壓合異常，待Bojay換料",
-"shift": "D",
-"note": "10-1連帶關閉",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h122",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R13",
-"dut": 5,
-"reason": "壓合異常，待Bojay換料",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h123",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R18",
-"dut": 7,
-"reason": "治具漏電",
-"shift": "D",
-"note": "13-4連帶關閉",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h124",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R5",
-"dut": 5,
-"reason": "壓合異常，待Bojay換料",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h125",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R8",
-"dut": 4,
-"reason": "網路線NG",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h138",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R16",
-"dut": 8,
-"reason": "待bojay 10/28修",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h143",
-"type": "fail",
-"ts": "2026-10-27T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R4",
-"dut": 8,
-"reason": "ACC",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h32",
-"type": "fail",
-"ts": "2026-10-25T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W6",
-"rack": "R4",
-"dut": 7,
-"reason": "治具內在席senser掛掉待bojoy更換",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h139",
-"type": "fail",
-"ts": "2026-10-25T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R1",
-"dut": 8,
-"reason": "CMDK待換,測溫MUX掛掉",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h11",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R4",
-"dut": 8,
-"reason": "壓合異常，待Bojay換料",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h55",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R10",
-"dut": 2,
-"reason": "temp",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h56",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R16",
-"dut": 2,
-"reason": "HBM03",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h57",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R18",
-"dut": 6,
-"reason": "HBMS",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h58",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R4",
-"dut": 5,
-"reason": "temp",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h59",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R6",
-"dut": 8,
-"reason": "eth",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h60",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R7",
-"dut": 2,
-"reason": "HBMS",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h61",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R9",
-"dut": 4,
-"reason": "HBM03",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h62",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R10",
-"dut": 3,
-"reason": "temp",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h73",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R11",
-"dut": 4,
-"reason": "cmdk待更換",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h82",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R18",
-"dut": 4,
-"reason": "acc_setup_check time out",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h87",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R6",
-"dut": 7,
-"reason": "temp",
-"shift": "D",
-"status": "open",
-"src": "關站交接"
-},
-{
-"id": "h89",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R9",
-"dut": 1,
-"reason": "temp",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h114",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R11",
-"dut": 4,
-"reason": "SYS待確認排除",
-"shift": "D",
-"note": "已調整至極限,待換thermal &銅板回字泡棉",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h115",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R1",
-"dut": 3,
-"reason": "acc_setup_check time out",
-"shift": "D",
-"note": "無法感應物料，要請博杰查修",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h116",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R2",
-"dut": 5,
-"reason": "壓合異常，待Bojay換料",
-"shift": "D",
-"note": "無法感應物料，要請博杰查修",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h117",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R6",
-"dut": 1,
-"reason": "OS fail",
-"shift": "D",
-"note": "已換PCIE cable、CMDK，但還是x86 PCIE fail",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h118",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R6",
-"dut": 2,
-"reason": "OS fail",
-"shift": "D",
-"note": "已換PCIE cable，但還是x86 PCIE fail",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h119",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R6",
-"dut": 5,
-"reason": "OS fail",
-"shift": "D",
-"note": "疑似環境溫度造成，該位置冷氣吹不太到(感壓紙正常、流量正常)",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h129",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R10",
-"dut": 5,
-"reason": "壓合異常，待Bojay換料",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h131",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R14",
-"dut": 1,
-"reason": "temp",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h133",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R15",
-"dut": 3,
-"reason": "壓合異常，待Bojay換料",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h135",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R15",
-"dut": 6,
-"reason": "temp",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h137",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R16",
-"dut": 1,
-"reason": "壓合異常，待Bojay換料",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h141",
-"type": "fail",
-"ts": "2026-10-24T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R2",
-"dut": 4,
-"reason": "XL100待確認排除",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h54",
-"type": "fail",
-"ts": "2026-10-20T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R6",
-"dut": 2,
-"reason": "L100",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h8",
-"type": "fail",
-"ts": "2026-10-17T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R8",
-"dut": 3,
-"reason": "因為8-7 220V已拔怕送電危險一起關閉BK,這站正常的",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h9",
-"type": "fail",
-"ts": "2026-10-17T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R4",
-"dut": 6,
-"reason": "cmdk待更換,U48~u55測溫IC掛掉",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h10",
-"type": "fail",
-"ts": "2026-10-17T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R8",
-"dut": 7,
-"reason": "Bojoy治具夾層3右2  AC220V to PSU無電壓",
-"shift": "N",
-"note": "4-2連帶關閉",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h13",
-"type": "fail",
-"ts": "2026-10-17T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R6",
-"dut": 1,
-"reason": "Bojoy治具在席感知器掛掉,待換",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h16",
-"type": "fail",
-"ts": "2026-10-17T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W5",
-"rack": "R8",
-"dut": 6,
-"reason": "CMDK待換,測溫MUX掛掉",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h52",
-"type": "fail",
-"ts": "2026-10-08T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R16",
-"dut": 7,
-"reason": "切手動 bojay 10/9要維修",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h53",
-"type": "fail",
-"ts": "2026-10-08T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R18",
-"dut": 2,
-"reason": "cmdk待更換",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h110",
-"type": "fail",
-"ts": "2026-10-08T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R16",
-"dut": 2,
-"reason": "切手動 bojay 10/9要維修",
-"shift": "D",
-"note": "已開站DUT驗證中如fail改回close 並標記站位",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h111",
-"type": "fail",
-"ts": "2026-10-08T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R18",
-"dut": 3,
-"reason": "cmdk待更換",
-"shift": "D",
-"note": "已開站DUT驗證中如fail改回close 並標記站位",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h112",
-"type": "fail",
-"ts": "2026-10-08T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R8",
-"dut": 4,
-"reason": "cmdk待更換",
-"shift": "D",
-"note": "已開站DUT驗證中如fail改回close 並標記站位",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h113",
-"type": "fail",
-"ts": "2026-10-08T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R9",
-"dut": 1,
-"reason": "切手動 bojay 10/9要維修",
-"shift": "D",
-"note": "已換x86,用小工具驗XL100一樣fail-->CMDK NG",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h130",
-"type": "fail",
-"ts": "2026-10-08T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R12",
-"dut": 7,
-"reason": "cmdk待更換",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h50",
-"type": "fail",
-"ts": "2026-10-07T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R8",
-"dut": 7,
-"reason": "出料氣缸作動異常(不順)待Bojoy",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h51",
-"type": "fail",
-"ts": "2026-10-07T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R8",
-"dut": 7,
-"reason": "出料氣缸作動異常(不順)待Bojoy",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h47",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R12",
-"dut": 5,
-"reason": "SYS待確認排除",
-"shift": "D",
-"note": "OK",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h48",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R4",
-"dut": 1,
-"reason": "DF01待確認排除",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h49",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R8",
-"dut": 7,
-"reason": "XL100待確認排除",
-"shift": "D",
-"note": "10/20已換Riser，後續PASS",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h91",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R10",
-"dut": 7,
-"reason": "barcode待更換",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h92",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R11",
-"dut": 2,
-"reason": "壓合警報異常",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h93",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R11",
-"dut": 5,
-"reason": "thermal pad待更換驗證",
-"shift": "D",
-"note": "處理中 OK",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h94",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R11",
-"dut": 8,
-"reason": "barcode待更換",
-"shift": "D",
-"note": "OK",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h95",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R12",
-"dut": 4,
-"reason": "thermal pad待更換驗證",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h96",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R13",
-"dut": 2,
-"reason": "L100待確認排除",
-"shift": "D",
-"note": "10/27 檢修後,MOBA再跑STRESS DIAG,如PASS後可開站",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h97",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R14",
-"dut": 3,
-"reason": "治具流量計警報",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h98",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R15",
-"dut": 1,
-"reason": "治具漏液警報",
-"shift": "D",
-"note": "處理中  OK",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h99",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R18",
-"dut": 3,
-"reason": "XL100待確認排除",
-"shift": "D",
-"note": "處理中  OK",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h100",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R2",
-"dut": 1,
-"reason": "氣壓缸問題",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h101",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R2",
-"dut": 3,
-"reason": "JIG01待確認排除",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h102",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R2",
-"dut": 6,
-"reason": "JIG01待確認排除",
-"shift": "D",
-"note": "stress on pass,感壓紙pass後超溫復現,換thermal try",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h103",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R3",
-"dut": 6,
-"reason": "JIG01待確認排除",
-"shift": "D",
-"note": "rpi+sd card已換,要做感壓驗證時發現bojoy漏裝下銅板泡棉,待裝完後驗站;10/31泡棉已裝，N測中",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h104",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R4",
-"dut": 3,
-"reason": "氣壓缸問題",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h105",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R4",
-"dut": 7,
-"reason": "氣壓缸問題",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h106",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R5",
-"dut": 3,
-"reason": "cmdk待更換",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h107",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R5",
-"dut": 8,
-"reason": "治具下壓警報",
-"shift": "D",
-"note": "2個物料感知器都沒過電，請博杰查修",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h108",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R7",
-"dut": 2,
-"reason": "治具下壓警報",
-"shift": "D",
-"note": "thermal問題已處理,感壓紙已做,電的問題修好就開",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h109",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R9",
-"dut": 3,
-"reason": "治具下壓警報",
-"shift": "D",
-"note": "10/30早班廠商已清好內循環，mobax N測中",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h134",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R15",
-"dut": 5,
-"reason": "cmdk待更換",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h140",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R18",
-"dut": 7,
-"reason": "cmdk待更換",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h144",
-"type": "fail",
-"ts": "2026-10-07T08:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W8",
-"rack": "R6",
-"dut": 6,
-"reason": "cmdk待更換",
-"shift": "D",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h38",
-"type": "fail",
-"ts": "2026-10-06T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R15",
-"dut": 2,
-"reason": "cmdk待更換",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h39",
-"type": "fail",
-"ts": "2026-10-06T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R16",
-"dut": 3,
-"reason": "thermal pad待更換驗證",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h40",
-"type": "fail",
-"ts": "2026-10-06T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R17",
-"dut": 2,
-"reason": "cmdk待更換",
-"shift": "N",
-"note": "16-3連帶被關站",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h41",
-"type": "fail",
-"ts": "2026-10-06T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R17",
-"dut": 6,
-"reason": "cmdk待更換",
-"shift": "N",
-"note": "9-5連帶被關站",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h42",
-"type": "fail",
-"ts": "2026-10-06T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R18",
-"dut": 1,
-"reason": "cp flow senser異常待廠商",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h43",
-"type": "fail",
-"ts": "2026-10-06T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R18",
-"dut": 2,
-"reason": "XL100待確認排除",
-"shift": "N",
-"note": "16-6連帶被關站",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h44",
-"type": "fail",
-"ts": "2026-10-06T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R18",
-"dut": 5,
-"reason": "cp flow senser異常待廠商",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h45",
-"type": "fail",
-"ts": "2026-10-06T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R8",
-"dut": 2,
-"reason": "XL100待確認排除",
-"shift": "N",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h46",
-"type": "fail",
-"ts": "2026-10-06T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R9",
-"dut": 8,
-"reason": "XL100待確認排除",
-"shift": "N",
-"note": "處理中  OK",
-"status": "closed",
-"src": "關站交接"
-},
-{
-"id": "h75",
-"type": "fail",
-"ts": "2026-10-06T20:00:00+08:00",
-"floor": "3F",
-"zone": "Zone3-1",
-"line": "W7",
-"rack": "R13",
-"dut": 6,
-"reason": "cmdk待更換",
-"shift": "N",
-"status": "open",
-"src": "關站交接"
-}
-]
+ "schema": 1,
+ "updatedAt": "2026-11-30T14:36:36+08:00",
+ "updatedBy": "yuxiang",
+ "floors": [
+  {
+   "id": "3F",
+   "name": "3F",
+   "zones": [
+    {
+     "id": "Zone3-1",
+     "name": "Zone3-1",
+     "lines": [
+      {
+       "id": "W5",
+       "name": "W5",
+       "duts": 8,
+       "racks": [
+        {
+         "name": "R2",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R3",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R4",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R5",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R6",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R7",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R8",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R9",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R10",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R11",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R12",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R13",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R14",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R15",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R16",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R17",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R18",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "W6",
+       "name": "W6",
+       "duts": 8,
+       "racks": [
+        {
+         "name": "R1",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R2",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R3",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R4",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "XL100/temp(已換過thermal 水泵)",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x1"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R5",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R6",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R7",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "待換cmdk",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x2"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R8",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R9",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R10",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R11",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "temp/已換過thermal,水泵",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x3"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R12",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R13",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R14",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R15",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R16",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R17",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "W7",
+       "name": "W7",
+       "duts": 8,
+       "racks": [
+        {
+         "name": "R4",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R6",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R7",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R8",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R9",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R10",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R11",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R12",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R13",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R14",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R15",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R16",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R17",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R18",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "W8",
+       "name": "W8",
+       "duts": 8,
+       "racks": [
+        {
+         "name": "R1",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R2",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R3",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "水泵",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x4"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R4",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R5",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R6",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R7",
+         "cells": [
+          {
+           "s": "FAIL",
+           "reason": "下thermal pad",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x5"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R8",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R9",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R10",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R11",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R12",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R13",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R14",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R15",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R16",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R18",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "水泵",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x6"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "Zone3-3",
+     "name": "Zone3-3",
+     "lines": [
+      {
+       "id": "W3",
+       "name": "W3",
+       "duts": 8,
+       "racks": [
+        {
+         "name": "R1",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R3",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R4",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "已查thermal pad流量 待N",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x7"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R5",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R6",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "流量異常/阻塞",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x8"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "流量異常/阻塞",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x9"
+          }
+         ]
+        },
+        {
+         "name": "R7",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R8",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R9",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "待換水泵",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x10"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R10",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R11",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R12",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "已查thermal pad流量 待N",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x11"
+          },
+          {
+           "s": "FAIL",
+           "reason": "已查thermal pad流量 待N",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x12"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R13",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R14",
+         "cells": [
+          {
+           "s": "FAIL",
+           "reason": "已查thermal pad流量 待N",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x13"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R15",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R16",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "待換水泵",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x14"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "待換水泵",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x15"
+          },
+          {
+           "s": "FAIL",
+           "reason": "待換水泵",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x16"
+          }
+         ]
+        },
+        {
+         "name": "R17",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "已查thermal pad流量 待N",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x17"
+          },
+          {
+           "s": "PASS",
+           "note": "右上物料感知器故障",
+           "xlNote": "PASS(右上物料感知器故障)"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R18",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "W4",
+       "name": "W4",
+       "duts": 8,
+       "racks": [
+        {
+         "name": "R1",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS",
+           "note": "頻發載板到位輕觸開關異常",
+           "xlNote": "PASS頻發載板到位輕觸開關異常"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R2",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R3",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS",
+           "note": "頻發載板到位輕觸開關異常",
+           "xlNote": "PASS頻發載板到位輕觸開關異常"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R4",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R5",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R6",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R7",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "N測結果:XNA",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x18"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R8",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R9",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "MAC",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x19"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R10",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R11",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R12",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "待換水泵",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x20"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R13",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R14",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        },
+        {
+         "name": "R15",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS",
+           "note": "治具100%升起速度異常，每次移動0.13mm，負極限",
+           "xlNote": "PASS (治具100%升起速度異常，每次移動0.13mm，負極限)"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "FAIL",
+           "reason": "x86 ping fail已換x86,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
+           "since": "2026-11-30T11:48:00+08:00",
+           "ev": "x21"
+          }
+         ]
+        },
+        {
+         "name": "R16",
+         "cells": [
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          },
+          {
+           "s": "PASS"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "reasons": [
+  "cmdk待更換",
+  "壓合異常，待Bojay換料",
+  "temp",
+  "XL100待確認排除",
+  "已查thermal pad流量 待N",
+  "待換水泵",
+  "待換thermal pad(受損)",
+  "HBMS",
+  "漏夜警報",
+  "TEMP",
+  "thermal pad已做感壓紙SG OK",
+  "thermal pad待更換驗證",
+  "切手動 bojay 10/9要維修",
+  "ACC",
+  "氣壓缸問題",
+  "JIG01待確認排除",
+  "治具下壓警報",
+  "OS fail",
+  "BOJOY交接先關閉站位待換電機",
+  "MlaCardThermalStress Fail.(Temp)",
+  "CMDK待換,測溫MUX掛掉",
+  "Bojoy待換水泵",
+  "治具內物料感知器異常",
+  "待換cmdk",
+  "cp flow senser異常待廠商",
+  "SYS待確認排除",
+  "出料氣缸作動異常(不順)待Bojoy",
+  "HBM03",
+  "溫度傳感器",
+  "PE mobax 驗證中",
+  "流量警報",
+  "X86",
+  "XL100",
+  "acc_setup_check time out",
+  "barcode待更換",
+  "氣缸伸出異常,無法開櫃檢查(LOCK)",
+  "I/O異常無法啟動待BOJOY CHECK",
+  "治具面板資訊消失,待8-3 RUN OVER 初始化治具(09:00)",
+  "水泵",
+  "流量異常/阻塞",
+  "TempVR",
+  "汽缸伸出傳感器異常",
+  "汽缸伸出異常",
+  "因為8-7 220V已拔怕送電危險一起關閉BK,這站正常的",
+  "cmdk待更換,U48~u55測溫IC掛掉",
+  "Bojoy治具夾層3右2  AC220V to PSU無電壓",
+  "待換thermal pad(超溫復現)",
+  "Bojoy治具在席感知器掛掉,待換",
+  "下壓動作異常",
+  "治具異常,待Bojoy",
+  "Bojoy治具夾層4左1  AC220V to PSU無電壓",
+  "因為8-4 220V已拔怕送電危險一起關閉BK,這站正常的",
+  "下銅板泡棉bojoy完全沒set",
+  "1 cable 220v to psu no power wait bojoy",
+  "上CP真實超溫,感壓紙SG OK,請BOJOY確認內循環是否阻塞",
+  "感壓紙測試ng(太淡)",
+  "待換THERMAL PAD",
+  "治具內在席senser掛掉待bojoy更換",
+  "待bojoy處理下托盤彈簧",
+  "DF01待確認排除",
+  "L100",
+  "eth",
+  "流量異常",
+  "電機負極限異常",
+  "SYS",
+  "壓合警報異常",
+  "L100待確認排除",
+  "治具流量計警報",
+  "治具漏液警報",
+  "下壓動作異常，不會下壓",
+  "治具漏電",
+  "網路線NG",
+  "線破皮",
+  "出料拾取料失敗，夾爪還未夾就破真空",
+  "治具內物料感知器異常，連燈都沒亮。",
+  "temp fail",
+  "軸壓力傳感器異常，無法消除",
+  "待bojay 10/28修",
+  "入料CCD檢測異常，用dummy跑校正無效",
+  "待18-3測試結束換此站轉卡",
+  "LOAD CELL 壓力異常待BOJOY CHECK",
+  "XL100/temp(已換過thermal 水泵)",
+  "temp/已換過thermal,水泵",
+  "下thermal pad",
+  "N測結果:XNA",
+  "MAC"
+ ],
+ "events": [
+  {
+   "id": "x1",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R4",
+   "dut": 5,
+   "reason": "XL100/temp(已換過thermal 水泵)",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x2",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R7",
+   "dut": 7,
+   "reason": "待換cmdk",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x3",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R11",
+   "dut": 2,
+   "reason": "temp/已換過thermal,水泵",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x4",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R3",
+   "dut": 6,
+   "reason": "水泵",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x5",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R7",
+   "dut": 1,
+   "reason": "下thermal pad",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x6",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R18",
+   "dut": 5,
+   "reason": "水泵",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x7",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R4",
+   "dut": 6,
+   "reason": "已查thermal pad流量 待N",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x8",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R6",
+   "dut": 4,
+   "reason": "流量異常/阻塞",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x9",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R6",
+   "dut": 8,
+   "reason": "流量異常/阻塞",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x10",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R9",
+   "dut": 5,
+   "reason": "待換水泵",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x11",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R12",
+   "dut": 5,
+   "reason": "已查thermal pad流量 待N",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x12",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R12",
+   "dut": 6,
+   "reason": "已查thermal pad流量 待N",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x13",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R14",
+   "dut": 1,
+   "reason": "已查thermal pad流量 待N",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x14",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R16",
+   "dut": 4,
+   "reason": "待換水泵",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x15",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R16",
+   "dut": 7,
+   "reason": "待換水泵",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x16",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R16",
+   "dut": 8,
+   "reason": "待換水泵",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x17",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "rack": "R17",
+   "dut": 4,
+   "reason": "已查thermal pad流量 待N",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x18",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "rack": "R7",
+   "dut": 4,
+   "reason": "N測結果:XNA",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x19",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "rack": "R9",
+   "dut": 2,
+   "reason": "MAC",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x20",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "rack": "R12",
+   "dut": 2,
+   "reason": "待換水泵",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "x21",
+   "type": "fail",
+   "ts": "2026-11-30T11:48:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "rack": "R15",
+   "dut": 8,
+   "reason": "x86 ping fail已換x86,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
+   "status": "open",
+   "src": "Excel 目前狀態"
+  },
+  {
+   "id": "h148",
+   "type": "fail",
+   "ts": "2026-11-14T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R17",
+   "dut": 8,
+   "reason": "LOAD CELL 壓力異常待BOJOY CHECK",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h149",
+   "type": "fail",
+   "ts": "2026-11-14T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R14",
+   "dut": 2,
+   "reason": "I/O異常無法啟動待BOJOY CHECK",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h150",
+   "type": "fail",
+   "ts": "2026-11-14T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R14",
+   "dut": 6,
+   "reason": "I/O異常無法啟動待BOJOY CHECK",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h151",
+   "type": "fail",
+   "ts": "2026-11-14T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R8",
+   "dut": 2,
+   "reason": "BOJOY交接先關閉站位待換電機",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h152",
+   "type": "fail",
+   "ts": "2026-11-14T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R6",
+   "dut": 1,
+   "reason": "BOJOY交接先關閉站位待換電機",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h153",
+   "type": "fail",
+   "ts": "2026-11-14T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R16",
+   "dut": 1,
+   "reason": "BOJOY交接先關閉站位待換電機",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h154",
+   "type": "fail",
+   "ts": "2026-11-14T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R8",
+   "dut": 3,
+   "reason": "治具面板資訊消失,待8-3 RUN OVER 初始化治具(09:00)",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h155",
+   "type": "fail",
+   "ts": "2026-11-14T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R8",
+   "dut": 7,
+   "reason": "治具面板資訊消失,待8-3 RUN OVER 初始化治具(09:00)",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h147",
+   "type": "fail",
+   "ts": "2026-11-02T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R18",
+   "dut": 7,
+   "reason": "待18-3測試結束換此站轉卡",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h145",
+   "type": "fail",
+   "ts": "2026-11-01T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R16",
+   "dut": 3,
+   "reason": "氣缸伸出異常,無法開櫃檢查(LOCK)",
+   "shift": "N",
+   "note": "11/2找出原因為氣閥被關掉",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h146",
+   "type": "fail",
+   "ts": "2026-11-01T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R16",
+   "dut": 7,
+   "reason": "氣缸伸出異常,無法開櫃檢查(LOCK)",
+   "shift": "N",
+   "note": "11/2找出原因為氣閥被關掉",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h1",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R10",
+   "dut": 5,
+   "reason": "TempVR",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h2",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R11",
+   "dut": 6,
+   "reason": "MlaCardThermalStress Fail.(Temp)",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h3",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R13",
+   "dut": 8,
+   "reason": "汽缸伸出傳感器異常",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h5",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R15",
+   "dut": 2,
+   "reason": "HBMS",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h6",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R15",
+   "dut": 6,
+   "reason": "TEMP",
+   "shift": "N",
+   "status": "open",
+   "src": "關站交接"
+  },
+  {
+   "id": "h14",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R6",
+   "dut": 3,
+   "reason": "下壓動作異常",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h63",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R10",
+   "dut": 4,
+   "reason": "溫度傳感器",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h72",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R10",
+   "dut": 8,
+   "reason": "溫度傳感器",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h74",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R12",
+   "dut": 8,
+   "reason": "ACC",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h76",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R14",
+   "dut": 5,
+   "reason": "X86",
+   "shift": "N",
+   "status": "open",
+   "src": "關站交接"
+  },
+  {
+   "id": "h77",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R14",
+   "dut": 8,
+   "reason": "X86",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h78",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R15",
+   "dut": 2,
+   "reason": "XL100",
+   "shift": "N",
+   "status": "open",
+   "src": "關站交接"
+  },
+  {
+   "id": "h79",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R17",
+   "dut": 1,
+   "reason": "MlaCardThermalStress Fail.(Temp)",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h80",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R17",
+   "dut": 2,
+   "reason": "XL100",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h81",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R18",
+   "dut": 2,
+   "reason": "ACC",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h83",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R18",
+   "dut": 6,
+   "reason": "HBMS",
+   "shift": "N",
+   "status": "open",
+   "src": "關站交接"
+  },
+  {
+   "id": "h84",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R4",
+   "dut": 5,
+   "reason": "TEMP",
+   "shift": "N",
+   "status": "open",
+   "src": "關站交接"
+  },
+  {
+   "id": "h85",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R4",
+   "dut": 7,
+   "reason": "流量異常",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h86",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R4",
+   "dut": 8,
+   "reason": "電機負極限異常",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h88",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R7",
+   "dut": 6,
+   "reason": "TEMP",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h90",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R9",
+   "dut": 8,
+   "reason": "SYS",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h136",
+   "type": "fail",
+   "ts": "2026-10-31T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R15",
+   "dut": 7,
+   "reason": "軸壓力傳感器異常，無法消除",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h7",
+   "type": "fail",
+   "ts": "2026-10-31T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R17",
+   "dut": 3,
+   "reason": "汽缸伸出異常",
+   "shift": "D",
+   "note": "17-7連帶關閉",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h27",
+   "type": "fail",
+   "ts": "2026-10-31T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R10",
+   "dut": 5,
+   "reason": "待換cmdk",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h31",
+   "type": "fail",
+   "ts": "2026-10-31T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R6",
+   "dut": 6,
+   "reason": "待換THERMAL PAD",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h132",
+   "type": "fail",
+   "ts": "2026-10-31T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R14",
+   "dut": 1,
+   "reason": "temp fail",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h24",
+   "type": "fail",
+   "ts": "2026-10-30T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R15",
+   "dut": 8,
+   "reason": "治具內物料感知器異常",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h25",
+   "type": "fail",
+   "ts": "2026-10-30T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R17",
+   "dut": 3,
+   "reason": "治具內物料感知器異常",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h26",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R10",
+   "dut": 5,
+   "reason": "下銅板泡棉bojoy完全沒set",
+   "shift": "N",
+   "note": "泡棉已好，待換CMDK",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h28",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R11",
+   "dut": 5,
+   "reason": "1 cable 220v to psu no power wait bojoy",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h29",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R1",
+   "dut": 2,
+   "reason": "上CP真實超溫,感壓紙SG OK,請BOJOY確認內循環是否阻塞",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h30",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R14",
+   "dut": 4,
+   "reason": "感壓紙測試ng(太淡)",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h33",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R11",
+   "dut": 1,
+   "reason": "thermal pad已做感壓紙SG OK",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h34",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R11",
+   "dut": 4,
+   "reason": "thermal pad已做感壓紙SG OK",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h35",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R17",
+   "dut": 1,
+   "reason": "待bojoy處理下托盤彈簧",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h36",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R6",
+   "dut": 6,
+   "reason": "待換thermal pad(受損)",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h37",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R7",
+   "dut": 7,
+   "reason": "thermal pad已做感壓紙SG OK",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h127",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R15",
+   "dut": 4,
+   "reason": "出料拾取料失敗，夾爪還未夾就破真空",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h128",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R2",
+   "dut": 3,
+   "reason": "治具內物料感知器異常，連燈都沒亮。",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h142",
+   "type": "fail",
+   "ts": "2026-10-29T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R18",
+   "dut": 2,
+   "reason": "入料CCD檢測異常，用dummy跑校正無效",
+   "shift": "N",
+   "note": "11/2D有打開測試，11/2N又發生，再跑一次校正有成功",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h12",
+   "type": "fail",
+   "ts": "2026-10-28T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R5",
+   "dut": 3,
+   "reason": "待換thermal pad(超溫復現)",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h20",
+   "type": "fail",
+   "ts": "2026-10-28T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R15",
+   "dut": 3,
+   "reason": "Bojoy待換水泵",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h21",
+   "type": "fail",
+   "ts": "2026-10-28T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R15",
+   "dut": 7,
+   "reason": "Bojoy待換水泵",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h22",
+   "type": "fail",
+   "ts": "2026-10-28T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R17",
+   "dut": 4,
+   "reason": "待換thermal pad(受損)",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h23",
+   "type": "fail",
+   "ts": "2026-10-28T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R17",
+   "dut": 8,
+   "reason": "待換thermal pad(受損)",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h126",
+   "type": "fail",
+   "ts": "2026-10-28T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R5",
+   "dut": 4,
+   "reason": "線破皮",
+   "shift": "D",
+   "note": "4-1連帶關閉",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h4",
+   "type": "fail",
+   "ts": "2026-10-27T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R14",
+   "dut": 3,
+   "reason": "待換thermal pad(受損)",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h15",
+   "type": "fail",
+   "ts": "2026-10-27T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R8",
+   "dut": 2,
+   "reason": "治具異常,待Bojoy",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h17",
+   "type": "fail",
+   "ts": "2026-10-27T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R16",
+   "dut": 2,
+   "reason": "temp",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h18",
+   "type": "fail",
+   "ts": "2026-10-27T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R8",
+   "dut": 4,
+   "reason": "Bojoy治具夾層4左1  AC220V to PSU無電壓",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h19",
+   "type": "fail",
+   "ts": "2026-10-27T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R8",
+   "dut": 8,
+   "reason": "因為8-4 220V已拔怕送電危險一起關閉BK,這站正常的",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h64",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R16",
+   "dut": 2,
+   "reason": "PE mobax 驗證中",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h65",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R17",
+   "dut": 4,
+   "reason": "漏夜警報",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h66",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R17",
+   "dut": 8,
+   "reason": "漏夜警報",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h67",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R4",
+   "dut": 3,
+   "reason": "流量警報",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h68",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R4",
+   "dut": 7,
+   "reason": "流量警報",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h69",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R9",
+   "dut": 3,
+   "reason": "漏夜警報",
+   "shift": "D",
+   "note": "uc eth lose,已更換cmdk 多工cable,不同pass golden結果相同,待換cmdk驗證",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h70",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R9",
+   "dut": 4,
+   "reason": "PE mobax 驗證中",
+   "shift": "D",
+   "note": "XL100 PASS,換完thermal pad可以做golden N test;11/2已換完theermal pad，待N測結果",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h71",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R9",
+   "dut": 7,
+   "reason": "漏夜警報",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h120",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R1",
+   "dut": 2,
+   "reason": "下壓動作異常，不會下壓",
+   "shift": "D",
+   "note": "9-7連帶關閉",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h121",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R13",
+   "dut": 4,
+   "reason": "壓合異常，待Bojay換料",
+   "shift": "D",
+   "note": "10-1連帶關閉",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h122",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R13",
+   "dut": 5,
+   "reason": "壓合異常，待Bojay換料",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h123",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R18",
+   "dut": 7,
+   "reason": "治具漏電",
+   "shift": "D",
+   "note": "13-4連帶關閉",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h124",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R5",
+   "dut": 5,
+   "reason": "壓合異常，待Bojay換料",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h125",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R8",
+   "dut": 4,
+   "reason": "網路線NG",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h138",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R16",
+   "dut": 8,
+   "reason": "待bojay 10/28修",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h143",
+   "type": "fail",
+   "ts": "2026-10-27T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R4",
+   "dut": 8,
+   "reason": "ACC",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h32",
+   "type": "fail",
+   "ts": "2026-10-25T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W6",
+   "rack": "R4",
+   "dut": 7,
+   "reason": "治具內在席senser掛掉待bojoy更換",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h139",
+   "type": "fail",
+   "ts": "2026-10-25T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R1",
+   "dut": 8,
+   "reason": "CMDK待換,測溫MUX掛掉",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h11",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R4",
+   "dut": 8,
+   "reason": "壓合異常，待Bojay換料",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h55",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R10",
+   "dut": 2,
+   "reason": "temp",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h56",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R16",
+   "dut": 2,
+   "reason": "HBM03",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h57",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R18",
+   "dut": 6,
+   "reason": "HBMS",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h58",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R4",
+   "dut": 5,
+   "reason": "temp",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h59",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R6",
+   "dut": 8,
+   "reason": "eth",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h60",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R7",
+   "dut": 2,
+   "reason": "HBMS",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h61",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R9",
+   "dut": 4,
+   "reason": "HBM03",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h62",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R10",
+   "dut": 3,
+   "reason": "temp",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h73",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R11",
+   "dut": 4,
+   "reason": "cmdk待更換",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h82",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R18",
+   "dut": 4,
+   "reason": "acc_setup_check time out",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h87",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R6",
+   "dut": 7,
+   "reason": "temp",
+   "shift": "D",
+   "status": "open",
+   "src": "關站交接"
+  },
+  {
+   "id": "h89",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R9",
+   "dut": 1,
+   "reason": "temp",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h114",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R11",
+   "dut": 4,
+   "reason": "SYS待確認排除",
+   "shift": "D",
+   "note": "已調整至極限,待換thermal &銅板回字泡棉",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h115",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R1",
+   "dut": 3,
+   "reason": "acc_setup_check time out",
+   "shift": "D",
+   "note": "無法感應物料，要請博杰查修",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h116",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R2",
+   "dut": 5,
+   "reason": "壓合異常，待Bojay換料",
+   "shift": "D",
+   "note": "無法感應物料，要請博杰查修",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h117",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R6",
+   "dut": 1,
+   "reason": "OS fail",
+   "shift": "D",
+   "note": "已換PCIE cable、CMDK，但還是x86 PCIE fail",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h118",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R6",
+   "dut": 2,
+   "reason": "OS fail",
+   "shift": "D",
+   "note": "已換PCIE cable，但還是x86 PCIE fail",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h119",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R6",
+   "dut": 5,
+   "reason": "OS fail",
+   "shift": "D",
+   "note": "疑似環境溫度造成，該位置冷氣吹不太到(感壓紙正常、流量正常)",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h129",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R10",
+   "dut": 5,
+   "reason": "壓合異常，待Bojay換料",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h131",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R14",
+   "dut": 1,
+   "reason": "temp",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h133",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R15",
+   "dut": 3,
+   "reason": "壓合異常，待Bojay換料",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h135",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R15",
+   "dut": 6,
+   "reason": "temp",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h137",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R16",
+   "dut": 1,
+   "reason": "壓合異常，待Bojay換料",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h141",
+   "type": "fail",
+   "ts": "2026-10-24T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R2",
+   "dut": 4,
+   "reason": "XL100待確認排除",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h54",
+   "type": "fail",
+   "ts": "2026-10-20T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R6",
+   "dut": 2,
+   "reason": "L100",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h8",
+   "type": "fail",
+   "ts": "2026-10-17T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R8",
+   "dut": 3,
+   "reason": "因為8-7 220V已拔怕送電危險一起關閉BK,這站正常的",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h9",
+   "type": "fail",
+   "ts": "2026-10-17T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R4",
+   "dut": 6,
+   "reason": "cmdk待更換,U48~u55測溫IC掛掉",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h10",
+   "type": "fail",
+   "ts": "2026-10-17T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R8",
+   "dut": 7,
+   "reason": "Bojoy治具夾層3右2  AC220V to PSU無電壓",
+   "shift": "N",
+   "note": "4-2連帶關閉",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h13",
+   "type": "fail",
+   "ts": "2026-10-17T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R6",
+   "dut": 1,
+   "reason": "Bojoy治具在席感知器掛掉,待換",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h16",
+   "type": "fail",
+   "ts": "2026-10-17T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W5",
+   "rack": "R8",
+   "dut": 6,
+   "reason": "CMDK待換,測溫MUX掛掉",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h52",
+   "type": "fail",
+   "ts": "2026-10-08T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R16",
+   "dut": 7,
+   "reason": "切手動 bojay 10/9要維修",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h53",
+   "type": "fail",
+   "ts": "2026-10-08T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R18",
+   "dut": 2,
+   "reason": "cmdk待更換",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h110",
+   "type": "fail",
+   "ts": "2026-10-08T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R16",
+   "dut": 2,
+   "reason": "切手動 bojay 10/9要維修",
+   "shift": "D",
+   "note": "已開站DUT驗證中如fail改回close 並標記站位",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h111",
+   "type": "fail",
+   "ts": "2026-10-08T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R18",
+   "dut": 3,
+   "reason": "cmdk待更換",
+   "shift": "D",
+   "note": "已開站DUT驗證中如fail改回close 並標記站位",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h112",
+   "type": "fail",
+   "ts": "2026-10-08T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R8",
+   "dut": 4,
+   "reason": "cmdk待更換",
+   "shift": "D",
+   "note": "已開站DUT驗證中如fail改回close 並標記站位",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h113",
+   "type": "fail",
+   "ts": "2026-10-08T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R9",
+   "dut": 1,
+   "reason": "切手動 bojay 10/9要維修",
+   "shift": "D",
+   "note": "已換x86,用小工具驗XL100一樣fail-->CMDK NG",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h130",
+   "type": "fail",
+   "ts": "2026-10-08T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R12",
+   "dut": 7,
+   "reason": "cmdk待更換",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h50",
+   "type": "fail",
+   "ts": "2026-10-07T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R8",
+   "dut": 7,
+   "reason": "出料氣缸作動異常(不順)待Bojoy",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h51",
+   "type": "fail",
+   "ts": "2026-10-07T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R8",
+   "dut": 7,
+   "reason": "出料氣缸作動異常(不順)待Bojoy",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h47",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R12",
+   "dut": 5,
+   "reason": "SYS待確認排除",
+   "shift": "D",
+   "note": "OK",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h48",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R4",
+   "dut": 1,
+   "reason": "DF01待確認排除",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h49",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R8",
+   "dut": 7,
+   "reason": "XL100待確認排除",
+   "shift": "D",
+   "note": "10/20已換Riser，後續PASS",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h91",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R10",
+   "dut": 7,
+   "reason": "barcode待更換",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h92",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R11",
+   "dut": 2,
+   "reason": "壓合警報異常",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h93",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R11",
+   "dut": 5,
+   "reason": "thermal pad待更換驗證",
+   "shift": "D",
+   "note": "處理中 OK",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h94",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R11",
+   "dut": 8,
+   "reason": "barcode待更換",
+   "shift": "D",
+   "note": "OK",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h95",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R12",
+   "dut": 4,
+   "reason": "thermal pad待更換驗證",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h96",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R13",
+   "dut": 2,
+   "reason": "L100待確認排除",
+   "shift": "D",
+   "note": "10/27 檢修後,MOBA再跑STRESS DIAG,如PASS後可開站",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h97",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R14",
+   "dut": 3,
+   "reason": "治具流量計警報",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h98",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R15",
+   "dut": 1,
+   "reason": "治具漏液警報",
+   "shift": "D",
+   "note": "處理中  OK",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h99",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R18",
+   "dut": 3,
+   "reason": "XL100待確認排除",
+   "shift": "D",
+   "note": "處理中  OK",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h100",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R2",
+   "dut": 1,
+   "reason": "氣壓缸問題",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h101",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R2",
+   "dut": 3,
+   "reason": "JIG01待確認排除",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h102",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R2",
+   "dut": 6,
+   "reason": "JIG01待確認排除",
+   "shift": "D",
+   "note": "stress on pass,感壓紙pass後超溫復現,換thermal try",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h103",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R3",
+   "dut": 6,
+   "reason": "JIG01待確認排除",
+   "shift": "D",
+   "note": "rpi+sd card已換,要做感壓驗證時發現bojoy漏裝下銅板泡棉,待裝完後驗站;10/31泡棉已裝，N測中",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h104",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R4",
+   "dut": 3,
+   "reason": "氣壓缸問題",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h105",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R4",
+   "dut": 7,
+   "reason": "氣壓缸問題",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h106",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R5",
+   "dut": 3,
+   "reason": "cmdk待更換",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h107",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R5",
+   "dut": 8,
+   "reason": "治具下壓警報",
+   "shift": "D",
+   "note": "2個物料感知器都沒過電，請博杰查修",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h108",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R7",
+   "dut": 2,
+   "reason": "治具下壓警報",
+   "shift": "D",
+   "note": "thermal問題已處理,感壓紙已做,電的問題修好就開",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h109",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R9",
+   "dut": 3,
+   "reason": "治具下壓警報",
+   "shift": "D",
+   "note": "10/30早班廠商已清好內循環，mobax N測中",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h134",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R15",
+   "dut": 5,
+   "reason": "cmdk待更換",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h140",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R18",
+   "dut": 7,
+   "reason": "cmdk待更換",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h144",
+   "type": "fail",
+   "ts": "2026-10-07T08:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "rack": "R6",
+   "dut": 6,
+   "reason": "cmdk待更換",
+   "shift": "D",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h38",
+   "type": "fail",
+   "ts": "2026-10-06T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R15",
+   "dut": 2,
+   "reason": "cmdk待更換",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h39",
+   "type": "fail",
+   "ts": "2026-10-06T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R16",
+   "dut": 3,
+   "reason": "thermal pad待更換驗證",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h40",
+   "type": "fail",
+   "ts": "2026-10-06T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R17",
+   "dut": 2,
+   "reason": "cmdk待更換",
+   "shift": "N",
+   "note": "16-3連帶被關站",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h41",
+   "type": "fail",
+   "ts": "2026-10-06T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R17",
+   "dut": 6,
+   "reason": "cmdk待更換",
+   "shift": "N",
+   "note": "9-5連帶被關站",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h42",
+   "type": "fail",
+   "ts": "2026-10-06T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R18",
+   "dut": 1,
+   "reason": "cp flow senser異常待廠商",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h43",
+   "type": "fail",
+   "ts": "2026-10-06T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R18",
+   "dut": 2,
+   "reason": "XL100待確認排除",
+   "shift": "N",
+   "note": "16-6連帶被關站",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h44",
+   "type": "fail",
+   "ts": "2026-10-06T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R18",
+   "dut": 5,
+   "reason": "cp flow senser異常待廠商",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h45",
+   "type": "fail",
+   "ts": "2026-10-06T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R8",
+   "dut": 2,
+   "reason": "XL100待確認排除",
+   "shift": "N",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h46",
+   "type": "fail",
+   "ts": "2026-10-06T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R9",
+   "dut": 8,
+   "reason": "XL100待確認排除",
+   "shift": "N",
+   "note": "處理中  OK",
+   "status": "closed",
+   "src": "關站交接"
+  },
+  {
+   "id": "h75",
+   "type": "fail",
+   "ts": "2026-10-06T20:00:00+08:00",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W7",
+   "rack": "R13",
+   "dut": 6,
+   "reason": "cmdk待更換",
+   "shift": "N",
+   "status": "open",
+   "src": "關站交接"
+  }
+ ]
 }
