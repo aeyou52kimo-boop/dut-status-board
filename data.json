@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-30T15:30:56+08:00",
- "updatedBy": "bot-test",
+ "updatedAt": "2026-11-30T14:36:36+08:00",
+ "updatedBy": "yuxiang",
  "floors": [
   {
    "id": "3F",
@@ -2978,7 +2978,6 @@
   }
  ],
  "reasons": [
-  "測試-請忽略",
   "cmdk待更換",
   "壓合異常，待Bojay換料",
   "temp",
@@ -5547,38 +5546,6 @@
    "shift": "N",
    "status": "open",
    "src": "關站交接"
-  },
-  {
-   "id": "omx2y7hq7hgry",
-   "type": "fail",
-   "ts": "2026-11-30T15:30:16+08:00",
-   "reason": "測試-請忽略",
-   "status": "closed",
-   "by": "bot-test",
-   "shift": "D",
-   "floor": "3F",
-   "zone": "Zone3-1",
-   "line": "W8",
-   "lineId": "W8",
-   "rack": "R18",
-   "dut": 8,
-   "closedAt": "2026-11-30T15:30:56+08:00",
-   "closedBy": "bot-test"
-  },
-  {
-   "id": "omx2y8db7pj7br",
-   "type": "resolve",
-   "ts": "2026-11-30T15:30:56+08:00",
-   "reason": "測試-請忽略",
-   "ref": "omx2y7hq7hgry",
-   "by": "bot-test",
-   "shift": "D",
-   "floor": "3F",
-   "zone": "Zone3-1",
-   "line": "W8",
-   "lineId": "W8",
-   "rack": "R18",
-   "dut": 8
   }
  ]
 }
