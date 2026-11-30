@@ -26,11 +26,11 @@ main{max-width:1100px;margin:0 auto;padding:12px 12px 80px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
 .card h2{font-size:16px;margin:0 0 8px}
 .card h3{font-size:14px;margin:10px 0 6px;color:var(--mut)}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
 .kpi{background:var(--bg);border-radius:12px;padding:10px;text-align:center}
 .kpi .v{font-size:22px;font-weight:800}
 .kpi .l{font-size:12px;color:var(--mut)}
-.kpi.good .v{color:var(--ok)} .kpi.badk .v{color:var(--bad)}
+.kpi.good .v{color:var(--ok)} .kpi.badk .v{color:var(--bad)} .kpi.ut .v{color:#64748b}
 table{border-collapse:collapse;width:100%}
 .sum th,.sum td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .sum th:first-child,.sum td:first-child{text-align:left}
@@ -54,6 +54,7 @@ table{border-collapse:collapse;width:100%}
 .cell.PASS.note{box-shadow:inset 0 0 0 2px #fbbf24}
 .cell.FAIL{background:var(--bad);color:#fff;font-weight:600}
 .cell.NA{background:repeating-linear-gradient(135deg,#f1f5f9 0 6px,#e2e8f0 6px 8px);color:#94a3b8}
+.cell.UT{background:#f8fafc;color:#64748b;font-weight:600;border:1px dashed #94a3b8}
 .cell span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .legend{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin:6px 0}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:3px}
@@ -89,6 +90,8 @@ label.f{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}
 .seg button.sel.PASS{background:var(--ok);border-color:var(--ok);color:#fff}
 .seg button.sel.FAIL{background:var(--bad);border-color:var(--bad);color:#fff}
 .seg button.sel.NA{background:#64748b;border-color:#64748b;color:#fff}
+.seg button.UT{font-size:14px}
+.seg button.sel.UT{background:#64748b;border-color:#64748b;color:#fff}
 .combo{position:relative}
 .combo .list{border:1px solid var(--line);border-radius:10px;max-height:220px;overflow:auto;margin-top:4px;background:#fff}
 .combo .list div{padding:10px;border-bottom:1px solid var(--line);font-size:14px;cursor:pointer}

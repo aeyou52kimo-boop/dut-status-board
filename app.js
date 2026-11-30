@@ -38,8 +38,9 @@ function showErr(msg){ const e=$('#err'); if(!msg){e.hidden=true;return;} e.text
 /* ---------- model helpers ---------- */
 function findLine(d, lineId){ for(const f of d.floors) for(const z of f.zones) for(const l of z.lines) if(l.id===lineId) return {f,z,l}; return null; }
 function allLines(d){ const r=[]; for(const f of d.floors) for(const z of f.zones) for(const l of z.lines) r.push({f,z,l}); return r; }
-function lineStats(l){ let tot=0,pass=0,fail=0; for(const r of l.racks) for(const c of r.cells){ if(c.s==='NA') continue; tot++; if(c.s==='PASS') pass++; else if(c.s==='FAIL') fail++; } return {tot,pass,fail,down:tot-pass,rate:tot?pass/tot:0}; }
-function addStats(a,b){ return {tot:a.tot+b.tot,pass:a.pass+b.pass,fail:a.fail+b.fail,down:a.down+b.down}; }
+function lineStats(l){ let tot=0,pass=0,fail=0,ut=0; for(const r of l.racks) for(const c of r.cells){ if(c.s==='NA') continue; tot++; if(c.s==='PASS') pass++; else if(c.s==='FAIL') fail++; else if(c.s==='UT') ut++; } return {tot,pass,fail,ut,down:fail,rate:tot?pass/tot:0}; }
+function addStats(a,b){ return {tot:a.tot+b.tot,pass:a.pass+b.pass,fail:a.fail+b.fail,ut:(a.ut||0)+(b.ut||0),down:a.down+b.down}; }
+function stName(s){ return s==='NA'?'無此站':s==='UT'?'未測試':(s||''); }
 function rateOf(s){ return s.tot? s.pass/s.tot : 0; }
 function pct(x){ return (x*100).toFixed(1)+'%'; }
 function rateCls(x){ return x>=0.97?'hi':x>=0.9?'mid':'low'; }
@@ -84,9 +85,9 @@ function applyOp(d, op){
   case 'addFloor': { if(d.floors.some(f=>f.name===op.name)) return; d.floors.push({id:op.id, name:op.name, zones:[]}); break; }
   case 'addZone': { const f=d.floors.find(f=>f.id===op.floor); if(!f||f.zones.some(z=>z.name===op.name)) return; f.zones.push({id:op.id, name:op.name, lines:[]}); break; }
   case 'addLine': { const f=d.floors.find(f=>f.id===op.floor); const z=f&&f.zones.find(z=>z.id===op.zone); if(!z||findLine(d,op.id)) return;
-    z.lines.push({id:op.id, name:op.name, duts:op.duts, racks:op.racks.map(n=>({name:n, cells:Array.from({length:op.duts},()=>({s:'PASS'}))}))}); break; }
+    z.lines.push({id:op.id, name:op.name, duts:op.duts, racks:op.racks.map(n=>({name:n, cells:Array.from({length:op.duts},()=>({s:'UT'}))}))}); break; }
   case 'addRack': { const L=findLine(d, op.line); if(!L||L.l.racks.some(r=>r.name===op.name)) return;
-    L.l.racks.push({name:op.name, cells:Array.from({length:L.l.duts||8},()=>({s:'PASS'}))});
+    L.l.racks.push({name:op.name, cells:Array.from({length:L.l.duts||8},()=>({s:'UT'}))});
     L.l.racks.sort((a,b)=>(parseInt(a.name.replace(/\D/g,''))||0)-(parseInt(b.name.replace(/\D/g,''))||0)); break; }
   case 'delRack': { const L=findLine(d, op.line); if(!L) return; L.l.racks=L.l.racks.filter(r=>r.name!==op.name); break; }
   case 'delLine': { const L=findLine(d, op.line); if(!L) return; L.z.lines=L.z.lines.filter(l=>l.id!==op.line); break; }
@@ -190,28 +191,29 @@ function render(){
 function natCmp(a,b){ return String(a).localeCompare(String(b), 'en', {numeric:true, sensitivity:'base'}); }
 function sumRow(name, s, cls, attrs){
   const r=rateOf(s);
-  return '<tr class="'+(cls||'')+'" '+(attrs||'')+'><td>'+esc(name)+'</td><td>'+s.tot+'</td><td>'+s.pass+'</td><td>'+s.down+'</td><td><span class="rate '+rateCls(r)+'">'+pct(r)+'</span><div class="bar"><i style="width:'+(r*100).toFixed(1)+'%"></i></div></td></tr>';
+  return '<tr class="'+(cls||'')+'" '+(attrs||'')+'><td>'+esc(name)+'</td><td>'+s.tot+'</td><td>'+s.pass+'</td><td>'+(s.ut||0)+'</td><td>'+s.down+'</td><td><span class="rate '+rateCls(r)+'">'+pct(r)+'</span><div class="bar"><i style="width:'+(r*100).toFixed(1)+'%"></i></div></td></tr>';
 }
 function renderOverview(){
-  let all={tot:0,pass:0,fail:0,down:0}, html='';
+  let all={tot:0,pass:0,fail:0,ut:0,down:0}, html='';
   for(const f of data.floors){
-    let fs={tot:0,pass:0,fail:0,down:0}, zh='';
+    let fs={tot:0,pass:0,fail:0,ut:0,down:0}, zh='';
     for(const z of f.zones){
-      let zs={tot:0,pass:0,fail:0,down:0}, rows='';
+      let zs={tot:0,pass:0,fail:0,ut:0,down:0}, rows='';
       for(const l of z.lines.slice().sort((a,b)=>natCmp(a.name,b.name))){ const s=lineStats(l); zs=addStats(zs,s); rows+=sumRow(l.name, s, 'clk', 'data-goline="'+esc(l.id)+'"'); }
       fs=addStats(fs,zs);
-      zh+='<h3>'+esc(z.name)+'</h3><table class="sum"><thead><tr><th>線體</th><th>總測試站</th><th>PASS</th><th>待修機</th><th>開站率</th></tr></thead><tbody>'+rows+sumRow(z.name+' 合計', zs, 'tot')+'</tbody></table>';
+      zh+='<h3>'+esc(z.name)+'</h3><table class="sum"><thead><tr><th>線體</th><th>總測試站</th><th>PASS</th><th>未測試</th><th>待修機</th><th>開站率</th></tr></thead><tbody>'+rows+sumRow(z.name+' 合計', zs, 'tot')+'</tbody></table>';
     }
     all=addStats(all,fs);
-    html+='<div class="card"><h2>'+esc(f.name)+' <span class="muted">開站率 '+pct(rateOf(fs))+'（'+fs.pass+'/'+fs.tot+'）</span></h2>'+(zh||'<div class="muted">尚無區域，請到「管理」新增。</div>')+'</div>';
+    html+='<div class="card"><h2>'+esc(f.name)+' <span class="muted">開站率 '+pct(rateOf(fs))+'（'+fs.pass+'/'+fs.tot+'）· 未測試 '+(fs.ut||0)+'</span></h2>'+(zh||'<div class="muted">尚無區域，請到「管理」新增。</div>')+'</div>';
   }
   const openN=(data.events||[]).filter(e=>e.type==='fail'&&e.status==='open').length;
   const k='<div class="card"><div class="kpis">'+
     '<div class="kpi"><div class="v">'+all.tot+'</div><div class="l">總測試站</div></div>'+
     '<div class="kpi good"><div class="v">'+all.pass+'</div><div class="l">PASS</div></div>'+
+    '<div class="kpi ut"><div class="v">'+(all.ut||0)+'</div><div class="l">未測試</div></div>'+
     '<div class="kpi badk"><div class="v">'+all.down+'</div><div class="l">待修機</div></div>'+
     '<div class="kpi"><div class="v rate '+rateCls(rateOf(all))+'">'+pct(rateOf(all))+'</div><div class="l">整體開站率</div></div>'+
-    '</div><div class="ro-note">到「線體」點格子即可改 PASS / FAIL。未結案 FAIL 紀錄：'+openN+' 筆</div>'+
+    '</div><div class="ro-note">到「線體」點格子即可改 PASS / FAIL / 未測試。未結案 FAIL 紀錄：'+openN+' 筆</div>'+
     '<div class="row"><button id="btnXlsx" class="sm">匯出 Excel</button><button id="btnCsv" class="sm">匯出 CSV</button></div></div>';
   $('#tab-overview').innerHTML=k+html;
 }
@@ -226,13 +228,13 @@ function renderLines(){
   h+='<div class="chips">'+flLines.map(x=>'<button class="chip '+(x.l.id===ui.line?'on':'')+'" data-line="'+esc(x.l.id)+'">'+esc(x.l.name)+'</button>').join('')+'</div>';
   if(!ui.line){ $('#tab-lines').innerHTML=h+'<div class="card muted">'+esc(fl.name)+' 尚無線體。</div>'; return; }
   const L=findLine(data, ui.line), l=L.l, s=lineStats(l), n=l.duts||8;
-  h+='<div class="card"><div class="linehead"><h2>'+esc(L.f.name)+' · '+esc(L.z.name)+' · '+esc(l.name)+'</h2><div class="stat">總 '+s.tot+'｜PASS '+s.pass+'｜待修 '+s.down+'｜開站率 <b class="rate '+rateCls(s.rate)+'">'+pct(s.rate)+'</b></div></div>';
-  h+='<div class="legend"><span><i style="background:var(--okbg)"></i>PASS</span><span><i style="background:var(--okbg);box-shadow:inset 0 0 0 2px #fbbf24"></i>PASS(有備註)</span><span><i style="background:var(--bad)"></i>FAIL</span><span><i style="background:#e2e8f0"></i>無此站位</span></div>';
+  h+='<div class="card"><div class="linehead"><h2>'+esc(L.f.name)+' · '+esc(L.z.name)+' · '+esc(l.name)+'</h2><div class="stat">總 '+s.tot+'｜PASS '+s.pass+'｜未測試 '+(s.ut||0)+'｜待修 '+s.down+'｜開站率 <b class="rate '+rateCls(s.rate)+'">'+pct(s.rate)+'</b></div></div>';
+  h+='<div class="legend"><span><i style="background:var(--okbg)"></i>PASS</span><span><i style="background:var(--okbg);box-shadow:inset 0 0 0 2px #fbbf24"></i>PASS(有備註)</span><span><i style="background:var(--bad)"></i>FAIL</span><span><i style="background:#f8fafc;box-shadow:inset 0 0 0 1px #94a3b8"></i>未測試</span><span><i style="background:#e2e8f0"></i>無此站位</span></div>';
   h+='<div class="gridwrap"><table class="grid"><thead><tr><th style="width:44px">Rack</th>'+Array.from({length:n},(_,i)=>'<th>DUT'+(i+1)+'</th>').join('')+'</tr></thead><tbody>';
   for(const r of l.racks){
     h+='<tr><td class="rk">'+esc(r.name)+'</td>';
     r.cells.forEach((c,i)=>{
-      const txt=c.s==='PASS'?'PASS':c.s==='FAIL'?(c.reason||'FAIL'):'—';
+      const txt=c.s==='PASS'?'PASS':c.s==='FAIL'?(c.reason||'FAIL'):c.s==='UT'?'未測試':'—';
       h+='<td><button class="cell '+c.s+(c.note?' note':'')+'" data-rack="'+esc(r.name)+'" data-dut="'+(i+1)+'" title="'+esc(c.reason||c.note||c.s)+'"><span>'+esc(txt)+'</span></button></td>';
     });
     h+='</tr>';
@@ -312,8 +314,9 @@ function openCell(rack, dut){
   const hist=(data.events||[]).filter(e=>(e.lineId||e.line)===L.l.id||e.line===L.l.name).filter(e=>e.rack===rack&&e.dut===dut).sort((a,b)=>new Date(b.ts)-new Date(a.ts)).slice(0,8);
   const histH='<label class="f">此站位最近紀錄</label>'+(hist.length?'<ul class="tl">'+hist.map(e=>'<li class="'+(e.type==='resolve'?'resolve':e.status==='open'?'':'closed')+'"><div class="when">'+fmt(e.ts)+(e.shift?' · '+esc(e.shift)+'班':'')+'</div><div class="rs">'+(e.type==='resolve'?'已排除：':'')+esc(e.reason||'')+'</div>'+(e.note?'<div class="meta">'+esc(e.note)+'</div>':'')+'</li>').join('')+'</ul>':'<div class="muted">無</div>');
   let st=c.s;
-  openModal('<h3>'+esc(title)+'</h3><div class="sub">目前：'+(c.s==='NA'?'無此站位':c.s)+(c.reason?'（'+esc(c.reason)+'）':'')+'</div>'+
-    '<div class="seg"><button data-st="PASS" class="PASS">PASS</button><button data-st="FAIL" class="FAIL">FAIL</button><button data-st="NA" class="NA">無此站</button></div>'+
+  const curLabel=c.s==='NA'?'無此站位':stName(c.s);
+  openModal('<h3>'+esc(title)+'</h3><div class="sub">目前：'+esc(curLabel)+(c.reason?'（'+esc(c.reason)+'）':'')+'</div>'+
+    '<div class="seg"><button data-st="PASS" class="PASS">PASS</button><button data-st="FAIL" class="FAIL">FAIL</button><button data-st="UT" class="UT">未測試</button><button data-st="NA" class="NA">無此站</button></div>'+
     '<div id="failBox"><label class="f">FAIL 原因（可下拉選之前的，或輸入新的）</label>'+reasonCombo('rIn', c.reason)+'</div>'+
     '<label class="f">備註（選填）</label><textarea id="noteIn" rows="2" placeholder="例如：已換 thermal pad，待 N 測">'+esc(c.note||'')+'</textarea>'+
     '<div class="row"><div><label class="f">班別</label><select id="shiftIn" style="width:100%"><option value="D">D 班</option><option value="N">N 班</option></select></div><div><label class="f">填寫人</label><input type="text" id="byIn" value="'+esc(localStorage.getItem(LS.by)||'')+'" placeholder="名字"></div></div>'+
@@ -358,7 +361,7 @@ function openAddLine(){
   openModal('<h3>新增線體</h3><div class="row"><div><label class="f">樓層</label><select id="fIn" style="width:100%">'+floorOpts(ui.floor)+'</select></div><div><label class="f">區域</label><select id="zIn" style="width:100%"></select></div></div>'+
     '<label class="f">線體名稱</label><input type="text" id="nIn" placeholder="例如：W9">'+
     '<div class="row"><div><label class="f">Rack 起始編號</label><input type="number" id="rsIn" value="1" min="0"></div><div><label class="f">Rack 數量</label><input type="number" id="rcIn" value="17" min="1" max="200"></div><div><label class="f">每 Rack DUT 數</label><input type="number" id="dIn" value="8" min="1" max="32"></div></div>'+
-    '<div class="muted" style="margin-top:6px">新站位預設為 PASS；不存在的站位之後點格子改成「無此站」。</div>'+
+    '<div class="muted" style="margin-top:6px">新站位預設為未測試；不存在的站位之後點格子改成「無此站」。</div>'+
     '<div class="foot"><button id="mCancel">取消</button><button id="mOk" class="pri">新增</button></div>');
   const fillZ=()=>{ const F=data.floors.find(x=>x.id===$('#fIn').value); $('#zIn').innerHTML=F.zones.map(z=>'<option value="'+esc(z.id)+'">'+esc(z.name)+'</option>').join('')||'<option value="">（請先新增區域）</option>'; };
   $('#fIn').onchange=fillZ; fillZ();
@@ -386,10 +389,10 @@ function openRackMgr(lineId){
 
 /* ---------- export ---------- */
 function exportRows(){
-  const sum=[['樓層','區域','線體','總測試站','PASS','待修機','開站率']];
+  const sum=[['樓層','區域','線體','總測試站','PASS','未測試','待修機','開站率']];
   const cells=[['樓層','區域','線體','Rack','DUT','狀態','FAIL原因','備註','FAIL起始時間']];
-  for(const {f,z,l} of allLines(data)){ const s=lineStats(l); sum.push([f.name,z.name,l.name,s.tot,s.pass,s.down,+(s.rate*100).toFixed(1)+'%']);
-    l.racks.forEach(r=>r.cells.forEach((c,i)=>cells.push([f.name,z.name,l.name,r.name,'DUT'+(i+1),c.s==='NA'?'無此站':c.s,c.reason||'',c.note||'',c.since?fmt(c.since):'']))); }
+  for(const {f,z,l} of allLines(data)){ const s=lineStats(l); sum.push([f.name,z.name,l.name,s.tot,s.pass,s.ut||0,s.down,+(s.rate*100).toFixed(1)+'%']);
+    l.racks.forEach(r=>r.cells.forEach((c,i)=>cells.push([f.name,z.name,l.name,r.name,'DUT'+(i+1),stName(c.s),c.reason||'',c.note||'',c.since?fmt(c.since):'']))); }
   const ev=[['時間','類型','狀態','樓層','區域','線體','Rack','DUT','原因','班別','填寫人','備註','結案時間','來源']];
   (data.events||[]).slice().sort((a,b)=>new Date(b.ts)-new Date(a.ts)).forEach(e=>ev.push([fmt(e.ts),e.type==='fail'?'FAIL':'排除',e.type==='fail'?(e.status==='open'?'未結案':'已結案'):'',e.floor||'',e.zone||'',e.line||'',e.rack||'','DUT'+e.dut,e.reason||'',e.shift||'',e.by||e.closedBy||'',e.note||e.closeNote||'',e.closedAt?fmt(e.closedAt):'',e.src||'']));
   return {sum,cells,ev};
@@ -400,7 +403,7 @@ function exportXlsx(){
   const {sum,cells,ev}=exportRows(); const wb=XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(sum), '開站率');
   for(const {f,l} of allLines(data)){ const n=l.duts||8; const aoa=[['Rack'].concat(Array.from({length:n},(_,i)=>'DUT'+(i+1)))];
-    l.racks.forEach(r=>aoa.push([r.name].concat(r.cells.map(c=>c.s==='PASS'?(c.note?'PASS('+c.note+')':'PASS'):c.s==='FAIL'?(c.reason||'FAIL'):'/'))));
+    l.racks.forEach(r=>aoa.push([r.name].concat(r.cells.map(c=>c.s==='PASS'?(c.note?'PASS('+c.note+')':'PASS'):c.s==='FAIL'?(c.reason||'FAIL'):c.s==='UT'?'未測試':'/'))));
     XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(aoa), (f.name+' '+l.name).replace(/[\\\/\?\*\[\]:]/g,'_').slice(0,31)); }
   XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(cells), '站位明細');
   XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(ev), 'FAIL紀錄');
