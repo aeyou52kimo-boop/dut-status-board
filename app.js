@@ -1,5 +1,5 @@
 'use strict';
-/* DUT 狀態看板 — static site; data.json in GitHub repo; edits committed via GitHub contents API */
+/* Mariana LC 開站進度 — static site; data.json in GitHub repo; edits committed via GitHub contents API */
 (function(){
 let editLinkToken=null;
 try{
@@ -199,6 +199,7 @@ function render(){
   if(ui.tab==='manage') renderManage();
   updSaveStat();
 }
+function natCmp(a,b){ return String(a).localeCompare(String(b), 'en', {numeric:true, sensitivity:'base'}); }
 function sumRow(name, s, cls, attrs){
   const r=rateOf(s);
   return '<tr class="'+(cls||'')+'" '+(attrs||'')+'><td>'+esc(name)+'</td><td>'+s.tot+'</td><td>'+s.pass+'</td><td>'+s.down+'</td><td><span class="rate '+rateCls(r)+'">'+pct(r)+'</span><div class="bar"><i style="width:'+(r*100).toFixed(1)+'%"></i></div></td></tr>';
@@ -209,7 +210,7 @@ function renderOverview(){
     let fs={tot:0,pass:0,fail:0,down:0}, zh='';
     for(const z of f.zones){
       let zs={tot:0,pass:0,fail:0,down:0}, rows='';
-      for(const l of z.lines){ const s=lineStats(l); zs=addStats(zs,s); rows+=sumRow(l.name, s, 'clk', 'data-goline="'+esc(l.id)+'"'); }
+      for(const l of z.lines.slice().sort((a,b)=>natCmp(a.name,b.name))){ const s=lineStats(l); zs=addStats(zs,s); rows+=sumRow(l.name, s, 'clk', 'data-goline="'+esc(l.id)+'"'); }
       fs=addStats(fs,zs);
       zh+='<h3>'+esc(z.name)+'</h3><table class="sum"><thead><tr><th>線體</th><th>總測試站</th><th>PASS</th><th>待修機</th><th>開站率</th></tr></thead><tbody>'+rows+sumRow(z.name+' 合計', zs, 'tot')+'</tbody></table>';
     }
@@ -231,10 +232,10 @@ function renderLines(){
   if(!lines.length){ $('#tab-lines').innerHTML='<div class="card muted">尚無線體。</div>'; return; }
   if(!ui.floor || !data.floors.some(f=>f.id===ui.floor)) ui.floor=data.floors[0].id;
   const fl=data.floors.find(f=>f.id===ui.floor);
-  const flLines=lines.filter(x=>x.f.id===ui.floor);
+  const flLines=lines.filter(x=>x.f.id===ui.floor).sort((a,b)=>natCmp(a.l.name,b.l.name));
   if(!ui.line || !flLines.some(x=>x.l.id===ui.line)) ui.line=flLines.length?flLines[0].l.id:null;
   let h='<div class="chips">'+data.floors.map(f=>'<button class="chip '+(f.id===ui.floor?'on':'')+'" data-floor="'+esc(f.id)+'">'+esc(f.name)+'</button>').join('')+'</div>';
-  h+='<div class="chips">'+flLines.map(x=>{const s=lineStats(x.l);return '<button class="chip '+(x.l.id===ui.line?'on':'')+'" data-line="'+esc(x.l.id)+'">'+esc(x.l.name)+'<span class="n">'+(s.fail?('✕'+s.fail):'✓')+'</span></button>';}).join('')+'</div>';
+  h+='<div class="chips">'+flLines.map(x=>'<button class="chip '+(x.l.id===ui.line?'on':'')+'" data-line="'+esc(x.l.id)+'">'+esc(x.l.name)+'</button>').join('')+'</div>';
   if(!ui.line){ $('#tab-lines').innerHTML=h+'<div class="card muted">'+esc(fl.name)+' 尚無線體。</div>'; return; }
   const L=findLine(data, ui.line), l=L.l, s=lineStats(l), n=l.duts||8;
   h+='<div class="card"><div class="linehead"><h2>'+esc(L.f.name)+' · '+esc(L.z.name)+' · '+esc(l.name)+'</h2><div class="stat">總 '+s.tot+'｜PASS '+s.pass+'｜待修 '+s.down+'｜開站率 <b class="rate '+rateCls(s.rate)+'">'+pct(s.rate)+'</b></div></div>';
@@ -257,7 +258,7 @@ function renderLines(){
 }
 function evPos(e){ return [e.floor,e.line,e.rack+'-DUT'+e.dut].filter(Boolean).join(' · '); }
 function renderTimeline(){
-  const lines=allLines(data);
+  const lines=allLines(data).sort((a,b)=>natCmp(a.l.name,b.l.name));
   let ev=(data.events||[]).slice();
   if(ui.tlLine) ev=ev.filter(e=>(e.lineId||e.line)===ui.tlLine || e.line===ui.tlLine);
   if(ui.tlFilter==='open') ev=ev.filter(e=>e.type==='fail'&&e.status==='open');
@@ -448,12 +449,12 @@ function exportXlsx(){
     XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(aoa), (f.name+' '+l.name).replace(/[\\\/\?\*\[\]:]/g,'_').slice(0,31)); }
   XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(cells), '站位明細');
   XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(ev), 'FAIL紀錄');
-  XLSX.writeFile(wb, 'DUT狀態_'+stamp()+'.xlsx');
+  XLSX.writeFile(wb, 'Mariana_LC_開站進度_'+stamp()+'.xlsx');
 }
 function exportCsv(){
   const {cells,ev}=exportRows(); const q=v=>'"'+String(v).replace(/"/g,'""')+'"';
   const csv=cells.map(r=>r.map(q).join(',')).join('\r\n')+'\r\n\r\n'+ev.map(r=>r.map(q).join(',')).join('\r\n');
-  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'})); a.download='DUT狀態_'+stamp()+'.csv'; document.body.appendChild(a); a.click(); a.remove();
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'})); a.download='Mariana_LC_開站進度_'+stamp()+'.csv'; document.body.appendChild(a); a.click(); a.remove();
 }
 
 /* ---------- events ---------- */

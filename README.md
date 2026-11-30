@@ -1,4 +1,4 @@
-# DUT 狀態看板
+# Mariana LC 開站進度
 
 靜態網站（GitHub Pages），資料存在本 repo 的 `data.json`。
 - 任何人打開網址即可唯讀檢視（每 60 秒自動更新）。
