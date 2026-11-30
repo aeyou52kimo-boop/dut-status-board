@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-30T19:40:50+08:00",
- "updatedBy": "yuciang",
+ "updatedAt": "2026-11-30T19:41:39+08:00",
+ "updatedBy": "yuxiang",
  "floors": [
   {
    "id": "3F",
@@ -3274,7 +3274,10 @@
          "name": "R13",
          "cells": [
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "cmdk待更換",
+           "ev": "omx376rt1y9ho",
+           "since": "2026-11-30T19:41:39+08:00"
           },
           {
            "s": "UT"
@@ -6563,6 +6566,21 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R9",
+   "dut": 1
+  },
+  {
+   "id": "omx376rt1y9ho",
+   "type": "fail",
+   "ts": "2026-11-30T19:41:39+08:00",
+   "reason": "cmdk待更換",
+   "status": "open",
+   "by": "yuxiang",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R13",
    "dut": 1
   }
  ]
