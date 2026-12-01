@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T10:10:18+08:00",
+ "updatedAt": "2026-12-01T10:10:51+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -2030,7 +2030,8 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "PASS",
+           "note": "偷開"
           },
           {
            "s": "PASS"
