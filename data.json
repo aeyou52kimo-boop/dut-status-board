@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T17:47:19+08:00",
- "updatedBy": "kenny",
+ "updatedAt": "2026-12-01T17:47:29+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -2027,8 +2027,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "偷開"
+           "s": "PASS"
           },
           {
            "s": "PASS"
