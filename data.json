@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T14:23:31+08:00",
+ "updatedAt": "2026-12-01T14:24:09+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3276,7 +3276,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "VRV",
+           "ev": "omx4babh2m648",
+           "since": "2026-12-01T14:24:09+08:00"
           }
          ]
         },
@@ -4026,11 +4029,11 @@
   }
  ],
  "reasons": [
+  "VRV",
   "TEMP",
   "PCIE",
   "XSD",
   "待換載盤",
-  "VRV",
   "ping fail",
   "MNL0",
   "MNL0 待換DDR後N測",
@@ -6950,6 +6953,21 @@
    "lineId": "W1",
    "rack": "R11",
    "dut": 4
+  },
+  {
+   "id": "omx4babh2m648",
+   "type": "fail",
+   "ts": "2026-12-01T14:24:09+08:00",
+   "reason": "VRV",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R11",
+   "dut": 8
   }
  ]
 }
