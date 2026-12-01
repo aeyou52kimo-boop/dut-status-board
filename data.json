@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T17:00:22+08:00",
+ "updatedAt": "2026-12-01T17:44:48+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2885,7 +2885,7 @@
           },
           {
            "s": "FAIL",
-           "note": "待換DDR後N測",
+           "note": "已換DDR，x86ping fail,待查修",
            "reason": "MNL0",
            "ev": "omx44qsrd9vxy",
            "since": "2026-12-01T11:21:00+08:00"
@@ -3983,6 +3983,7 @@
   }
  ],
  "reasons": [
+  "MNL0",
   "X86 ping fail",
   "TEMP",
   "PCIE",
@@ -3990,7 +3991,6 @@
   "XSD",
   "待換載盤",
   "ping fail",
-  "MNL0",
   "MNL0 待換DDR後N測",
   "MNL0 待查x86,pcie cable後N測",
   "VRV 過熱降載",
@@ -6778,7 +6778,7 @@
    "status": "open",
    "by": "",
    "shift": "D",
-   "note": "待換DDR後N測",
+   "note": "已換DDR，x86ping fail,待查修",
    "floor": "3F",
    "zone": "Zone3-3",
    "line": "W4",
