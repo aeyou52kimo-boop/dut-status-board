@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T10:08:21+08:00",
+ "updatedAt": "2026-12-01T10:08:28+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -3129,7 +3129,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx425iizzdws",
+           "since": "2026-12-01T10:08:28+08:00"
           },
           {
            "s": "UT"
@@ -6697,6 +6700,21 @@
    "lineId": "W1",
    "rack": "R7",
    "dut": 3
+  },
+  {
+   "id": "omx425iizzdws",
+   "type": "fail",
+   "ts": "2026-12-01T10:08:28+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "yuxiang",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R7",
+   "dut": 6
   }
  ]
 }
