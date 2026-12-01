@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T16:34:29+08:00",
+ "updatedAt": "2026-12-01T16:38:30+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3258,7 +3258,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx4g33olk98j",
+           "since": "2026-12-01T16:38:30+08:00"
           },
           {
            "s": "FAIL",
@@ -4029,9 +4032,9 @@
   }
  ],
  "reasons": [
+  "PCIE",
   "VRV",
   "TEMP",
-  "PCIE",
   "XSD",
   "待換載盤",
   "ping fail",
@@ -6968,6 +6971,21 @@
    "lineId": "W1",
    "rack": "R11",
    "dut": 8
+  },
+  {
+   "id": "omx4g33olk98j",
+   "type": "fail",
+   "ts": "2026-12-01T16:38:30+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R11",
+   "dut": 3
   }
  ]
 }
