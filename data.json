@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T09:52:23+08:00",
+ "updatedAt": "2026-12-01T09:53:18+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -3055,7 +3055,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "VRS 過熱降載",
+           "ev": "omx41m0i5gog4",
+           "since": "2026-12-01T09:53:18+08:00"
           },
           {
            "s": "UT"
@@ -3991,6 +3994,7 @@
   }
  ],
  "reasons": [
+  "VRS 過熱降載",
   "ucboard",
   "cmdk待更換",
   "壓合異常，待Bojay換料",
@@ -6620,6 +6624,21 @@
    "lineId": "W1",
    "rack": "R5",
    "dut": 3
+  },
+  {
+   "id": "omx41m0i5gog4",
+   "type": "fail",
+   "ts": "2026-12-01T09:53:18+08:00",
+   "reason": "VRS 過熱降載",
+   "status": "open",
+   "by": "yuxiang",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R5",
+   "dut": 5
   }
  ]
 }
