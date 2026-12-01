@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T11:20:39+08:00",
+ "updatedAt": "2026-12-01T11:21:00+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2884,9 +2884,10 @@
           },
           {
            "s": "FAIL",
-           "reason": "MNL0 待換DDR後N測",
-           "ev": "omx44qcn18php",
-           "since": "2026-12-01T11:20:39+08:00"
+           "note": "待換DDR後N測",
+           "reason": "MNL0",
+           "ev": "omx44qsrd9vxy",
+           "since": "2026-12-01T11:21:00+08:00"
           },
           {
            "s": "PASS"
@@ -4006,6 +4007,7 @@
   }
  ],
  "reasons": [
+  "MNL0",
   "MNL0 待換DDR後N測",
   "MNL0 待查x86,pcie cable後N測",
   "PCIE",
@@ -6775,9 +6777,27 @@
    "type": "fail",
    "ts": "2026-12-01T11:20:39+08:00",
    "reason": "MNL0 待換DDR後N測",
+   "status": "closed",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R14",
+   "dut": 3,
+   "closedAt": "2026-12-01T11:21:00+08:00",
+   "closedBy": ""
+  },
+  {
+   "id": "omx44qsrd9vxy",
+   "type": "fail",
+   "ts": "2026-12-01T11:21:00+08:00",
+   "reason": "MNL0",
    "status": "open",
    "by": "",
    "shift": "D",
+   "note": "待換DDR後N測",
    "floor": "3F",
    "zone": "Zone3-3",
    "line": "W4",
