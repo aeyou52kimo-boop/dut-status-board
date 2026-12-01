@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T10:11:37+08:00",
+ "updatedAt": "2026-12-01T10:29:50+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2883,7 +2883,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "MNL0 待查x86,pcie cable後N測",
+           "ev": "omx42wzlt4dwt",
+           "since": "2026-12-01T10:29:50+08:00"
           },
           {
            "s": "PASS"
@@ -4002,6 +4005,7 @@
   }
  ],
  "reasons": [
+  "MNL0 待查x86,pcie cable後N測",
   "PCIE",
   "VRV 過熱降載",
   "VRS 過熱降載",
@@ -6746,6 +6750,21 @@
    "lineId": "W6",
    "rack": "R7",
    "dut": 7
+  },
+  {
+   "id": "omx42wzlt4dwt",
+   "type": "fail",
+   "ts": "2026-12-01T10:29:50+08:00",
+   "reason": "MNL0 待查x86,pcie cable後N測",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R14",
+   "dut": 3
   }
  ]
 }
