@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T14:16:49+08:00",
+ "updatedAt": "2026-12-01T14:17:13+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3171,7 +3171,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "待換載盤",
+           "ev": "omx4b1en8lao9",
+           "since": "2026-12-01T14:17:13+08:00"
           },
           {
            "s": "UT"
@@ -6877,6 +6880,21 @@
    "lineId": "W1",
    "rack": "R8",
    "dut": 3
+  },
+  {
+   "id": "omx4b1en8lao9",
+   "type": "fail",
+   "ts": "2026-12-01T14:17:13+08:00",
+   "reason": "待換載盤",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R8",
+   "dut": 7
   }
  ]
 }
