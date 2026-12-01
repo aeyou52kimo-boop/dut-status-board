@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T02:03:13+08:00",
+ "updatedAt": "2026-12-02T02:04:37+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3366,7 +3366,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx50b4far9ev",
+           "since": "2026-12-02T02:04:37+08:00"
           }
          ]
         },
@@ -7108,6 +7111,21 @@
    "lineId": "W1",
    "rack": "R13",
    "dut": 4
+  },
+  {
+   "id": "omx50b4far9ev",
+   "type": "fail",
+   "ts": "2026-12-02T02:04:37+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R13",
+   "dut": 8
   }
  ]
 }
