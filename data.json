@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T01:56:18+08:00",
+ "updatedAt": "2026-12-02T01:57:10+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3298,7 +3298,10 @@
          "name": "R12",
          "cells": [
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx501jiqvojk",
+           "since": "2026-12-02T01:57:10+08:00"
           },
           {
            "s": "UT"
@@ -7018,6 +7021,21 @@
    "lineId": "W1",
    "rack": "R6",
    "dut": 5
+  },
+  {
+   "id": "omx501jiqvojk",
+   "type": "fail",
+   "ts": "2026-12-02T01:57:10+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R12",
+   "dut": 1
   }
  ]
 }
