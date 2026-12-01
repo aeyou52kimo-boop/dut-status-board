@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T14:17:13+08:00",
+ "updatedAt": "2026-12-01T14:17:45+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3177,7 +3177,10 @@
            "since": "2026-12-01T14:17:13+08:00"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "XSD",
+           "ev": "omx4b23pvd9xh",
+           "since": "2026-12-01T14:17:45+08:00"
           }
          ]
         },
@@ -4017,6 +4020,7 @@
   }
  ],
  "reasons": [
+  "XSD",
   "待換載盤",
   "VRV",
   "ping fail",
@@ -6895,6 +6899,21 @@
    "lineId": "W1",
    "rack": "R8",
    "dut": 7
+  },
+  {
+   "id": "omx4b23pvd9xh",
+   "type": "fail",
+   "ts": "2026-12-01T14:17:45+08:00",
+   "reason": "XSD",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R8",
+   "dut": 8
   }
  ]
 }
