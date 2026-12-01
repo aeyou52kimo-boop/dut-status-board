@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T09:51:39+08:00",
- "updatedBy": "",
+ "updatedAt": "2026-12-01T09:52:15+08:00",
+ "updatedBy": "yuxiang",
  "floors": [
   {
    "id": "3F",
@@ -3046,7 +3046,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "ucboard",
+           "ev": "omx41knp03ldm",
+           "since": "2026-12-01T09:52:15+08:00"
           },
           {
            "s": "UT"
@@ -3988,6 +3991,7 @@
   }
  ],
  "reasons": [
+  "ucboard",
   "cmdk待更換",
   "壓合異常，待Bojay換料",
   "temp",
@@ -6601,6 +6605,21 @@
    "lineId": "W1",
    "rack": "R15",
    "dut": 8
+  },
+  {
+   "id": "omx41knp03ldm",
+   "type": "fail",
+   "ts": "2026-12-01T09:52:15+08:00",
+   "reason": "ucboard",
+   "status": "open",
+   "by": "yuxiang",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R5",
+   "dut": 3
   }
  ]
 }
