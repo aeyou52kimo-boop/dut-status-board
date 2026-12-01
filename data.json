@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T14:19:45+08:00",
+ "updatedAt": "2026-12-01T14:23:31+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3261,7 +3261,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "TEMP",
+           "ev": "omx4b9iez67n9",
+           "since": "2026-12-01T14:23:31+08:00"
           },
           {
            "s": "UT"
@@ -4023,6 +4026,7 @@
   }
  ],
  "reasons": [
+  "TEMP",
   "PCIE",
   "XSD",
   "待換載盤",
@@ -4043,7 +4047,6 @@
   "待換thermal pad(受損)",
   "HBMS",
   "漏夜警報",
-  "TEMP",
   "thermal pad已做感壓紙SG OK",
   "thermal pad待更換驗證",
   "切手動 bojay 10/9要維修",
@@ -6932,6 +6935,21 @@
    "lineId": "W1",
    "rack": "R9",
    "dut": 7
+  },
+  {
+   "id": "omx4b9iez67n9",
+   "type": "fail",
+   "ts": "2026-12-01T14:23:31+08:00",
+   "reason": "TEMP",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R11",
+   "dut": 4
   }
  ]
 }
