@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T10:08:06+08:00",
+ "updatedAt": "2026-12-01T10:08:11+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -3117,7 +3117,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx4255mrnp61",
+           "since": "2026-12-01T10:08:11+08:00"
           },
           {
            "s": "UT"
@@ -6679,6 +6682,21 @@
    "lineId": "W1",
    "rack": "R7",
    "dut": 1
+  },
+  {
+   "id": "omx4255mrnp61",
+   "type": "fail",
+   "ts": "2026-12-01T10:08:11+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "yuxiang",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R7",
+   "dut": 3
   }
  ]
 }
