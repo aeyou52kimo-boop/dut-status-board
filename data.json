@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T02:03:09+08:00",
+ "updatedAt": "2026-12-02T02:03:13+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3351,7 +3351,10 @@
            "since": "2026-12-02T02:03:09+08:00"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx509ccndota",
+           "since": "2026-12-02T02:03:13+08:00"
           },
           {
            "s": "UT"
@@ -7090,6 +7093,21 @@
    "lineId": "W1",
    "rack": "R13",
    "dut": 3
+  },
+  {
+   "id": "omx509ccndota",
+   "type": "fail",
+   "ts": "2026-12-02T02:03:13+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R13",
+   "dut": 4
   }
  ]
 }
