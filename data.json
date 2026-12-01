@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T14:17:45+08:00",
+ "updatedAt": "2026-12-01T14:19:45+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3209,7 +3209,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx4b4ogbzjcp",
+           "since": "2026-12-01T14:19:45+08:00"
           },
           {
            "s": "UT"
@@ -4020,6 +4023,7 @@
   }
  ],
  "reasons": [
+  "PCIE",
   "XSD",
   "待換載盤",
   "VRV",
@@ -4027,7 +4031,6 @@
   "MNL0",
   "MNL0 待換DDR後N測",
   "MNL0 待查x86,pcie cable後N測",
-  "PCIE",
   "VRV 過熱降載",
   "VRS 過熱降載",
   "ucboard",
@@ -6914,6 +6917,21 @@
    "lineId": "W1",
    "rack": "R8",
    "dut": 8
+  },
+  {
+   "id": "omx4b4ogbzjcp",
+   "type": "fail",
+   "ts": "2026-12-01T14:19:45+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R9",
+   "dut": 7
   }
  ]
 }
