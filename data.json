@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T17:44:48+08:00",
- "updatedBy": "",
+ "updatedAt": "2026-12-01T17:47:19+08:00",
+ "updatedBy": "kenny",
  "floors": [
   {
    "id": "3F",
@@ -3165,7 +3165,10 @@
            "since": "2026-12-01T14:15:24+08:00"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx4ijm0r0isp",
+           "since": "2026-12-01T17:47:19+08:00"
           },
           {
            "s": "UT"
@@ -3983,10 +3986,10 @@
   }
  ],
  "reasons": [
+  "PCIE",
   "MNL0",
   "X86 ping fail",
   "TEMP",
-  "PCIE",
   "VRV",
   "XSD",
   "待換載盤",
@@ -6983,6 +6986,21 @@
    "lineId": "W2",
    "rack": "R2",
    "dut": 6
+  },
+  {
+   "id": "omx4ijm0r0isp",
+   "type": "fail",
+   "ts": "2026-12-01T17:47:19+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R8",
+   "dut": 5
   }
  ]
 }
