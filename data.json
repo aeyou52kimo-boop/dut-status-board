@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T13:55:41+08:00",
- "updatedBy": "",
+ "updatedAt": "2026-12-01T14:15:24+08:00",
+ "updatedBy": "yuxiang",
  "floors": [
   {
    "id": "3F",
@@ -3156,7 +3156,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "VRV",
+           "ev": "omx4az2ofumvq",
+           "since": "2026-12-01T14:15:24+08:00"
           },
           {
            "s": "UT"
@@ -4008,6 +4011,7 @@
   }
  ],
  "reasons": [
+  "VRV",
   "ping fail",
   "MNL0",
   "MNL0 待換DDR後N測",
@@ -6839,6 +6843,21 @@
    "lineId": "W3",
    "rack": "R16",
    "dut": 2
+  },
+  {
+   "id": "omx4az2ofumvq",
+   "type": "fail",
+   "ts": "2026-12-01T14:15:24+08:00",
+   "reason": "VRV",
+   "status": "open",
+   "by": "yuxiang",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R8",
+   "dut": 4
   }
  ]
 }
