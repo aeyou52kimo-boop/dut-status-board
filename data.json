@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T09:53:18+08:00",
+ "updatedAt": "2026-12-01T09:53:38+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -3064,7 +3064,11 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "note": "ㄐ",
+           "reason": "VRV 過熱降載",
+           "ev": "omx41mfyfqhr6",
+           "since": "2026-12-01T09:53:38+08:00"
           },
           {
            "s": "UT"
@@ -3994,6 +3998,7 @@
   }
  ],
  "reasons": [
+  "VRV 過熱降載",
   "VRS 過熱降載",
   "ucboard",
   "cmdk待更換",
@@ -6639,6 +6644,22 @@
    "lineId": "W1",
    "rack": "R5",
    "dut": 5
+  },
+  {
+   "id": "omx41mfyfqhr6",
+   "type": "fail",
+   "ts": "2026-12-01T09:53:38+08:00",
+   "reason": "VRV 過熱降載",
+   "status": "open",
+   "by": "yuxiang",
+   "shift": "D",
+   "note": "ㄐ",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R5",
+   "dut": 7
   }
  ]
 }
