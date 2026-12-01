@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T01:57:10+08:00",
+ "updatedAt": "2026-12-02T01:57:33+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3304,7 +3304,10 @@
            "since": "2026-12-02T01:57:10+08:00"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "TEMP",
+           "ev": "omx5021mggczi",
+           "since": "2026-12-02T01:57:33+08:00"
           },
           {
            "s": "UT"
@@ -3991,10 +3994,10 @@
   }
  ],
  "reasons": [
+  "TEMP",
   "PCIE",
   "MNL0",
   "X86 ping fail",
-  "TEMP",
   "VRV",
   "XSD",
   "待換載盤",
@@ -7036,6 +7039,21 @@
    "lineId": "W1",
    "rack": "R12",
    "dut": 1
+  },
+  {
+   "id": "omx5021mggczi",
+   "type": "fail",
+   "ts": "2026-12-02T01:57:33+08:00",
+   "reason": "TEMP",
+   "status": "open",
+   "by": "",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R12",
+   "dut": 2
   }
  ]
 }
