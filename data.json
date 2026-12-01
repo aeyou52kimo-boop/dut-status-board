@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T01:57:49+08:00",
+ "updatedAt": "2026-12-02T02:03:09+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3345,7 +3345,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx5098vqnlur",
+           "since": "2026-12-02T02:03:09+08:00"
           },
           {
            "s": "UT"
@@ -7071,6 +7074,21 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R12",
+   "dut": 3
+  },
+  {
+   "id": "omx5098vqnlur",
+   "type": "fail",
+   "ts": "2026-12-02T02:03:09+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R13",
    "dut": 3
   }
  ]
