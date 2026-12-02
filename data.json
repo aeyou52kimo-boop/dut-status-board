@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T09:17:54+08:00",
+ "updatedAt": "2026-12-02T09:17:57+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3486,7 +3486,7 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "PASS"
           },
           {
            "s": "UT"
