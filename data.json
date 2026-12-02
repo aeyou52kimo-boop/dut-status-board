@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T01:26:36+08:00",
+ "updatedAt": "2026-12-03T01:27:00+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3994,7 +3994,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "X86 error",
+           "ev": "omx6eelzrwi49",
+           "since": "2026-12-03T01:27:00+08:00"
           },
           {
            "s": "UT"
@@ -4044,8 +4047,8 @@
   }
  ],
  "reasons": [
-  "PCIE",
   "X86 error",
+  "PCIE",
   "X86 ping fail",
   "網路尚未處理",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
@@ -7579,6 +7582,21 @@
    "lineId": "W2",
    "rack": "R5",
    "dut": 8
+  },
+  {
+   "id": "omx6eelzrwi49",
+   "type": "fail",
+   "ts": "2026-12-03T01:27:00+08:00",
+   "reason": "X86 error",
+   "status": "open",
+   "by": "",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R15",
+   "dut": 5
   }
  ]
 }
