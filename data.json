@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T08:45:32+08:00",
+ "updatedAt": "2026-12-02T08:47:22+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3235,7 +3235,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "VRV",
+           "ev": "omx5ep2pyzbf4",
+           "since": "2026-12-02T08:47:22+08:00"
           },
           {
            "s": "UT"
@@ -4010,13 +4013,13 @@
   }
  ],
  "reasons": [
+  "VRV",
   "TEMD1",
   "PCIE",
   "MAC",
   "TEMP",
   "MNL0",
   "X86 ping fail",
-  "VRV",
   "XSD",
   "待換載盤",
   "ping fail",
@@ -7164,6 +7167,21 @@
    "lineId": "W1",
    "rack": "R6",
    "dut": 5
+  },
+  {
+   "id": "omx5ep2pyzbf4",
+   "type": "fail",
+   "ts": "2026-12-02T08:47:22+08:00",
+   "reason": "VRV",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R10",
+   "dut": 2
   }
  ]
 }
