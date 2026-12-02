@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T14:45:15+08:00",
+ "updatedAt": "2026-12-02T14:46:34+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2424,9 +2424,7 @@
            "ev": "x17"
           },
           {
-           "s": "PASS",
-           "note": "右上物料感知器故障",
-           "xlNote": "PASS(右上物料感知器故障)"
+           "s": "PASS"
           },
           {
            "s": "PASS"
