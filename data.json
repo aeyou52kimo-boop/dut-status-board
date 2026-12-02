@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T09:04:48+08:00",
+ "updatedAt": "2026-12-02T09:05:28+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3361,10 +3361,7 @@
            "s": "UT"
           },
           {
-           "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx509ccndota",
-           "since": "2026-12-02T02:03:13+08:00"
+           "s": "UT"
           },
           {
            "s": "UT"
@@ -7120,7 +7117,7 @@
    "type": "fail",
    "ts": "2026-12-02T02:03:13+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "N",
    "floor": "3F",
@@ -7128,7 +7125,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R13",
-   "dut": 4
+   "dut": 4,
+   "closedAt": "2026-12-02T09:05:28+08:00",
+   "closedBy": "kenny"
   },
   {
    "id": "omx50b4far9ev",
