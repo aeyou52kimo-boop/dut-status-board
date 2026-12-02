@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T09:33:52+08:00",
+ "updatedAt": "2026-12-02T09:54:28+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -1989,7 +1989,8 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "PASS",
+           "note": "查thermal pad和流量後，開站測試有pass"
           },
           {
            "s": "PASS"
