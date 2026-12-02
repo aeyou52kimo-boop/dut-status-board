@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T14:09:32+08:00",
+ "updatedAt": "2026-12-02T14:09:47+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2884,8 +2884,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "已換x86 to cmdk的ETH(原本的DDR先換回不動)，09:30 mobax N測 PASS"
+           "s": "PASS"
           },
           {
            "s": "PASS"
