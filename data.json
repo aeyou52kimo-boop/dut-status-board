@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T14:10:41+08:00",
+ "updatedAt": "2026-12-02T14:45:15+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2389,8 +2389,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "查修16-2中 連帶關閉"
+           "s": "PASS"
           },
           {
            "s": "FAIL",
