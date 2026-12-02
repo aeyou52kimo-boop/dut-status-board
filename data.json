@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T08:44:18+08:00",
+ "updatedAt": "2026-12-02T08:45:32+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3093,9 +3093,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx4zz8u6deo7",
-           "since": "2026-12-02T01:55:22+08:00"
+           "reason": "TEMD1",
+           "ev": "omx5empsq5sod",
+           "since": "2026-12-02T08:45:32+08:00"
           },
           {
            "s": "PASS"
@@ -4010,6 +4010,7 @@
   }
  ],
  "reasons": [
+  "TEMD1",
   "PCIE",
   "MAC",
   "TEMP",
@@ -7032,7 +7033,7 @@
    "type": "fail",
    "ts": "2026-12-02T01:55:22+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "N",
    "floor": "3F",
@@ -7040,7 +7041,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R6",
-   "dut": 5
+   "dut": 5,
+   "closedAt": "2026-12-02T08:45:32+08:00",
+   "closedBy": "kenny"
   },
   {
    "id": "omx501jiqvojk",
@@ -7146,6 +7149,21 @@
    "lineId": "W1",
    "rack": "R6",
    "dut": 7
+  },
+  {
+   "id": "omx5empsq5sod",
+   "type": "fail",
+   "ts": "2026-12-02T08:45:32+08:00",
+   "reason": "TEMD1",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R6",
+   "dut": 5
   }
  ]
 }
