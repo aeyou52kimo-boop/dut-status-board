@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T13:19:46+08:00",
+ "updatedAt": "2026-12-02T14:09:32+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2884,11 +2884,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "note": "已換x86 to cmdk的ETH(原本的DDR先換回不動)，09:30 mobax N測中",
-           "reason": "MNL0",
-           "ev": "omx44qsrd9vxy",
-           "since": "2026-12-01T11:21:00+08:00"
+           "s": "PASS",
+           "note": "已換x86 to cmdk的ETH(原本的DDR先換回不動)，09:30 mobax N測 PASS"
           },
           {
            "s": "PASS"
@@ -6831,7 +6828,7 @@
    "type": "fail",
    "ts": "2026-12-01T11:21:00+08:00",
    "reason": "MNL0",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "note": "已換x86 to cmdk的ETH(原本的DDR先換回不動)，09:30 mobax N測中",
@@ -6840,7 +6837,9 @@
    "line": "W4",
    "lineId": "W4",
    "rack": "R14",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-02T14:09:32+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx461y9xfjkw",
@@ -7423,6 +7422,22 @@
    "lineId": "W4",
    "rack": "R13",
    "dut": 8
+  },
+  {
+   "id": "omx5q7dv0d75yr",
+   "type": "resolve",
+   "ts": "2026-12-02T14:09:32+08:00",
+   "reason": "MNL0",
+   "ref": "omx44qsrd9vxy",
+   "by": "peimin",
+   "shift": "D",
+   "note": "已換x86 to cmdk的ETH(原本的DDR先換回不動)，09:30 mobax N測 PASS",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R14",
+   "dut": 3
   }
  ]
 }
