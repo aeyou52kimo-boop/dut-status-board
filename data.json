@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T09:17:57+08:00",
+ "updatedAt": "2026-12-02T09:19:16+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3489,7 +3489,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "HBM03",
+           "ev": "omx5fu3uns6tj",
+           "since": "2026-12-02T09:19:16+08:00"
           },
           {
            "s": "UT"
@@ -4019,6 +4022,7 @@
   }
  ],
  "reasons": [
+  "HBM03",
   "VRV",
   "TEMPS",
   "PCIE",
@@ -4061,7 +4065,6 @@
   "cp flow senser異常待廠商",
   "SYS待確認排除",
   "出料氣缸作動異常(不順)待Bojoy",
-  "HBM03",
   "溫度傳感器",
   "PE mobax 驗證中",
   "流量警報",
@@ -7270,6 +7273,21 @@
    "lineId": "W1",
    "rack": "R14",
    "dut": 6
+  },
+  {
+   "id": "omx5fu3uns6tj",
+   "type": "fail",
+   "ts": "2026-12-02T09:19:16+08:00",
+   "reason": "HBM03",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R17",
+   "dut": 4
   }
  ]
 }
