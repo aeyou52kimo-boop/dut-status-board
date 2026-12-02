@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T09:22:16+08:00",
+ "updatedAt": "2026-12-02T09:24:44+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3530,7 +3530,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "TEMD1",
+           "ev": "omx5g1486wjrn",
+           "since": "2026-12-02T09:24:44+08:00"
           },
           {
            "s": "UT"
@@ -4025,11 +4028,11 @@
   }
  ],
  "reasons": [
+  "TEMD1",
   "VRV",
   "HBM03",
   "TEMPS",
   "PCIE",
-  "TEMD1",
   "MAC",
   "TEMP",
   "MNL0",
@@ -7305,6 +7308,21 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R17",
+   "dut": 6
+  },
+  {
+   "id": "omx5g1486wjrn",
+   "type": "fail",
+   "ts": "2026-12-02T09:24:44+08:00",
+   "reason": "TEMD1",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R18",
    "dut": 6
   }
  ]
