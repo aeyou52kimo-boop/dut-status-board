@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T19:49:27+08:00",
+ "updatedAt": "2026-12-02T19:51:08+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -3596,7 +3596,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "X86 error",
+           "ev": "omx62eog23uhp",
+           "since": "2026-12-02T19:51:08+08:00"
           },
           {
            "s": "FAIL",
@@ -7506,6 +7509,21 @@
    "lineId": "W2",
    "rack": "R1",
    "dut": 2
+  },
+  {
+   "id": "omx62eog23uhp",
+   "type": "fail",
+   "ts": "2026-12-02T19:51:08+08:00",
+   "reason": "X86 error",
+   "status": "open",
+   "by": "yuxiang",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R2",
+   "dut": 5
   }
  ]
 }
