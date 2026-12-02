@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T08:47:22+08:00",
+ "updatedAt": "2026-12-02T08:49:33+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3241,7 +3241,10 @@
            "since": "2026-12-02T08:47:22+08:00"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "VRV",
+           "ev": "omx5ervmah5ma",
+           "since": "2026-12-02T08:49:33+08:00"
           },
           {
            "s": "PASS"
@@ -7182,6 +7185,21 @@
    "lineId": "W1",
    "rack": "R10",
    "dut": 2
+  },
+  {
+   "id": "omx5ervmah5ma",
+   "type": "fail",
+   "ts": "2026-12-02T08:49:33+08:00",
+   "reason": "VRV",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R10",
+   "dut": 3
   }
  ]
 }
