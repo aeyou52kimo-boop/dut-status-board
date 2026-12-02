@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T09:10:17+08:00",
+ "updatedAt": "2026-12-02T09:10:44+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3402,7 +3402,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "VRV",
+           "ev": "omx5fj410qegp",
+           "since": "2026-12-02T09:10:44+08:00"
           },
           {
            "s": "UT"
@@ -4016,9 +4019,9 @@
   }
  ],
  "reasons": [
+  "VRV",
   "TEMPS",
   "PCIE",
-  "VRV",
   "TEMD1",
   "MAC",
   "TEMP",
@@ -7252,6 +7255,21 @@
    "lineId": "W1",
    "rack": "R13",
    "dut": 5
+  },
+  {
+   "id": "omx5fj410qegp",
+   "type": "fail",
+   "ts": "2026-12-02T09:10:44+08:00",
+   "reason": "VRV",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R14",
+   "dut": 6
   }
  ]
 }
