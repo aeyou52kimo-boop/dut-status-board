@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T19:29:34+08:00",
+ "updatedAt": "2026-12-02T19:37:10+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -3703,7 +3703,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "X86 ping fail",
+           "ev": "omx61wpob22sh",
+           "since": "2026-12-02T19:37:10+08:00"
           },
           {
            "s": "UT"
@@ -4020,6 +4023,7 @@
   }
  ],
  "reasons": [
+  "X86 ping fail",
   "網路尚未處理",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
   "MNL0",
@@ -4030,7 +4034,6 @@
   "PCIE",
   "MAC",
   "TEMP",
-  "X86 ping fail",
   "XSD",
   "待換載盤",
   "ping fail",
@@ -7432,6 +7435,21 @@
    "line": "W4",
    "lineId": "W4",
    "rack": "R14",
+   "dut": 3
+  },
+  {
+   "id": "omx61wpob22sh",
+   "type": "fail",
+   "ts": "2026-12-02T19:37:10+08:00",
+   "reason": "X86 ping fail",
+   "status": "open",
+   "by": "yuxiang",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R6",
    "dut": 3
   }
  ]
