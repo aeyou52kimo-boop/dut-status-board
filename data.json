@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T09:24:44+08:00",
- "updatedBy": "kenny",
+ "updatedAt": "2026-12-02T09:33:52+08:00",
+ "updatedBy": "peimin",
  "floors": [
   {
    "id": "3F",
@@ -2885,7 +2885,7 @@
           },
           {
            "s": "FAIL",
-           "note": "已換DDR，x86ping fail,待查修",
+           "note": "已換x86 to cmdk的ETH(原本的DDR先換回不動)，09:30 mobax N測中",
            "reason": "MNL0",
            "ev": "omx44qsrd9vxy",
            "since": "2026-12-01T11:21:00+08:00"
@@ -4028,6 +4028,7 @@
   }
  ],
  "reasons": [
+  "MNL0",
   "TEMD1",
   "VRV",
   "HBM03",
@@ -4035,7 +4036,6 @@
   "PCIE",
   "MAC",
   "TEMP",
-  "MNL0",
   "X86 ping fail",
   "XSD",
   "待換載盤",
@@ -6826,7 +6826,7 @@
    "status": "open",
    "by": "",
    "shift": "D",
-   "note": "已換DDR，x86ping fail,待查修",
+   "note": "已換x86 to cmdk的ETH(原本的DDR先換回不動)，09:30 mobax N測中",
    "floor": "3F",
    "zone": "Zone3-3",
    "line": "W4",
