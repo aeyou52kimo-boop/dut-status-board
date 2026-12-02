@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T14:09:47+08:00",
+ "updatedAt": "2026-12-02T14:10:41+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2896,8 +2896,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "因要查修14-3所以先關14-7"
+           "s": "PASS"
           },
           {
            "s": "PASS"
