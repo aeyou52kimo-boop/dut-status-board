@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T09:05:28+08:00",
+ "updatedAt": "2026-12-02T09:07:02+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3364,7 +3364,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "TEMPS",
+           "ev": "omx5fedauhmyr",
+           "since": "2026-12-02T09:07:02+08:00"
           },
           {
            "s": "UT"
@@ -4013,6 +4016,7 @@
   }
  ],
  "reasons": [
+  "TEMPS",
   "PCIE",
   "VRV",
   "TEMD1",
@@ -7233,6 +7237,21 @@
    "lineId": "W1",
    "rack": "R12",
    "dut": 6
+  },
+  {
+   "id": "omx5fedauhmyr",
+   "type": "fail",
+   "ts": "2026-12-02T09:07:02+08:00",
+   "reason": "TEMPS",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R13",
+   "dut": 5
   }
  ]
 }
