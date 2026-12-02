@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T11:25:07+08:00",
+ "updatedAt": "2026-12-02T11:25:18+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -4036,7 +4036,6 @@
   "XSD",
   "待換載盤",
   "ping fail",
-  "MNL0 待查x86,pcie cable後N測",
   "VRV 過熱降載",
   "VRS 過熱降載",
   "ucboard",
