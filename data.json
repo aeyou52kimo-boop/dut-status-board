@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T08:55:00+08:00",
+ "updatedAt": "2026-12-02T09:04:48+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3358,10 +3358,7 @@
            "s": "UT"
           },
           {
-           "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx5098vqnlur",
-           "since": "2026-12-02T02:03:09+08:00"
+           "s": "UT"
           },
           {
            "s": "FAIL",
@@ -7106,7 +7103,7 @@
    "type": "fail",
    "ts": "2026-12-02T02:03:09+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "N",
    "floor": "3F",
@@ -7114,7 +7111,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R13",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-02T09:04:48+08:00",
+   "closedBy": "kenny"
   },
   {
    "id": "omx509ccndota",
