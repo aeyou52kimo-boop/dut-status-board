@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T19:56:47+08:00",
+ "updatedAt": "2026-12-02T20:00:24+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -3698,7 +3698,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx62qlcjzs6s",
+           "since": "2026-12-02T20:00:24+08:00"
           }
          ]
         },
@@ -4042,6 +4045,7 @@
   }
  ],
  "reasons": [
+  "PCIE",
   "X86 error",
   "X86 ping fail",
   "網路尚未處理",
@@ -4051,7 +4055,6 @@
   "VRV",
   "HBM03",
   "TEMPS",
-  "PCIE",
   "MAC",
   "TEMP",
   "XSD",
@@ -7562,6 +7565,21 @@
    "lineId": "W2",
    "rack": "R9",
    "dut": 4
+  },
+  {
+   "id": "omx62qlcjzs6s",
+   "type": "fail",
+   "ts": "2026-12-02T20:00:24+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "yuxiang",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R5",
+   "dut": 8
   }
  ]
 }
