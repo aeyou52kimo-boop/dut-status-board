@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T08:50:08+08:00",
+ "updatedAt": "2026-12-02T08:53:03+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3335,7 +3335,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx5ewdduuso7",
+           "since": "2026-12-02T08:53:03+08:00"
           },
           {
            "s": "UT"
@@ -4019,9 +4022,9 @@
   }
  ],
  "reasons": [
+  "PCIE",
   "VRV",
   "TEMD1",
-  "PCIE",
   "MAC",
   "TEMP",
   "MNL0",
@@ -7217,6 +7220,21 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R10",
+   "dut": 6
+  },
+  {
+   "id": "omx5ewdduuso7",
+   "type": "fail",
+   "ts": "2026-12-02T08:53:03+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R12",
    "dut": 6
   }
  ]
