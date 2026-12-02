@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T09:19:44+08:00",
+ "updatedAt": "2026-12-02T09:20:12+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3498,7 +3498,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "VRV",
+           "ev": "omx5fvagdepo3",
+           "since": "2026-12-02T09:20:12+08:00"
           },
           {
            "s": "UT"
@@ -4022,8 +4025,8 @@
   }
  ],
  "reasons": [
-  "HBM03",
   "VRV",
+  "HBM03",
   "TEMPS",
   "PCIE",
   "TEMD1",
@@ -7288,6 +7291,21 @@
    "lineId": "W1",
    "rack": "R17",
    "dut": 4
+  },
+  {
+   "id": "omx5fvagdepo3",
+   "type": "fail",
+   "ts": "2026-12-02T09:20:12+08:00",
+   "reason": "VRV",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R17",
+   "dut": 6
   }
  ]
 }
