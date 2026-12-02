@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T11:27:07+08:00",
+ "updatedAt": "2026-12-02T11:36:55+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2261,10 +2261,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "已查thermal pad流量 待N",
-           "since": "2026-11-30T11:48:00+08:00",
-           "ev": "x11"
+           "s": "PASS"
           },
           {
            "s": "FAIL",
@@ -4274,8 +4271,10 @@
    "rack": "R12",
    "dut": 5,
    "reason": "已查thermal pad流量 待N",
-   "status": "open",
-   "src": "Excel 目前狀態"
+   "status": "closed",
+   "src": "Excel 目前狀態",
+   "closedAt": "2026-12-02T11:36:55+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "x12",
@@ -7370,6 +7369,21 @@
    "lineId": "W4",
    "rack": "R15",
    "dut": 8
+  },
+  {
+   "id": "omx5kr4cqr4rur",
+   "type": "resolve",
+   "ts": "2026-12-02T11:36:55+08:00",
+   "reason": "已查thermal pad流量 待N",
+   "ref": "x11",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R12",
+   "dut": 5
   }
  ]
 }
