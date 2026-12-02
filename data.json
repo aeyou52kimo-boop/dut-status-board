@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T09:54:28+08:00",
+ "updatedAt": "2026-12-02T09:55:08+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2028,7 +2028,8 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "PASS",
+           "note": "12/1 10:10開站後有pass過"
           },
           {
            "s": "PASS"
