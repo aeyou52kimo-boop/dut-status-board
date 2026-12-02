@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T08:24:53+08:00",
- "updatedBy": "",
+ "updatedAt": "2026-12-02T08:44:18+08:00",
+ "updatedBy": "kenny",
  "floors": [
   {
    "id": "3F",
@@ -3101,7 +3101,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx5el4d0j0hw",
+           "since": "2026-12-02T08:44:18+08:00"
           },
           {
            "s": "PASS"
@@ -4007,8 +4010,8 @@
   }
  ],
  "reasons": [
-  "MAC",
   "PCIE",
+  "MAC",
   "TEMP",
   "MNL0",
   "X86 ping fail",
@@ -7128,6 +7131,21 @@
    "lineId": "W1",
    "rack": "R13",
    "dut": 8
+  },
+  {
+   "id": "omx5el4d0j0hw",
+   "type": "fail",
+   "ts": "2026-12-02T08:44:18+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R6",
+   "dut": 7
   }
  ]
 }
