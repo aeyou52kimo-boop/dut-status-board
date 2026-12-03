@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T10:04:07+08:00",
+ "updatedAt": "2026-12-03T10:05:48+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -4032,7 +4032,10 @@
          "name": "R13",
          "cells": [
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx6wxs6dvdef",
+           "since": "2026-12-03T10:05:48+08:00"
           },
           {
            "s": "UT"
@@ -8585,6 +8588,21 @@
    "lineId": "W2",
    "rack": "R12",
    "dut": 8
+  },
+  {
+   "id": "omx6wxs6dvdef",
+   "type": "fail",
+   "ts": "2026-12-03T10:05:48+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R13",
+   "dut": 1
   }
  ]
 }
