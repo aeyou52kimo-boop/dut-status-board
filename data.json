@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T09:31:31+08:00",
- "updatedBy": "kenny",
+ "updatedAt": "2026-12-03T09:14:40+08:00",
+ "updatedBy": "yuxiang",
  "floors": [
   {
    "id": "3F",
@@ -2849,7 +2849,7 @@
           },
           {
            "s": "PASS",
-           "note": "網路線接回去"
+           "note": "pass，網路接回去就好"
           },
           {
            "s": "PASS"
@@ -2861,11 +2861,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "note": "網路",
-           "reason": "網路尚未處理",
-           "ev": "omx5ofdqpqx06",
-           "since": "2026-12-02T13:19:46+08:00"
+           "s": "PASS",
+           "note": "pass，網路接回去就好"
           }
          ]
         },
@@ -7505,7 +7502,7 @@
    "type": "fail",
    "ts": "2026-12-02T13:19:46+08:00",
    "reason": "網路尚未處理",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "note": "網路",
@@ -7514,7 +7511,9 @@
    "line": "W4",
    "lineId": "W4",
    "rack": "R13",
-   "dut": 8
+   "dut": 8,
+   "closedAt": "2026-12-03T09:14:40+08:00",
+   "closedBy": "yuxiang"
   },
   {
    "id": "omx5q7dv0d75yr",
@@ -8164,6 +8163,22 @@
    "lineId": "W2",
    "rack": "R6",
    "dut": 4
+  },
+  {
+   "id": "omx6v41ev9f0jr",
+   "type": "resolve",
+   "ts": "2026-12-03T09:14:40+08:00",
+   "reason": "網路尚未處理",
+   "ref": "omx5ofdqpqx06",
+   "by": "yuxiang",
+   "shift": "D",
+   "note": "pass，網路接回去就好",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R13",
+   "dut": 8
   }
  ]
 }
