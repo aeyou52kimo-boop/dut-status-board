@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T09:55:07+08:00",
- "updatedBy": "peimin",
+ "updatedAt": "2026-12-03T09:57:23+08:00",
+ "updatedBy": "kenny",
  "floors": [
   {
    "id": "3F",
@@ -3764,9 +3764,9 @@
          "cells": [
           {
            "s": "FAIL",
-           "reason": "Env_check",
-           "ev": "omx6vdth93evj",
-           "since": "2026-12-03T09:22:17+08:00"
+           "reason": "PCIE",
+           "ev": "omx6wmykcufsb",
+           "since": "2026-12-03T09:57:23+08:00"
           },
           {
            "s": "FAIL",
@@ -7989,7 +7989,7 @@
    "type": "fail",
    "ts": "2026-12-03T09:22:17+08:00",
    "reason": "Env_check",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -7997,7 +7997,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R7",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-03T09:57:23+08:00",
+   "closedBy": "kenny"
   },
   {
    "id": "omx6vdx4bftzj",
@@ -8195,6 +8197,21 @@
    "lineId": "W1",
    "rack": "R6",
    "dut": 7
+  },
+  {
+   "id": "omx6wmykcufsb",
+   "type": "fail",
+   "ts": "2026-12-03T09:57:23+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R7",
+   "dut": 1
   }
  ]
 }
