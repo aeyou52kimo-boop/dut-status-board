@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T09:57:52+08:00",
+ "updatedAt": "2026-12-03T09:59:55+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3807,7 +3807,10 @@
          "name": "R8",
          "cells": [
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx6wq7rstt9o",
+           "since": "2026-12-03T09:59:55+08:00"
           },
           {
            "s": "UT"
@@ -8263,6 +8266,21 @@
    "lineId": "W2",
    "rack": "R7",
    "dut": 6
+  },
+  {
+   "id": "omx6wq7rstt9o",
+   "type": "fail",
+   "ts": "2026-12-03T09:59:55+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R8",
+   "dut": 1
   }
  ]
 }
