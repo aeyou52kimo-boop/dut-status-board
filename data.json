@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T09:22:28+08:00",
+ "updatedAt": "2026-12-03T09:22:33+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3795,7 +3795,10 @@
            "since": "2026-12-03T09:22:28+08:00"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "Env_check",
+           "ev": "omx6ve60xmpgw",
+           "since": "2026-12-03T09:22:33+08:00"
           },
           {
            "s": "PASS"
@@ -8010,6 +8013,21 @@
    "lineId": "W2",
    "rack": "R7",
    "dut": 5
+  },
+  {
+   "id": "omx6ve60xmpgw",
+   "type": "fail",
+   "ts": "2026-12-03T09:22:33+08:00",
+   "reason": "Env_check",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R7",
+   "dut": 6
   }
  ]
 }
