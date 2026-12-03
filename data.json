@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T10:03:01+08:00",
- "updatedBy": "kenny",
+ "updatedAt": "2026-12-03T10:03:21+08:00",
+ "updatedBy": "peimin",
  "floors": [
   {
    "id": "3F",
@@ -3078,10 +3078,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "TEMD1",
-           "ev": "omx5empsq5sod",
-           "since": "2026-12-02T08:45:32+08:00"
+           "s": "PASS",
+           "note": "TEMPD1"
           },
           {
            "s": "PASS"
@@ -7320,7 +7318,7 @@
    "type": "fail",
    "ts": "2026-12-02T08:45:32+08:00",
    "reason": "TEMD1",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -7328,7 +7326,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R6",
-   "dut": 5
+   "dut": 5,
+   "closedAt": "2026-12-03T10:03:21+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx5ep2pyzbf4",
@@ -8533,6 +8533,22 @@
    "lineId": "W2",
    "rack": "R10",
    "dut": 8
+  },
+  {
+   "id": "omx6wumx8m0jdr",
+   "type": "resolve",
+   "ts": "2026-12-03T10:03:21+08:00",
+   "reason": "TEMD1",
+   "ref": "omx5empsq5sod",
+   "by": "peimin",
+   "shift": "D",
+   "note": "TEMPD1",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R6",
+   "dut": 5
   }
  ]
 }
