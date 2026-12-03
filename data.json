@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T13:52:33+08:00",
+ "updatedAt": "2026-12-03T13:52:37+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -4053,10 +4053,7 @@
          "name": "R14",
          "cells": [
           {
-           "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx6x78fe7kgk",
-           "since": "2026-12-03T10:13:09+08:00"
+           "s": "UT"
           },
           {
            "s": "PASS"
@@ -4159,10 +4156,7 @@
            "s": "UT"
           },
           {
-           "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx6xbfja779j",
-           "since": "2026-12-03T10:16:24+08:00"
+           "s": "UT"
           }
          ]
         }
@@ -8790,7 +8784,7 @@
    "type": "fail",
    "ts": "2026-12-03T10:13:09+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -8798,7 +8792,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R14",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-03T13:52:37+08:00",
+   "closedBy": "yuxiang"
   },
   {
    "id": "omx6x7cmaivd7",
@@ -8967,7 +8963,7 @@
    "type": "fail",
    "ts": "2026-12-03T10:16:24+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -8975,7 +8971,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R16",
-   "dut": 8
+   "dut": 8,
+   "closedAt": "2026-12-03T13:52:35+08:00",
+   "closedBy": "yuxiang"
   },
   {
    "id": "omx6xe6upa5ctr",
