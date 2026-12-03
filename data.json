@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T10:09:15+08:00",
+ "updatedAt": "2026-12-03T10:12:01+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -4091,7 +4091,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "DDR",
+           "ev": "omx6x5sgc2yls",
+           "since": "2026-12-03T10:12:01+08:00"
           },
           {
            "s": "PASS"
@@ -4182,6 +4185,7 @@
   }
  ],
  "reasons": [
+  "DDR",
   "PCIE",
   "Env_check",
   "X86 error",
@@ -8729,6 +8733,21 @@
    "lineId": "W2",
    "rack": "R13",
    "dut": 8
+  },
+  {
+   "id": "omx6x5sgc2yls",
+   "type": "fail",
+   "ts": "2026-12-03T10:12:01+08:00",
+   "reason": "DDR",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R14",
+   "dut": 3
   }
  ]
 }
