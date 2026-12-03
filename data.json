@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T10:13:20+08:00",
+ "updatedAt": "2026-12-03T10:13:28+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -4121,7 +4121,10 @@
            "since": "2026-12-03T10:12:48+08:00"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx6x7nd45sen",
+           "since": "2026-12-03T10:13:28+08:00"
           }
          ]
         },
@@ -8820,6 +8823,21 @@
    "lineId": "W2",
    "rack": "R14",
    "dut": 6
+  },
+  {
+   "id": "omx6x7nd45sen",
+   "type": "fail",
+   "ts": "2026-12-03T10:13:28+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R14",
+   "dut": 8
   }
  ]
 }
