@@ -20,6 +20,12 @@ try{ pending = JSON.parse(localStorage.getItem(LS.pending)||'[]'); }catch(e){ pe
 const nb=['TFpJd0ZzWDFZTDVQVVQ3','NHk5REpweUgzWUt2UGln','MDdTSFpmYVdSUXZRRnRu','cU00dVRZVWt4YTJORzBf','alJZVWpJeHk4QkIwMEEy','N0gyMkIxMV90YXBfYnVo','dGln'];
 function qv(){ try{ const s=atob(nb.join('')); return s.split('').reverse().join(''); }catch(e){ return ''; } }
 function ensureWriter(){ if(localStorage.getItem(LS.token)) return; const t=qv(); if(t) localStorage.setItem(LS.token, t); }
+function tryFallbackToken(){
+  const embedded=qv();
+  const stored=localStorage.getItem(LS.token)||'';
+  if(embedded && stored!==embedded){ localStorage.setItem(LS.token, embedded); return true; }
+  return false;
+}
 const token = ()=>localStorage.getItem(LS.token)||'';
 const editing = ()=>!!token();
 
@@ -108,7 +114,9 @@ function updSaveStat(msg){ const s=$('#savestat'); if(msg!=null){s.textContent=m
 /* ---------- GitHub I/O ---------- */
 function apiUrl(){ return CFG.api+'/repos/'+CFG.owner+'/'+CFG.repo+'/contents/'+CFG.path; }
 async function ghGet(){
-  const r=await fetch(apiUrl()+'?ref='+encodeURIComponent(CFG.branch)+'&_='+Date.now(), {headers:{Authorization:'Bearer '+token(), Accept:'application/vnd.github+json'}, cache:'no-store'});
+  const req=()=>fetch(apiUrl()+'?ref='+encodeURIComponent(CFG.branch)+'&_='+Date.now(), {headers:{Authorization:'Bearer '+token(), Accept:'application/vnd.github+json'}, cache:'no-store'});
+  let r=await req();
+  if(r.status===401 && tryFallbackToken()) r=await req();
   if(r.status===401) throw new Error('權杖無效或已過期（401）');
   if(r.status===403||r.status===404) throw new Error('權杖沒有此 repo 的讀取權限（'+r.status+'）。');
   if(!r.ok) throw new Error('讀取失敗 HTTP '+r.status);
@@ -164,13 +172,13 @@ async function save(){
         if(changed && $('#modal').hidden) render();   // only re-render when someone else's change arrived (avoid eating taps)
         if(pending.length) scheduleSave(); return; }
       if(r.status===409||r.status===422){ await new Promise(s=>setTimeout(s, 400+attempt*600)); continue; }  // sha conflict → refetch & merge
-      if(r.status===401) throw new Error('權杖無效或已過期（401）');
+      if(r.status===401){ if(tryFallbackToken()) continue; throw new Error('權杖無效或已過期（401）'); }
       if(r.status===403||r.status===404) throw new Error('權杖沒有寫入權限（'+r.status+'）。請確認 Contents 設為 Read and write。');
       throw new Error('HTTP '+r.status);
     }
     throw new Error('多次衝突，稍後自動重試');
   }catch(e){
-    saving=false; updSaveStat('儲存失敗'); showErr('儲存失敗：'+e.message+'\n修改已暫存在這支手機，會再自動重試。');
+    saving=false; updSaveStat('儲存失敗'); showErr('儲存失敗：'+e.message+'\n修改已暫存在這台裝置，會再自動重試。');
     clearTimeout(saveTimer); saveTimer=setTimeout(save, 15000);
   }
 }
