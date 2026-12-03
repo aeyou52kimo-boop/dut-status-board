@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T10:13:28+08:00",
+ "updatedAt": "2026-12-03T10:15:18+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -4182,7 +4182,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "X86 error",
+           "ev": "omx6xa0ayqedd",
+           "since": "2026-12-03T10:15:18+08:00"
           },
           {
            "s": "UT"
@@ -4200,10 +4203,10 @@
   }
  ],
  "reasons": [
+  "X86 error",
   "PCIE",
   "DDR",
   "Env_check",
-  "X86 error",
   "X86 ping fail",
   "網路尚未處理",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
@@ -8838,6 +8841,21 @@
    "lineId": "W2",
    "rack": "R14",
    "dut": 8
+  },
+  {
+   "id": "omx6xa0ayqedd",
+   "type": "fail",
+   "ts": "2026-12-03T10:15:18+08:00",
+   "reason": "X86 error",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R16",
+   "dut": 6
   }
  ]
 }
