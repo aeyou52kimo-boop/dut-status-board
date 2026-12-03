@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T13:54:28+08:00",
+ "updatedAt": "2026-12-03T13:57:40+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -3031,10 +3031,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "ucboard",
-           "ev": "omx41knp03ldm",
-           "since": "2026-12-01T09:52:15+08:00"
+           "s": "UT"
           },
           {
            "s": "PASS"
@@ -6664,7 +6661,7 @@
    "type": "fail",
    "ts": "2026-12-01T09:52:15+08:00",
    "reason": "ucboard",
-   "status": "open",
+   "status": "closed",
    "by": "yuxiang",
    "shift": "D",
    "floor": "3F",
@@ -6672,7 +6669,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R5",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-03T13:57:40+08:00",
+   "closedBy": "yuxiang"
   },
   {
    "id": "omx41m0i5gog4",
