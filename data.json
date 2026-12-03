@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T13:53:08+08:00",
+ "updatedAt": "2026-12-03T13:53:10+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -3936,10 +3936,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx6eldx55nyq",
-           "since": "2026-12-03T01:32:16+08:00"
+           "s": "UT"
           },
           {
            "s": "FAIL",
@@ -7829,7 +7826,7 @@
    "type": "fail",
    "ts": "2026-12-03T01:32:16+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "N",
    "floor": "3F",
@@ -7837,7 +7834,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R11",
-   "dut": 6
+   "dut": 6,
+   "closedAt": "2026-12-03T13:53:10+08:00",
+   "closedBy": "yuxiang"
   },
   {
    "id": "omx6ep6cdqafo",
