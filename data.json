@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T09:15:22+08:00",
+ "updatedAt": "2026-12-03T09:20:20+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3674,7 +3674,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "Env_check",
+           "ev": "omx6vbbnhcvy7",
+           "since": "2026-12-03T09:20:20+08:00"
           }
          ]
         },
@@ -4080,6 +4083,7 @@
   }
  ],
  "reasons": [
+  "Env_check",
   "PCIE",
   "X86 error",
   "X86 ping fail",
@@ -7795,6 +7799,21 @@
    "lineId": "W2",
    "rack": "R12",
    "dut": 4
+  },
+  {
+   "id": "omx6vbbnhcvy7",
+   "type": "fail",
+   "ts": "2026-12-03T09:20:20+08:00",
+   "reason": "Env_check",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R4",
+   "dut": 8
   }
  ]
 }
