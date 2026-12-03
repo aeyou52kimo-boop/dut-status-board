@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T09:22:33+08:00",
+ "updatedAt": "2026-12-03T09:27:16+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3673,9 +3673,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "Env_check",
-           "ev": "omx6vbbnhcvy7",
-           "since": "2026-12-03T09:20:20+08:00"
+           "reason": "PCIE",
+           "ev": "omx6vk8l8hy9t",
+           "since": "2026-12-03T09:27:16+08:00"
           }
          ]
         },
@@ -4114,8 +4114,8 @@
   }
  ],
  "reasons": [
-  "Env_check",
   "PCIE",
+  "Env_check",
   "X86 error",
   "X86 ping fail",
   "網路尚未處理",
@@ -7838,7 +7838,7 @@
    "type": "fail",
    "ts": "2026-12-03T09:20:20+08:00",
    "reason": "Env_check",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -7846,7 +7846,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R4",
-   "dut": 8
+   "dut": 8,
+   "closedAt": "2026-12-03T09:27:16+08:00",
+   "closedBy": "kenny"
   },
   {
    "id": "omx6vc2nkzmzg",
@@ -8028,6 +8030,21 @@
    "lineId": "W2",
    "rack": "R7",
    "dut": 6
+  },
+  {
+   "id": "omx6vk8l8hy9t",
+   "type": "fail",
+   "ts": "2026-12-03T09:27:16+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R4",
+   "dut": 8
   }
  ]
 }
