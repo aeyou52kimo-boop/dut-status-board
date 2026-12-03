@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T13:57:40+08:00",
- "updatedBy": "yuxiang",
+ "updatedAt": "2026-12-03T14:18:43+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -3857,7 +3857,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx75z1ktzodp",
+           "since": "2026-12-03T14:18:43+08:00"
           },
           {
            "s": "PASS"
@@ -9177,6 +9180,21 @@
    "lineId": "W3",
    "rack": "R14",
    "dut": 1
+  },
+  {
+   "id": "omx75z1ktzodp",
+   "type": "fail",
+   "ts": "2026-12-03T14:18:43+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R12",
+   "dut": 4
   }
  ]
 }
