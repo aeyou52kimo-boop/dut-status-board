@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T13:53:44+08:00",
+ "updatedAt": "2026-12-03T13:53:48+08:00",
  "updatedBy": "yuxiang",
  "floors": [
   {
@@ -3797,16 +3797,10 @@
            "since": "2026-12-03T10:00:10+08:00"
           },
           {
-           "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx6wqoflnnea",
-           "since": "2026-12-03T10:00:16+08:00"
+           "s": "UT"
           },
           {
-           "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx6wqrrr6s9u",
-           "since": "2026-12-03T10:00:21+08:00"
+           "s": "UT"
           },
           {
            "s": "UT"
@@ -8350,7 +8344,7 @@
    "type": "fail",
    "ts": "2026-12-03T10:00:16+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -8358,14 +8352,16 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R8",
-   "dut": 5
+   "dut": 5,
+   "closedAt": "2026-12-03T13:53:48+08:00",
+   "closedBy": "yuxiang"
   },
   {
    "id": "omx6wqrrr6s9u",
    "type": "fail",
    "ts": "2026-12-03T10:00:21+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -8373,7 +8369,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R8",
-   "dut": 6
+   "dut": 6,
+   "closedAt": "2026-12-03T13:53:46+08:00",
+   "closedBy": "yuxiang"
   },
   {
    "id": "omx6wqwb3rk8j",
