@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T10:03:21+08:00",
- "updatedBy": "peimin",
+ "updatedAt": "2026-12-03T10:03:33+08:00",
+ "updatedBy": "kenny",
  "floors": [
   {
    "id": "3F",
@@ -3986,7 +3986,10 @@
            "since": "2026-12-02T19:47:34+08:00"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx6wuwbq10x5",
+           "since": "2026-12-03T10:03:33+08:00"
           }
          ]
         },
@@ -8549,6 +8552,21 @@
    "lineId": "W1",
    "rack": "R6",
    "dut": 5
+  },
+  {
+   "id": "omx6wuwbq10x5",
+   "type": "fail",
+   "ts": "2026-12-03T10:03:33+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R11",
+   "dut": 8
   }
  ]
 }
