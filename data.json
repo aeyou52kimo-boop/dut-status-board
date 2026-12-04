@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T02:48:57+08:00",
+ "updatedAt": "2026-12-05T02:49:07+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3131,7 +3131,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "XL100待確認排除",
+           "ev": "omx9c7x7vkddk",
+           "since": "2026-12-05T02:49:07+08:00"
           },
           {
            "s": "FAIL",
@@ -9819,6 +9822,21 @@
    "lineId": "W1",
    "rack": "R8",
    "dut": 5
+  },
+  {
+   "id": "omx9c7x7vkddk",
+   "type": "fail",
+   "ts": "2026-12-05T02:49:07+08:00",
+   "reason": "XL100待確認排除",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R8",
+   "dut": 2
   }
  ]
 }
