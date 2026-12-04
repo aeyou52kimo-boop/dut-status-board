@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T02:55:06+08:00",
+ "updatedAt": "2026-12-05T02:55:30+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3420,7 +3420,11 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "note": "XL100",
+           "reason": "XL100",
+           "ev": "omx9cg4bs4c62",
+           "since": "2026-12-05T02:55:30+08:00"
           },
           {
            "s": "UT"
@@ -4030,6 +4034,7 @@
   }
  ],
  "reasons": [
+  "XL100",
   "TEMD1",
   "L100待確認排除",
   "XL100待確認排除",
@@ -4086,7 +4091,6 @@
   "PE mobax 驗證中",
   "流量警報",
   "X86",
-  "XL100",
   "acc_setup_check time out",
   "barcode待更換",
   "氣缸伸出異常,無法開櫃檢查(LOCK)",
@@ -9873,6 +9877,22 @@
    "lineId": "W1",
    "rack": "R14",
    "dut": 4
+  },
+  {
+   "id": "omx9cg4bs4c62",
+   "type": "fail",
+   "ts": "2026-12-05T02:55:30+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "note": "XL100",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R16",
+   "dut": 7
   }
  ]
 }
