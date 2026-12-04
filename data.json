@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T08:37:53+08:00",
+ "updatedAt": "2026-12-04T08:37:58+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2390,10 +2390,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "待換水泵",
-           "since": "2026-11-30T11:48:00+08:00",
-           "ev": "x16"
+           "s": "PASS"
           }
          ]
         },
@@ -4333,8 +4330,10 @@
    "rack": "R16",
    "dut": 8,
    "reason": "待換水泵",
-   "status": "open",
-   "src": "Excel 目前狀態"
+   "status": "closed",
+   "src": "Excel 目前狀態",
+   "closedAt": "2026-12-04T08:37:58+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "x17",
@@ -9223,6 +9222,21 @@
    "lineId": "W3",
    "rack": "R16",
    "dut": 7
+  },
+  {
+   "id": "omx898oovmzf9r",
+   "type": "resolve",
+   "ts": "2026-12-04T08:37:58+08:00",
+   "reason": "待換水泵",
+   "ref": "x16",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R16",
+   "dut": 8
   }
  ]
 }
