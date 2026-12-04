@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T17:29:29+08:00",
- "updatedBy": "peimin",
+ "updatedAt": "2026-12-04T17:31:36+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -3567,7 +3567,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "DDR",
+           "ev": "omx8sayb27w5u",
+           "since": "2026-12-04T17:31:36+08:00"
           },
           {
            "s": "UT"
@@ -4017,6 +4020,7 @@
   }
  ],
  "reasons": [
+  "DDR",
   "bent pin",
   "PCIE",
   "TEMD1",
@@ -4025,7 +4029,6 @@
   "VRV",
   "SYS",
   "X86 error",
-  "DDR",
   "Env_check",
   "X86 ping fail",
   "網路尚未處理",
@@ -9695,6 +9698,21 @@
    "lineId": "W4",
    "rack": "R2",
    "dut": 4
+  },
+  {
+   "id": "omx8sayb27w5u",
+   "type": "fail",
+   "ts": "2026-12-04T17:31:36+08:00",
+   "reason": "DDR",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R3",
+   "dut": 3
   }
  ]
 }
