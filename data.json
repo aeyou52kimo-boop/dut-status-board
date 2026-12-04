@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T03:52:12+08:00",
+ "updatedAt": "2026-12-05T04:08:55+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -2975,7 +2975,8 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "PASS",
+           "note": "測試結果pass但有bent pin；已更換轉卡待下次測試結束確認結果。"
           },
           {
            "s": "PASS",
