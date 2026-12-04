@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T08:41:14+08:00",
+ "updatedAt": "2026-12-04T08:41:44+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3831,7 +3831,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx89dis1l6zs",
+           "since": "2026-12-04T08:41:44+08:00"
           },
           {
            "s": "FAIL",
@@ -4012,10 +4015,10 @@
   }
  ],
  "reasons": [
+  "PCIE",
   "TEMPS",
   "VRV",
   "SYS",
-  "PCIE",
   "X86 error",
   "DDR",
   "Env_check",
@@ -9292,6 +9295,21 @@
    "lineId": "W2",
    "rack": "R11",
    "dut": 3
+  },
+  {
+   "id": "omx89dis1l6zs",
+   "type": "fail",
+   "ts": "2026-12-04T08:41:44+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R11",
+   "dut": 6
   }
  ]
 }
