@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T08:53:34+08:00",
- "updatedBy": "kenny",
+ "updatedAt": "2026-12-04T09:04:29+08:00",
+ "updatedBy": "peimin",
  "floors": [
   {
    "id": "3F",
@@ -1616,10 +1616,7 @@
          "name": "R7",
          "cells": [
           {
-           "s": "FAIL",
-           "reason": "下thermal pad",
-           "since": "2026-11-30T11:48:00+08:00",
-           "ev": "x5"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -4188,8 +4185,10 @@
    "rack": "R7",
    "dut": 1,
    "reason": "下thermal pad",
-   "status": "open",
-   "src": "Excel 目前狀態"
+   "status": "closed",
+   "src": "Excel 目前狀態",
+   "closedAt": "2026-12-04T09:04:29+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "x6",
@@ -9363,6 +9362,21 @@
    "lineId": "W2",
    "rack": "R13",
    "dut": 7
+  },
+  {
+   "id": "omx8a6spluknyr",
+   "type": "resolve",
+   "ts": "2026-12-04T09:04:29+08:00",
+   "reason": "下thermal pad",
+   "ref": "x5",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-1",
+   "line": "W8",
+   "lineId": "W8",
+   "rack": "R7",
+   "dut": 1
   }
  ]
 }
