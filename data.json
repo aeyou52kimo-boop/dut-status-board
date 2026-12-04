@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T02:58:08+08:00",
+ "updatedAt": "2026-12-05T03:05:43+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3249,7 +3249,10 @@
            "note": "TEMP"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "TEMP",
+           "ev": "omx9ct94h9av8",
+           "since": "2026-12-05T03:05:43+08:00"
           },
           {
            "s": "PASS"
@@ -4031,6 +4034,7 @@
   }
  ],
  "reasons": [
+  "TEMP",
   "XL100",
   "TEMD1",
   "L100待確認排除",
@@ -4052,7 +4056,6 @@
   "MNL0",
   "HBM03",
   "MAC",
-  "TEMP",
   "XSD",
   "待換載盤",
   "ping fail",
@@ -9908,6 +9911,21 @@
    "lineId": "W4",
    "rack": "R2",
    "dut": 4
+  },
+  {
+   "id": "omx9ct94h9av8",
+   "type": "fail",
+   "ts": "2026-12-05T03:05:43+08:00",
+   "reason": "TEMP",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R11",
+   "dut": 5
   }
  ]
 }
