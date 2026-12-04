@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T08:40:36+08:00",
+ "updatedAt": "2026-12-04T08:41:14+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3819,7 +3819,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "TEMPS",
+           "ev": "omx89cvqwtrxf",
+           "since": "2026-12-04T08:41:14+08:00"
           },
           {
            "s": "PASS"
@@ -4009,6 +4012,7 @@
   }
  ],
  "reasons": [
+  "TEMPS",
   "VRV",
   "SYS",
   "PCIE",
@@ -4021,7 +4025,6 @@
   "MNL0",
   "TEMD1",
   "HBM03",
-  "TEMPS",
   "MAC",
   "TEMP",
   "XSD",
@@ -9274,6 +9277,21 @@
    "lineId": "W2",
    "rack": "R11",
    "dut": 1
+  },
+  {
+   "id": "omx89cvqwtrxf",
+   "type": "fail",
+   "ts": "2026-12-04T08:41:14+08:00",
+   "reason": "TEMPS",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R11",
+   "dut": 3
   }
  ]
 }
