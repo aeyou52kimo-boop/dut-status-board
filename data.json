@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T08:41:53+08:00",
+ "updatedAt": "2026-12-04T08:42:05+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3837,10 +3837,7 @@
            "since": "2026-12-04T08:41:44+08:00"
           },
           {
-           "s": "FAIL",
-           "reason": "X86 error",
-           "ev": "omx62a3id5p8n",
-           "since": "2026-12-02T19:47:34+08:00"
+           "s": "UT"
           },
           {
            "s": "PASS"
@@ -7500,7 +7497,7 @@
    "type": "fail",
    "ts": "2026-12-02T19:47:34+08:00",
    "reason": "X86 error",
-   "status": "open",
+   "status": "closed",
    "by": "yuxiang",
    "shift": "D",
    "floor": "3F",
@@ -7508,7 +7505,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R11",
-   "dut": 7
+   "dut": 7,
+   "closedAt": "2026-12-04T08:42:05+08:00",
+   "closedBy": "kenny"
   },
   {
    "id": "omx62c7kx6apx",
