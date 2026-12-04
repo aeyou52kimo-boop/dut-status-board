@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T16:00:50+08:00",
+ "updatedAt": "2026-12-04T17:29:07+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2983,7 +2983,8 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "PASS",
+           "note": "關站，12/5 bojay要查修，查修完畢再開站"
           },
           {
            "s": "PASS"
