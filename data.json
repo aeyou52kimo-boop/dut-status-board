@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T04:33:47+08:00",
+ "updatedAt": "2026-12-05T04:42:27+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3617,7 +3617,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "CMDK POWER ON FAIL",
+           "ev": "omx9g9nr46a68",
+           "since": "2026-12-05T04:42:27+08:00"
           },
           {
            "s": "PASS"
@@ -4044,6 +4047,7 @@
   }
  ],
  "reasons": [
+  "CMDK POWER ON FAIL",
   "TEMP",
   "check uart device usb 沒插好，待確認下次測試結果",
   "DDR",
@@ -10017,6 +10021,21 @@
    "lineId": "W2",
    "rack": "R4",
    "dut": 4
+  },
+  {
+   "id": "omx9g9nr46a68",
+   "type": "fail",
+   "ts": "2026-12-05T04:42:27+08:00",
+   "reason": "CMDK POWER ON FAIL",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R4",
+   "dut": 2
   }
  ]
 }
