@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T09:33:00+08:00",
+ "updatedAt": "2026-12-04T09:33:02+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3029,11 +3029,8 @@
            "s": "UT"
           },
           {
-           "s": "FAIL",
-           "note": "ㄐ",
-           "reason": "VRV 過熱降載",
-           "ev": "omx41mfyfqhr6",
-           "since": "2026-12-01T09:53:38+08:00"
+           "s": "PASS",
+           "note": "ㄐ"
           },
           {
            "s": "PASS"
@@ -6706,7 +6703,7 @@
    "type": "fail",
    "ts": "2026-12-01T09:53:38+08:00",
    "reason": "VRV 過熱降載",
-   "status": "open",
+   "status": "closed",
    "by": "yuxiang",
    "shift": "D",
    "note": "ㄐ",
@@ -6715,7 +6712,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R5",
-   "dut": 7
+   "dut": 7,
+   "closedAt": "2026-12-04T09:33:02+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx424ypbm9s7",
@@ -9420,6 +9419,22 @@
    "lineId": "W1",
    "rack": "R5",
    "dut": 5
+  },
+  {
+   "id": "omx8b7i7e4gxir",
+   "type": "resolve",
+   "ts": "2026-12-04T09:33:02+08:00",
+   "reason": "VRV 過熱降載",
+   "ref": "omx41mfyfqhr6",
+   "by": "",
+   "shift": "D",
+   "note": "ㄐ",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R5",
+   "dut": 7
   }
  ]
 }
