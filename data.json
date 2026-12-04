@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T04:28:35+08:00",
+ "updatedAt": "2026-12-05T04:31:38+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3604,9 +3604,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "check uart device",
-           "ev": "omx9fdxpcc7y6",
-           "since": "2026-12-05T04:17:47+08:00"
+           "reason": "check uart device usb 沒插好，待確認下次測試結果",
+           "ev": "omx9fvr228jrn",
+           "since": "2026-12-05T04:31:38+08:00"
           }
          ]
         },
@@ -4041,6 +4041,7 @@
   }
  ],
  "reasons": [
+  "check uart device usb 沒插好，待確認下次測試結果",
   "DDR",
   "check uart device",
   "bent pin",
@@ -9957,7 +9958,7 @@
    "type": "fail",
    "ts": "2026-12-05T04:17:47+08:00",
    "reason": "check uart device",
-   "status": "open",
+   "status": "closed",
    "by": "方成泓",
    "shift": "N",
    "floor": "3F",
@@ -9965,7 +9966,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R3",
-   "dut": 8
+   "dut": 8,
+   "closedAt": "2026-12-05T04:31:38+08:00",
+   "closedBy": "方成泓"
   },
   {
    "id": "omx9fqgkt25q4",
@@ -9981,6 +9984,21 @@
    "lineId": "W2",
    "rack": "R3",
    "dut": 2
+  },
+  {
+   "id": "omx9fvr228jrn",
+   "type": "fail",
+   "ts": "2026-12-05T04:31:38+08:00",
+   "reason": "check uart device usb 沒插好，待確認下次測試結果",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R3",
+   "dut": 8
   }
  ]
 }
