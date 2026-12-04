@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T03:43:47+08:00",
+ "updatedAt": "2026-12-05T03:51:25+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -2386,7 +2386,7 @@
           },
           {
            "s": "FAIL",
-           "note": "等產測測完要檢查",
+           "note": "等產測測完要檢查：無測試，轉卡Connect溝槽內有銅箔異物，已更換轉卡。",
            "reason": "bent pin",
            "ev": "omx8on9s05689",
            "since": "2026-12-04T15:49:13+08:00"
@@ -4037,6 +4037,7 @@
   }
  ],
  "reasons": [
+  "bent pin",
   "TEMP",
   "XL100",
   "TEMD1",
@@ -4046,7 +4047,6 @@
   "bent pin again",
   "X86 urcable",
   "DDR",
-  "bent pin",
   "PCIE",
   "TE",
   "VRV",
@@ -9702,7 +9702,7 @@
    "status": "open",
    "by": "peimin",
    "shift": "D",
-   "note": "等產測測完要檢查",
+   "note": "等產測測完要檢查：無測試，轉卡Connect溝槽內有銅箔異物，已更換轉卡。",
    "floor": "3F",
    "zone": "Zone3-3",
    "line": "W3",
