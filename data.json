@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T23:44:19+08:00",
+ "updatedAt": "2026-12-05T01:38:30+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -2127,10 +2127,10 @@
           },
           {
            "s": "FAIL",
-           "note": "等產測測完要檢查",
-           "reason": "bent pin",
-           "ev": "omx8ol9xcsxln",
-           "since": "2026-12-04T15:47:40+08:00"
+           "note": "等產測測完要檢查 ；測試結果PASS,但DUT和轉卡仍然有bent pin，再換一次轉卡，再投入一輪測試，會切手動，測試結束要再檢查。",
+           "reason": "bent pin again",
+           "ev": "omx99p3ymwxif",
+           "since": "2026-12-05T01:38:30+08:00"
           },
           {
            "s": "FAIL",
@@ -4017,6 +4017,7 @@
   }
  ],
  "reasons": [
+  "bent pin again",
   "X86 urcable",
   "DDR",
   "bent pin",
@@ -9624,7 +9625,7 @@
    "type": "fail",
    "ts": "2026-12-04T15:47:40+08:00",
    "reason": "bent pin",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
@@ -9633,7 +9634,9 @@
    "lineId": "W3",
    "rack": "R8",
    "dut": 2,
-   "note": "等產測測完要檢查"
+   "note": "等產測測完要檢查",
+   "closedAt": "2026-12-05T01:38:30+08:00",
+   "closedBy": "方成泓"
   },
   {
    "id": "omx8oli933pww",
@@ -9746,6 +9749,22 @@
    "lineId": "W3",
    "rack": "R3",
    "dut": 7
+  },
+  {
+   "id": "omx99p3ymwxif",
+   "type": "fail",
+   "ts": "2026-12-05T01:38:30+08:00",
+   "reason": "bent pin again",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "note": "等產測測完要檢查 ；測試結果PASS,但DUT和轉卡仍然有bent pin，再換一次轉卡，再投入一輪測試，會切手動，測試結束要再檢查。",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R8",
+   "dut": 2
   }
  ]
 }
