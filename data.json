@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T02:02:59+08:00",
+ "updatedAt": "2026-12-05T02:43:07+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -2226,7 +2226,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "note": "尚未處理",
+           "reason": "TEMPS",
+           "ev": "omx9c074lyj6f",
+           "since": "2026-12-05T02:43:07+08:00"
           },
           {
            "s": "PASS"
@@ -4014,6 +4018,7 @@
   }
  ],
  "reasons": [
+  "TEMPS",
   "bent pin again",
   "X86 urcable",
   "DDR",
@@ -4021,7 +4026,6 @@
   "PCIE",
   "TEMD1",
   "TE",
-  "TEMPS",
   "VRV",
   "SYS",
   "X86 error",
@@ -9779,6 +9783,22 @@
    "line": "W3",
    "lineId": "W3",
    "rack": "R8",
+   "dut": 3
+  },
+  {
+   "id": "omx9c074lyj6f",
+   "type": "fail",
+   "ts": "2026-12-05T02:43:07+08:00",
+   "reason": "TEMPS",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "note": "尚未處理",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R11",
    "dut": 3
   }
  ]
