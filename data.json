@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T15:49:30+08:00",
+ "updatedAt": "2026-12-04T15:58:38+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -1982,7 +1982,7 @@
           },
           {
            "s": "PASS",
-           "note": "查thermal pad和流量後，開站測試有pass"
+           "note": "等3-7確認完bent pin 就可以開站了"
           },
           {
            "s": "PASS"
