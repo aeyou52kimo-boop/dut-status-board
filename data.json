@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T17:31:36+08:00",
+ "updatedAt": "2026-12-04T17:32:47+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3545,9 +3545,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "X86 ping fail",
-           "ev": "omx4gv8d316i3",
-           "since": "2026-12-01T17:00:22+08:00"
+           "reason": "X86 urcable",
+           "ev": "omx8scgpwk94m",
+           "since": "2026-12-04T17:32:47+08:00"
           },
           {
            "s": "PASS"
@@ -4020,6 +4020,7 @@
   }
  ],
  "reasons": [
+  "X86 urcable",
   "DDR",
   "bent pin",
   "PCIE",
@@ -7067,7 +7068,7 @@
    "type": "fail",
    "ts": "2026-12-01T17:00:22+08:00",
    "reason": "X86 ping fail",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -7075,7 +7076,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R2",
-   "dut": 6
+   "dut": 6,
+   "closedAt": "2026-12-04T17:32:47+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx4ijm0r0isp",
@@ -9713,6 +9716,21 @@
    "lineId": "W2",
    "rack": "R3",
    "dut": 3
+  },
+  {
+   "id": "omx8scgpwk94m",
+   "type": "fail",
+   "ts": "2026-12-04T17:32:47+08:00",
+   "reason": "X86 urcable",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R2",
+   "dut": 6
   }
  ]
 }
