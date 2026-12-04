@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T02:01:26+08:00",
+ "updatedAt": "2026-12-05T02:02:59+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -1982,7 +1982,7 @@
           },
           {
            "s": "PASS",
-           "note": "等3-7確認完bent pin 就可以開站了"
+           "note": "等3-7確認完bent pin 就可以開站了；DUT7 OK，恢復開站"
           },
           {
            "s": "PASS"
