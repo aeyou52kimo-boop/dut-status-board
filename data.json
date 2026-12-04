@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T08:49:37+08:00",
+ "updatedAt": "2026-12-04T08:50:33+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3901,7 +3901,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "PCIE",
+           "ev": "omx89ovpnqi72",
+           "since": "2026-12-04T08:50:33+08:00"
           },
           {
            "s": "UT"
@@ -4015,9 +4018,9 @@
   }
  ],
  "reasons": [
+  "PCIE",
   "TEMD1",
   "TE",
-  "PCIE",
   "TEMPS",
   "VRV",
   "SYS",
@@ -9345,6 +9348,21 @@
    "lineId": "W2",
    "rack": "R13",
    "dut": 5
+  },
+  {
+   "id": "omx89ovpnqi72",
+   "type": "fail",
+   "ts": "2026-12-04T08:50:33+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R13",
+   "dut": 7
   }
  ]
 }
