@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T04:19:33+08:00",
+ "updatedAt": "2026-12-05T04:27:31+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3582,7 +3582,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "DDR",
+           "ev": "omx9fqgkt25q4",
+           "since": "2026-12-05T04:27:31+08:00"
           },
           {
            "s": "FAIL",
@@ -4041,6 +4044,7 @@
   }
  ],
  "reasons": [
+  "DDR",
   "check uart device",
   "bent pin",
   "TEMP",
@@ -4051,7 +4055,6 @@
   "TEMPS",
   "bent pin again",
   "X86 urcable",
-  "DDR",
   "PCIE",
   "TE",
   "VRV",
@@ -9964,6 +9967,21 @@
    "lineId": "W2",
    "rack": "R3",
    "dut": 8
+  },
+  {
+   "id": "omx9fqgkt25q4",
+   "type": "fail",
+   "ts": "2026-12-05T04:27:31+08:00",
+   "reason": "DDR",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R3",
+   "dut": 2
   }
  ]
 }
