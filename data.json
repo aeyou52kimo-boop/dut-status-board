@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T02:43:07+08:00",
+ "updatedAt": "2026-12-05T02:47:07+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3143,8 +3143,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "PCIE"
+           "s": "FAIL",
+           "note": "PCIE",
+           "reason": "XL100待確認排除",
+           "ev": "omx9c5c1kht37",
+           "since": "2026-12-05T02:47:07+08:00"
           },
           {
            "s": "UT"
@@ -4018,6 +4021,7 @@
   }
  ],
  "reasons": [
+  "XL100待確認排除",
   "TEMPS",
   "bent pin again",
   "X86 urcable",
@@ -4046,7 +4050,6 @@
   "cmdk待更換",
   "壓合異常，待Bojay換料",
   "temp",
-  "XL100待確認排除",
   "已查thermal pad流量 待N",
   "待換水泵",
   "待換thermal pad(受損)",
@@ -9800,6 +9803,22 @@
    "lineId": "W3",
    "rack": "R11",
    "dut": 3
+  },
+  {
+   "id": "omx9c5c1kht37",
+   "type": "fail",
+   "ts": "2026-12-05T02:47:07+08:00",
+   "reason": "XL100待確認排除",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "note": "PCIE",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R8",
+   "dut": 5
   }
  ]
 }
