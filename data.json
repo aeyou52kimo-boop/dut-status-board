@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T02:53:14+08:00",
+ "updatedAt": "2026-12-05T02:53:49+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3347,7 +3347,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "TEMD1",
+           "ev": "omx9cdyr4uvwl",
+           "since": "2026-12-05T02:53:49+08:00"
           },
           {
            "s": "PASS"
@@ -4027,6 +4030,7 @@
   }
  ],
  "reasons": [
+  "TEMD1",
   "L100待確認排除",
   "XL100待確認排除",
   "TEMPS",
@@ -4035,7 +4039,6 @@
   "DDR",
   "bent pin",
   "PCIE",
-  "TEMD1",
   "TE",
   "VRV",
   "SYS",
@@ -9855,6 +9858,21 @@
    "lineId": "W1",
    "rack": "R13",
    "dut": 3
+  },
+  {
+   "id": "omx9cdyr4uvwl",
+   "type": "fail",
+   "ts": "2026-12-05T02:53:49+08:00",
+   "reason": "TEMD1",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R14",
+   "dut": 4
   }
  ]
 }
