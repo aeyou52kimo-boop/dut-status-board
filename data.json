@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T17:29:24+08:00",
+ "updatedAt": "2026-12-04T17:29:29+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3195,7 +3195,8 @@
            "note": "PCIE"
           },
           {
-           "s": "PASS"
+           "s": "PASS",
+           "note": "關站，12/5 bojay要查修，查修完畢再開站"
           }
          ]
         },
