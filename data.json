@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T09:04:48+08:00",
+ "updatedAt": "2026-12-04T09:06:49+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -1915,7 +1915,8 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "PASS",
+           "note": "已換水泵，待觀察"
           },
           {
            "s": "PASS"
