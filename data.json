@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T02:47:07+08:00",
+ "updatedAt": "2026-12-05T02:48:51+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3205,7 +3205,7 @@
          "name": "R10",
          "cells": [
           {
-           "s": "UT"
+           "s": "PASS"
           },
           {
            "s": "PASS"
