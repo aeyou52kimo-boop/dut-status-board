@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T08:43:23+08:00",
+ "updatedAt": "2026-12-04T08:49:01+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3892,7 +3892,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "TE",
+           "ev": "omx89mwgs18my",
+           "since": "2026-12-04T08:49:01+08:00"
           },
           {
            "s": "UT"
@@ -4012,6 +4015,7 @@
   }
  ],
  "reasons": [
+  "TE",
   "PCIE",
   "TEMPS",
   "VRV",
@@ -9309,6 +9313,21 @@
    "lineId": "W2",
    "rack": "R11",
    "dut": 6
+  },
+  {
+   "id": "omx89mwgs18my",
+   "type": "fail",
+   "ts": "2026-12-04T08:49:01+08:00",
+   "reason": "TE",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R13",
+   "dut": 5
   }
  ]
 }
