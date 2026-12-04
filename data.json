@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T02:55:30+08:00",
+ "updatedAt": "2026-12-05T02:58:08+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -2518,11 +2518,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "note": "等產測測完要檢查",
-           "reason": "bent pin",
-           "ev": "omx8onmzt3bll",
-           "since": "2026-12-04T15:49:30+08:00"
+           "s": "PASS",
+           "note": "等產測測完要檢查：測試結果Pass，DUT connect良好，轉卡Connect良好。"
           },
           {
            "s": "PASS"
@@ -9712,7 +9709,7 @@
    "type": "fail",
    "ts": "2026-12-04T15:49:30+08:00",
    "reason": "bent pin",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "note": "等產測測完要檢查",
@@ -9721,7 +9718,9 @@
    "line": "W4",
    "lineId": "W4",
    "rack": "R2",
-   "dut": 4
+   "dut": 4,
+   "closedAt": "2026-12-05T02:58:08+08:00",
+   "closedBy": "方成泓"
   },
   {
    "id": "omx8sayb27w5u",
@@ -9893,6 +9892,22 @@
    "lineId": "W1",
    "rack": "R16",
    "dut": 7
+  },
+  {
+   "id": "omx9cjie2gvgwr",
+   "type": "resolve",
+   "ts": "2026-12-05T02:58:08+08:00",
+   "reason": "bent pin",
+   "ref": "omx8onmzt3bll",
+   "by": "方成泓",
+   "shift": "N",
+   "note": "等產測測完要檢查：測試結果Pass，DUT connect良好，轉卡Connect良好。",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R2",
+   "dut": 4
   }
  ]
 }
