@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T08:49:01+08:00",
+ "updatedAt": "2026-12-04T08:49:37+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3893,9 +3893,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "TE",
-           "ev": "omx89mwgs18my",
-           "since": "2026-12-04T08:49:01+08:00"
+           "reason": "TEMD1",
+           "ev": "omx89nnwj1pvf",
+           "since": "2026-12-04T08:49:37+08:00"
           },
           {
            "s": "UT"
@@ -4015,6 +4015,7 @@
   }
  ],
  "reasons": [
+  "TEMD1",
   "TE",
   "PCIE",
   "TEMPS",
@@ -4027,7 +4028,6 @@
   "網路尚未處理",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
   "MNL0",
-  "TEMD1",
   "HBM03",
   "MAC",
   "TEMP",
@@ -9319,6 +9319,23 @@
    "type": "fail",
    "ts": "2026-12-04T08:49:01+08:00",
    "reason": "TE",
+   "status": "closed",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R13",
+   "dut": 5,
+   "closedAt": "2026-12-04T08:49:37+08:00",
+   "closedBy": "kenny"
+  },
+  {
+   "id": "omx89nnwj1pvf",
+   "type": "fail",
+   "ts": "2026-12-04T08:49:37+08:00",
+   "reason": "TEMD1",
    "status": "open",
    "by": "kenny",
    "shift": "D",
