@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T15:47:50+08:00",
+ "updatedAt": "2026-12-04T15:48:35+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2126,6 +2126,7 @@
           },
           {
            "s": "FAIL",
+           "note": "等產測測完要檢查",
            "reason": "bent pin",
            "ev": "omx8ol9xcsxln",
            "since": "2026-12-04T15:47:40+08:00"
@@ -9607,7 +9608,8 @@
    "line": "W3",
    "lineId": "W3",
    "rack": "R8",
-   "dut": 2
+   "dut": 2,
+   "note": "等產測測完要檢查"
   },
   {
    "id": "omx8oli933pww",
