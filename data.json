@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T09:38:47+08:00",
+ "updatedAt": "2026-12-04T09:38:51+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3179,16 +3179,10 @@
            "s": "UT"
           },
           {
-           "s": "FAIL",
-           "reason": "VRV",
-           "ev": "omx5ep2pyzbf4",
-           "since": "2026-12-02T08:47:22+08:00"
+           "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "VRV",
-           "ev": "omx5ervmah5ma",
-           "since": "2026-12-02T08:49:33+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -7226,7 +7220,7 @@
    "type": "fail",
    "ts": "2026-12-02T08:47:22+08:00",
    "reason": "VRV",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -7234,14 +7228,16 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R10",
-   "dut": 2
+   "dut": 2,
+   "closedAt": "2026-12-04T09:38:49+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx5ervmah5ma",
    "type": "fail",
    "ts": "2026-12-02T08:49:33+08:00",
    "reason": "VRV",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -7249,7 +7245,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R10",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-04T09:38:51+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx5esn2duwwd",
@@ -9477,6 +9475,36 @@
    "lineId": "W1",
    "rack": "R17",
    "dut": 6
+  },
+  {
+   "id": "omx8bey8g12cvr",
+   "type": "resolve",
+   "ts": "2026-12-04T09:38:49+08:00",
+   "reason": "VRV",
+   "ref": "omx5ep2pyzbf4",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R10",
+   "dut": 2
+  },
+  {
+   "id": "omx8bez5c3r9er",
+   "type": "resolve",
+   "ts": "2026-12-04T09:38:51+08:00",
+   "reason": "VRV",
+   "ref": "omx5ervmah5ma",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R10",
+   "dut": 3
   }
  ]
 }
