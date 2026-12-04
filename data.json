@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T08:40:06+08:00",
+ "updatedAt": "2026-12-04T08:40:36+08:00",
  "updatedBy": "kenny",
  "floors": [
   {
@@ -3810,7 +3810,10 @@
          "name": "R11",
          "cells": [
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "VRV",
+           "ev": "omx89c2eix6sw",
+           "since": "2026-12-04T08:40:36+08:00"
           },
           {
            "s": "PASS"
@@ -4006,6 +4009,7 @@
   }
  ],
  "reasons": [
+  "VRV",
   "SYS",
   "PCIE",
   "X86 error",
@@ -4016,7 +4020,6 @@
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
   "MNL0",
   "TEMD1",
-  "VRV",
   "HBM03",
   "TEMPS",
   "MAC",
@@ -9255,6 +9258,21 @@
    "line": "W3",
    "lineId": "W3",
    "rack": "R14",
+   "dut": 1
+  },
+  {
+   "id": "omx89c2eix6sw",
+   "type": "fail",
+   "ts": "2026-12-04T08:40:36+08:00",
+   "reason": "VRV",
+   "status": "open",
+   "by": "kenny",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R11",
    "dut": 1
   }
  ]
