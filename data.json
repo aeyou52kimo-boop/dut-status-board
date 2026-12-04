@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T04:27:31+08:00",
+ "updatedAt": "2026-12-05T04:28:35+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3588,10 +3588,7 @@
            "since": "2026-12-05T04:27:31+08:00"
           },
           {
-           "s": "FAIL",
-           "reason": "DDR",
-           "ev": "omx8sayb27w5u",
-           "since": "2026-12-04T17:31:36+08:00"
+           "s": "UT"
           },
           {
            "s": "PASS"
@@ -9741,7 +9738,7 @@
    "type": "fail",
    "ts": "2026-12-04T17:31:36+08:00",
    "reason": "DDR",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -9749,7 +9746,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R3",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-05T04:28:35+08:00",
+   "closedBy": "方成泓"
   },
   {
    "id": "omx8scgpwk94m",
