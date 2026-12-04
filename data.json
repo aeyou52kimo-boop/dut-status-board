@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T04:31:38+08:00",
+ "updatedAt": "2026-12-05T04:33:32+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3623,7 +3623,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "TEMP",
+           "ev": "omx9fy73j93ze",
+           "since": "2026-12-05T04:33:32+08:00"
           },
           {
            "s": "PASS"
@@ -4041,11 +4044,11 @@
   }
  ],
  "reasons": [
+  "TEMP",
   "check uart device usb 沒插好，待確認下次測試結果",
   "DDR",
   "check uart device",
   "bent pin",
-  "TEMP",
   "XL100",
   "TEMD1",
   "L100待確認排除",
@@ -9999,6 +10002,21 @@
    "lineId": "W2",
    "rack": "R3",
    "dut": 8
+  },
+  {
+   "id": "omx9fy73j93ze",
+   "type": "fail",
+   "ts": "2026-12-05T04:33:32+08:00",
+   "reason": "TEMP",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R4",
+   "dut": 4
   }
  ]
 }
