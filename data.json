@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T04:16:23+08:00",
+ "updatedAt": "2026-12-05T04:17:47+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -3603,7 +3603,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "check uart device",
+           "ev": "omx9fdxpcc7y6",
+           "since": "2026-12-05T04:17:47+08:00"
           }
          ]
         },
@@ -4038,6 +4041,7 @@
   }
  ],
  "reasons": [
+  "check uart device",
   "bent pin",
   "TEMP",
   "XL100",
@@ -9945,6 +9949,21 @@
    "lineId": "W1",
    "rack": "R11",
    "dut": 6
+  },
+  {
+   "id": "omx9fdxpcc7y6",
+   "type": "fail",
+   "ts": "2026-12-05T04:17:47+08:00",
+   "reason": "check uart device",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R3",
+   "dut": 8
   }
  ]
 }
