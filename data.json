@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T08:37:58+08:00",
+ "updatedAt": "2026-12-04T08:38:30+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2310,8 +2310,11 @@
          "name": "R14",
          "cells": [
           {
-           "s": "PASS",
-           "note": "偷開觀察"
+           "s": "FAIL",
+           "note": "偷開觀察",
+           "reason": "SYS",
+           "ev": "omx899dlqkxji",
+           "since": "2026-12-04T08:38:30+08:00"
           },
           {
            "s": "PASS"
@@ -4003,6 +4006,7 @@
   }
  ],
  "reasons": [
+  "SYS",
   "PCIE",
   "X86 error",
   "DDR",
@@ -4085,7 +4089,6 @@
   "eth",
   "流量異常",
   "電機負極限異常",
-  "SYS",
   "壓合警報異常",
   "L100待確認排除",
   "治具流量計警報",
@@ -9237,6 +9240,22 @@
    "lineId": "W3",
    "rack": "R16",
    "dut": 8
+  },
+  {
+   "id": "omx899dlqkxji",
+   "type": "fail",
+   "ts": "2026-12-04T08:38:30+08:00",
+   "reason": "SYS",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "note": "偷開觀察",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R14",
+   "dut": 1
   }
  ]
 }
