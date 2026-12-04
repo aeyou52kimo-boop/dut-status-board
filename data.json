@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-04T15:48:40+08:00",
+ "updatedAt": "2026-12-04T15:49:00+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -1994,7 +1994,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "note": "等產測測完要檢查",
+           "reason": "bent pin",
+           "ev": "omx8on04icsnj",
+           "since": "2026-12-04T15:49:00+08:00"
           },
           {
            "s": "PASS"
@@ -9627,6 +9631,22 @@
    "rack": "R8",
    "dut": 3,
    "note": "等產測測完要檢查"
+  },
+  {
+   "id": "omx8on04icsnj",
+   "type": "fail",
+   "ts": "2026-12-04T15:49:00+08:00",
+   "reason": "bent pin",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "note": "等產測測完要檢查",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R3",
+   "dut": 7
   }
  ]
 }
