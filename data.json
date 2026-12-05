@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T09:03:43+08:00",
+ "updatedAt": "2026-12-05T09:04:47+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3112,7 +3112,10 @@
            "since": "2026-12-05T08:53:35+08:00"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "Bojay 查修",
+           "ev": "omx9pn197xi0s",
+           "since": "2026-12-05T09:04:47+08:00"
           },
           {
            "s": "PASS"
@@ -4033,6 +4036,7 @@
   }
  ],
  "reasons": [
+  "Bojay 查修",
   "MNM",
   "N100",
   "XL100",
@@ -10143,6 +10147,21 @@
    "lineId": "W1",
    "rack": "R17",
    "dut": 8
+  },
+  {
+   "id": "omx9pn197xi0s",
+   "type": "fail",
+   "ts": "2026-12-05T09:04:47+08:00",
+   "reason": "Bojay 查修",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R7",
+   "dut": 5
   }
  ]
 }
