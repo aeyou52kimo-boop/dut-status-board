@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T09:09:24+08:00",
+ "updatedAt": "2026-12-05T09:09:45+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3800,7 +3800,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "CMDK I2C",
+           "ev": "omx9ptephfzc5",
+           "since": "2026-12-05T09:09:45+08:00"
           }
          ]
         },
@@ -4045,6 +4048,7 @@
   }
  ],
  "reasons": [
+  "CMDK I2C",
   "PCIE",
   "SYS",
   "TEMP",
@@ -10267,6 +10271,21 @@
    "lineId": "W2",
    "rack": "R9",
    "dut": 4
+  },
+  {
+   "id": "omx9ptephfzc5",
+   "type": "fail",
+   "ts": "2026-12-05T09:09:45+08:00",
+   "reason": "CMDK I2C",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R9",
+   "dut": 8
   }
  ]
 }
