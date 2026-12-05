@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T09:05:15+08:00",
+ "updatedAt": "2026-12-05T09:06:11+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3509,9 +3509,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx8cn3i7tfqp",
-           "since": "2026-12-04T10:13:09+08:00"
+           "reason": "TEMP",
+           "ev": "omx9pou3pwebp",
+           "since": "2026-12-05T09:06:11+08:00"
           },
           {
            "s": "PASS"
@@ -4037,13 +4037,13 @@
   }
  ],
  "reasons": [
+  "TEMP",
   "Bojay 查修",
   "MNM",
   "N100",
   "XL100",
   "L100",
   "CMDK POWER ON FAIL",
-  "TEMP",
   "check uart device usb 沒插好，待確認下次測試結果",
   "DDR",
   "check uart device",
@@ -9614,7 +9614,7 @@
    "type": "fail",
    "ts": "2026-12-04T10:13:09+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -9622,7 +9622,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R1",
-   "dut": 4
+   "dut": 4,
+   "closedAt": "2026-12-05T09:06:11+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx8fku9nuu1j",
@@ -10163,6 +10165,21 @@
    "lineId": "W1",
    "rack": "R7",
    "dut": 5
+  },
+  {
+   "id": "omx9pou3pwebp",
+   "type": "fail",
+   "ts": "2026-12-05T09:06:11+08:00",
+   "reason": "TEMP",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R1",
+   "dut": 4
   }
  ]
 }
