@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T09:09:01+08:00",
+ "updatedAt": "2026-12-05T09:09:24+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3786,10 +3786,9 @@
           },
           {
            "s": "FAIL",
-           "note": "X86 err",
-           "reason": "X86 error",
-           "ev": "omx62lxs3hn34",
-           "since": "2026-12-02T19:56:47+08:00"
+           "reason": "PCIE",
+           "ev": "omx9psyrwrl5e",
+           "since": "2026-12-05T09:09:24+08:00"
           },
           {
            "s": "PASS"
@@ -4046,8 +4045,8 @@
   }
  ],
  "reasons": [
-  "SYS",
   "PCIE",
+  "SYS",
   "TEMP",
   "Bojay 查修",
   "MNM",
@@ -7654,7 +7653,7 @@
    "type": "fail",
    "ts": "2026-12-02T19:56:47+08:00",
    "reason": "X86 error",
-   "status": "open",
+   "status": "closed",
    "by": "yuxiang",
    "shift": "D",
    "note": "X86 err",
@@ -7663,7 +7662,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R9",
-   "dut": 4
+   "dut": 4,
+   "closedAt": "2026-12-05T09:09:24+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx62qlcjzs6s",
@@ -10251,6 +10252,21 @@
    "lineId": "W2",
    "rack": "R9",
    "dut": 1
+  },
+  {
+   "id": "omx9psyrwrl5e",
+   "type": "fail",
+   "ts": "2026-12-05T09:09:24+08:00",
+   "reason": "PCIE",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R9",
+   "dut": 4
   }
  ]
 }
