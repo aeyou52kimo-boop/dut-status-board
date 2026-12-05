@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T09:08:32+08:00",
+ "updatedAt": "2026-12-05T09:09:01+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3773,7 +3773,10 @@
          "name": "R9",
          "cells": [
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "SYS",
+           "ev": "omx9psh48norr",
+           "since": "2026-12-05T09:09:01+08:00"
           },
           {
            "s": "PASS"
@@ -10233,6 +10236,21 @@
    "lineId": "W2",
    "rack": "R6",
    "dut": 8
+  },
+  {
+   "id": "omx9psh48norr",
+   "type": "fail",
+   "ts": "2026-12-05T09:09:01+08:00",
+   "reason": "SYS",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R9",
+   "dut": 1
   }
  ]
 }
