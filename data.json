@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T09:10:03+08:00",
+ "updatedAt": "2026-12-05T17:27:30+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2039,7 +2039,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "Mac 網口指示燈不亮",
+           "ev": "omxa7lj37m1hq",
+           "since": "2026-12-05T17:27:30+08:00"
           },
           {
            "s": "PASS"
@@ -4048,6 +4051,7 @@
   }
  ],
  "reasons": [
+  "Mac 網口指示燈不亮",
   "CMDK I2C",
   "PCIE",
   "SYS",
@@ -10286,6 +10290,21 @@
    "lineId": "W2",
    "rack": "R9",
    "dut": 8
+  },
+  {
+   "id": "omxa7lj37m1hq",
+   "type": "fail",
+   "ts": "2026-12-05T17:27:30+08:00",
+   "reason": "Mac 網口指示燈不亮",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R5",
+   "dut": 2
   }
  ]
 }
