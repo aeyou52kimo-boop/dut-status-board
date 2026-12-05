@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T08:54:00+08:00",
+ "updatedAt": "2026-12-05T08:54:08+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3144,10 +3144,7 @@
            "since": "2026-12-05T08:54:00+08:00"
           },
           {
-           "s": "FAIL",
-           "reason": "待換載盤",
-           "ev": "omx4b0w9g8e0e",
-           "since": "2026-12-01T14:16:49+08:00"
+           "s": "UT"
           },
           {
            "s": "PASS"
@@ -6964,7 +6961,7 @@
    "type": "fail",
    "ts": "2026-12-01T14:16:49+08:00",
    "reason": "待換載盤",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -6972,7 +6969,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R8",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-05T08:54:08+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx4b1en8lao9",
