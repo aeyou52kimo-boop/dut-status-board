@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T08:53:35+08:00",
+ "updatedAt": "2026-12-05T08:54:00+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3139,9 +3139,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "XL100待確認排除",
-           "ev": "omx9c7x7vkddk",
-           "since": "2026-12-05T02:49:07+08:00"
+           "reason": "XL100",
+           "ev": "omx9p95dzcvwb",
+           "since": "2026-12-05T08:54:00+08:00"
           },
           {
            "s": "FAIL",
@@ -4056,8 +4056,8 @@
   }
  ],
  "reasons": [
-  "N100",
   "XL100",
+  "N100",
   "L100",
   "CMDK POWER ON FAIL",
   "TEMP",
@@ -9868,7 +9868,7 @@
    "type": "fail",
    "ts": "2026-12-05T02:49:07+08:00",
    "reason": "XL100待確認排除",
-   "status": "open",
+   "status": "closed",
    "by": "方成泓",
    "shift": "N",
    "floor": "3F",
@@ -9876,7 +9876,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R8",
-   "dut": 2
+   "dut": 2,
+   "closedAt": "2026-12-05T08:54:00+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx9cazbq0h7s",
@@ -10092,6 +10094,21 @@
    "lineId": "W1",
    "rack": "R7",
    "dut": 4
+  },
+  {
+   "id": "omx9p95dzcvwb",
+   "type": "fail",
+   "ts": "2026-12-05T08:54:00+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R8",
+   "dut": 2
   }
  ]
 }
