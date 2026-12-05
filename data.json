@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T09:03:33+08:00",
+ "updatedAt": "2026-12-05T09:03:39+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3472,8 +3472,7 @@
            "s": "UT"
           },
           {
-           "s": "PASS",
-           "note": "TEMD1"
+           "s": "PASS"
           },
           {
            "s": "PASS"
