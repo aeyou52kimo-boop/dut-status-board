@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T08:58:03+08:00",
+ "updatedAt": "2026-12-05T08:58:13+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2975,8 +2975,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "測試結果pass但有bent pin；已更換轉卡待下次測試結束確認結果。"
+           "s": "PASS"
           },
           {
            "s": "PASS",
