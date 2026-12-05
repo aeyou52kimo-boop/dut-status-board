@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T08:58:44+08:00",
+ "updatedAt": "2026-12-05T08:58:51+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2990,8 +2990,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "關站，12/5 bojay要查修，查修完畢再開站"
+           "s": "PASS"
           },
           {
            "s": "PASS"
