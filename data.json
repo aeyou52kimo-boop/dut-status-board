@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T08:58:00+08:00",
+ "updatedAt": "2026-12-05T08:58:03+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3095,8 +3095,7 @@
          "name": "R7",
          "cells": [
           {
-           "s": "PASS",
-           "note": "PCIE"
+           "s": "PASS"
           },
           {
            "s": "PASS"
