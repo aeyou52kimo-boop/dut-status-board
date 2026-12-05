@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T04:42:27+08:00",
- "updatedBy": "方成泓",
+ "updatedAt": "2026-12-05T08:52:03+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -3013,7 +3013,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "L100",
+           "ev": "omx9p6nd2lmbl",
+           "since": "2026-12-05T08:52:03+08:00"
           },
           {
            "s": "PASS"
@@ -4047,6 +4050,7 @@
   }
  ],
  "reasons": [
+  "L100",
   "CMDK POWER ON FAIL",
   "TEMP",
   "check uart device usb 沒插好，待確認下次測試結果",
@@ -4134,7 +4138,6 @@
   "治具內在席senser掛掉待bojoy更換",
   "待bojoy處理下托盤彈簧",
   "DF01待確認排除",
-  "L100",
   "eth",
   "流量異常",
   "電機負極限異常",
@@ -10036,6 +10039,21 @@
    "lineId": "W2",
    "rack": "R4",
    "dut": 2
+  },
+  {
+   "id": "omx9p6nd2lmbl",
+   "type": "fail",
+   "ts": "2026-12-05T08:52:03+08:00",
+   "reason": "L100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R4",
+   "dut": 4
   }
  ]
 }
