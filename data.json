@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T08:53:18+08:00",
+ "updatedAt": "2026-12-05T08:53:35+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3111,8 +3111,10 @@
            "since": "2026-12-05T08:52:57+08:00"
           },
           {
-           "s": "PASS",
-           "note": "N100"
+           "s": "FAIL",
+           "reason": "N100",
+           "ev": "omx9p8mlq3j0k",
+           "since": "2026-12-05T08:53:35+08:00"
           },
           {
            "s": "PASS"
@@ -4054,6 +4056,7 @@
   }
  ],
  "reasons": [
+  "N100",
   "XL100",
   "L100",
   "CMDK POWER ON FAIL",
@@ -10074,6 +10077,21 @@
    "lineId": "W1",
    "rack": "R7",
    "dut": 3
+  },
+  {
+   "id": "omx9p8mlq3j0k",
+   "type": "fail",
+   "ts": "2026-12-05T08:53:35+08:00",
+   "reason": "N100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R7",
+   "dut": 4
   }
  ]
 }
