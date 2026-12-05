@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T09:06:11+08:00",
+ "updatedAt": "2026-12-05T09:06:39+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3509,9 +3509,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "TEMP",
-           "ev": "omx9pou3pwebp",
-           "since": "2026-12-05T09:06:11+08:00"
+           "reason": "PCIE",
+           "ev": "omx9ppfmnxahm",
+           "since": "2026-12-05T09:06:39+08:00"
           },
           {
            "s": "PASS"
@@ -4037,6 +4037,7 @@
   }
  ],
  "reasons": [
+  "PCIE",
   "TEMP",
   "Bojay 查修",
   "MNM",
@@ -4054,7 +4055,6 @@
   "TEMPS",
   "bent pin again",
   "X86 urcable",
-  "PCIE",
   "TE",
   "VRV",
   "SYS",
@@ -10171,6 +10171,23 @@
    "type": "fail",
    "ts": "2026-12-05T09:06:11+08:00",
    "reason": "TEMP",
+   "status": "closed",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R1",
+   "dut": 4,
+   "closedAt": "2026-12-05T09:06:39+08:00",
+   "closedBy": ""
+  },
+  {
+   "id": "omx9ppfmnxahm",
+   "type": "fail",
+   "ts": "2026-12-05T09:06:39+08:00",
+   "reason": "PCIE",
    "status": "open",
    "by": "",
    "shift": "D",
