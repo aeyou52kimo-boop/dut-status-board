@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T09:06:39+08:00",
+ "updatedAt": "2026-12-05T09:07:06+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3523,7 +3523,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "SYS",
+           "ev": "omx9ppzvgndiu",
+           "since": "2026-12-05T09:07:06+08:00"
           }
          ]
         },
@@ -4037,6 +4040,7 @@
   }
  ],
  "reasons": [
+  "SYS",
   "PCIE",
   "TEMP",
   "Bojay 查修",
@@ -4057,7 +4061,6 @@
   "X86 urcable",
   "TE",
   "VRV",
-  "SYS",
   "X86 error",
   "Env_check",
   "X86 ping fail",
@@ -10197,6 +10200,21 @@
    "lineId": "W2",
    "rack": "R1",
    "dut": 4
+  },
+  {
+   "id": "omx9ppzvgndiu",
+   "type": "fail",
+   "ts": "2026-12-05T09:07:06+08:00",
+   "reason": "SYS",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R1",
+   "dut": 8
   }
  ]
 }
