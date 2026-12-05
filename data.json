@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T08:54:12+08:00",
+ "updatedAt": "2026-12-05T08:54:28+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3152,9 +3152,9 @@
           {
            "s": "FAIL",
            "note": "PCIE",
-           "reason": "XL100待確認排除",
-           "ev": "omx9c5c1kht37",
-           "since": "2026-12-05T02:47:07+08:00"
+           "reason": "XL100",
+           "ev": "omx9p9r5wqaph",
+           "since": "2026-12-05T08:54:28+08:00"
           },
           {
            "s": "PASS"
@@ -9850,7 +9850,7 @@
    "type": "fail",
    "ts": "2026-12-05T02:47:07+08:00",
    "reason": "XL100待確認排除",
-   "status": "open",
+   "status": "closed",
    "by": "方成泓",
    "shift": "N",
    "note": "PCIE",
@@ -9859,7 +9859,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R8",
-   "dut": 5
+   "dut": 5,
+   "closedAt": "2026-12-05T08:54:28+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx9c7x7vkddk",
@@ -10107,6 +10109,22 @@
    "lineId": "W1",
    "rack": "R8",
    "dut": 2
+  },
+  {
+   "id": "omx9p9r5wqaph",
+   "type": "fail",
+   "ts": "2026-12-05T08:54:28+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "note": "PCIE",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R8",
+   "dut": 5
   }
  ]
 }
