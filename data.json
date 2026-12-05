@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T08:57:40+08:00",
+ "updatedAt": "2026-12-05T08:57:46+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3250,8 +3250,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "TEMP"
+           "s": "PASS"
           },
           {
            "s": "FAIL",
