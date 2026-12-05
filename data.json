@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T08:52:03+08:00",
+ "updatedAt": "2026-12-05T08:52:57+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3104,8 +3104,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "PCIE"
+           "s": "FAIL",
+           "note": "PCIE",
+           "reason": "XL100",
+           "ev": "omx9p7sy63bv1",
+           "since": "2026-12-05T08:52:57+08:00"
           },
           {
            "s": "PASS"
@@ -4050,6 +4053,7 @@
   }
  ],
  "reasons": [
+  "XL100",
   "L100",
   "CMDK POWER ON FAIL",
   "TEMP",
@@ -4057,7 +4061,6 @@
   "DDR",
   "check uart device",
   "bent pin",
-  "XL100",
   "TEMD1",
   "L100待確認排除",
   "XL100待確認排除",
@@ -10054,6 +10057,22 @@
    "lineId": "W1",
    "rack": "R4",
    "dut": 4
+  },
+  {
+   "id": "omx9p7sy63bv1",
+   "type": "fail",
+   "ts": "2026-12-05T08:52:57+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "note": "PCIE",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R7",
+   "dut": 3
   }
  ]
 }
