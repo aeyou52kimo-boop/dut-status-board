@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T17:27:30+08:00",
- "updatedBy": "",
+ "updatedAt": "2026-12-07T08:57:59+08:00",
+ "updatedBy": "peimin",
  "floors": [
   {
    "id": "3F",
@@ -2388,11 +2388,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "note": "等產測測完要檢查：無測試，轉卡Connect溝槽內有銅箔異物，已更換轉卡，待下次測試結束確認測試結果。",
-           "reason": "bent pin",
-           "ev": "omx8on9s05689",
-           "since": "2026-12-04T15:49:13+08:00"
+           "s": "PASS",
+           "note": "等產測測完要檢查：無測試，轉卡Connect溝槽內有銅箔異物，已更換轉卡，待下次測試結束確認測試結果。"
           },
           {
            "s": "PASS"
@@ -9733,7 +9730,7 @@
    "type": "fail",
    "ts": "2026-12-04T15:49:13+08:00",
    "reason": "bent pin",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "note": "等產測測完要檢查：無測試，轉卡Connect溝槽內有銅箔異物，已更換轉卡，待下次測試結束確認測試結果。",
@@ -9742,7 +9739,9 @@
    "line": "W3",
    "lineId": "W3",
    "rack": "R16",
-   "dut": 4
+   "dut": 4,
+   "closedAt": "2026-12-07T08:57:59+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx8onmzt3bll",
@@ -10305,6 +10304,22 @@
    "lineId": "W3",
    "rack": "R5",
    "dut": 2
+  },
+  {
+   "id": "omxck9zn80q2gr",
+   "type": "resolve",
+   "ts": "2026-12-07T08:57:59+08:00",
+   "reason": "bent pin",
+   "ref": "omx8on9s05689",
+   "by": "peimin",
+   "shift": "D",
+   "note": "等產測測完要檢查：無測試，轉卡Connect溝槽內有銅箔異物，已更換轉卡，待下次測試結束確認測試結果。",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R16",
+   "dut": 4
   }
  ]
 }
