@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T17:42:41+08:00",
+ "updatedAt": "2026-12-07T17:43:11+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3603,10 +3603,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "TEMP",
-           "ev": "omx9fy73j93ze",
-           "since": "2026-12-05T04:33:32+08:00"
+           "s": "PASS",
+           "note": "調整下壓深度"
           },
           {
            "s": "PASS"
@@ -10019,7 +10017,7 @@
    "type": "fail",
    "ts": "2026-12-05T04:33:32+08:00",
    "reason": "TEMP",
-   "status": "open",
+   "status": "closed",
    "by": "方成泓",
    "shift": "N",
    "floor": "3F",
@@ -10027,7 +10025,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R4",
-   "dut": 4
+   "dut": 4,
+   "closedAt": "2026-12-07T17:43:11+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx9g9nr46a68",
@@ -10496,6 +10496,22 @@
    "lineId": "W2",
    "rack": "R4",
    "dut": 8
+  },
+  {
+   "id": "omxd31en2spd5r",
+   "type": "resolve",
+   "ts": "2026-12-07T17:43:11+08:00",
+   "reason": "TEMP",
+   "ref": "omx9fy73j93ze",
+   "by": "peimin",
+   "shift": "D",
+   "note": "調整下壓深度",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R4",
+   "dut": 4
   }
  ]
 }
