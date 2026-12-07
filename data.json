@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T13:43:44+08:00",
+ "updatedAt": "2026-12-07T13:49:35+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3836,10 +3836,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "TEMPS",
-           "ev": "omx89cvqwtrxf",
-           "since": "2026-12-04T08:41:14+08:00"
+           "s": "PASS",
+           "note": "已換thermal pad，下壓深度+1mm"
           },
           {
            "s": "PASS"
@@ -9358,7 +9356,7 @@
    "type": "fail",
    "ts": "2026-12-04T08:41:14+08:00",
    "reason": "TEMPS",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -9366,7 +9364,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R11",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-07T13:49:35+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx89dis1l6zs",
@@ -10379,6 +10379,22 @@
    "lineId": "W2",
    "rack": "R3",
    "dut": 8
+  },
+  {
+   "id": "omxcuoz5jhbrxr",
+   "type": "resolve",
+   "ts": "2026-12-07T13:49:35+08:00",
+   "reason": "TEMPS",
+   "ref": "omx89cvqwtrxf",
+   "by": "",
+   "shift": "D",
+   "note": "已換thermal pad，下壓深度+1mm",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R11",
+   "dut": 3
   }
  ]
 }
