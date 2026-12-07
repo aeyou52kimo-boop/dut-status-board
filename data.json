@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T08:59:37+08:00",
+ "updatedAt": "2026-12-07T09:00:00+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2149,8 +2149,7 @@
            "note": "等8-2確認完bent pin 就可以開站了"
           },
           {
-           "s": "PASS",
-           "note": "等8-3確認完bent pin 就可以開站了"
+           "s": "PASS"
           },
           {
            "s": "PASS"
