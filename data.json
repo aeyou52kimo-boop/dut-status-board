@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T19:10:52+08:00",
+ "updatedAt": "2026-12-07T19:11:33+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -4001,7 +4001,10 @@
            "s": "UT"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "XL100",
+           "ev": "omxd6719h5v4y",
+           "since": "2026-12-07T19:11:33+08:00"
           }
          ]
         }
@@ -4013,6 +4016,7 @@
   }
  ],
  "reasons": [
+  "XL100",
   "x86 uart",
   "cmdk待更換",
   "Mac 網口指示燈不亮",
@@ -4023,7 +4027,6 @@
   "Bojay 查修",
   "MNM",
   "N100",
-  "XL100",
   "L100",
   "CMDK POWER ON FAIL",
   "check uart device usb 沒插好，待確認下次測試結果",
@@ -10545,6 +10548,21 @@
    "lineId": "W2",
    "rack": "R9",
    "dut": 1
+  },
+  {
+   "id": "omxd6719h5v4y",
+   "type": "fail",
+   "ts": "2026-12-07T19:11:33+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R16",
+   "dut": 8
   }
  ]
 }
