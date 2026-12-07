@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T17:48:21+08:00",
+ "updatedAt": "2026-12-07T19:00:38+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3570,7 +3570,10 @@
            "since": "2026-12-05T04:27:31+08:00"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "x86 uart",
+           "ev": "omxd5t0919z2l",
+           "since": "2026-12-07T19:00:38+08:00"
           },
           {
            "s": "PASS"
@@ -4013,6 +4016,7 @@
   }
  ],
  "reasons": [
+  "x86 uart",
   "cmdk待更換",
   "Mac 網口指示燈不亮",
   "CMDK I2C",
@@ -10512,6 +10516,21 @@
    "lineId": "W2",
    "rack": "R4",
    "dut": 4
+  },
+  {
+   "id": "omxd5t0919z2l",
+   "type": "fail",
+   "ts": "2026-12-07T19:00:38+08:00",
+   "reason": "x86 uart",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R3",
+   "dut": 3
   }
  ]
 }
