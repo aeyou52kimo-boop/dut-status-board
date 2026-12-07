@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T16:53:33+08:00",
- "updatedBy": "peimin",
+ "updatedAt": "2026-12-07T17:34:25+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -3498,9 +3498,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx9ppfmnxahm",
-           "since": "2026-12-05T09:06:39+08:00"
+           "reason": "cmdk待更換",
+           "ev": "omxd2q4kru9qg",
+           "since": "2026-12-07T17:34:25+08:00"
           },
           {
            "s": "PASS"
@@ -4018,6 +4018,7 @@
   }
  ],
  "reasons": [
+  "cmdk待更換",
   "Mac 網口指示燈不亮",
   "CMDK I2C",
   "PCIE",
@@ -4055,7 +4056,6 @@
   "VRV 過熱降載",
   "VRS 過熱降載",
   "ucboard",
-  "cmdk待更換",
   "壓合異常，待Bojay換料",
   "temp",
   "已查thermal pad流量 待N",
@@ -10191,7 +10191,7 @@
    "type": "fail",
    "ts": "2026-12-05T09:06:39+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -10199,7 +10199,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R1",
-   "dut": 4
+   "dut": 4,
+   "closedAt": "2026-12-07T17:34:25+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx9ppzvgndiu",
@@ -10465,6 +10467,21 @@
    "lineId": "W2",
    "rack": "R13",
    "dut": 7
+  },
+  {
+   "id": "omxd2q4kru9qg",
+   "type": "fail",
+   "ts": "2026-12-07T17:34:25+08:00",
+   "reason": "cmdk待更換",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R1",
+   "dut": 4
   }
  ]
 }
