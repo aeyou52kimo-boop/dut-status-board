@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T16:39:29+08:00",
+ "updatedAt": "2026-12-07T16:53:33+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3904,10 +3904,7 @@
            "s": "UT"
           },
           {
-           "s": "FAIL",
-           "reason": "PCIE",
-           "ev": "omx89ovpnqi72",
-           "since": "2026-12-04T08:50:33+08:00"
+           "s": "PASS"
           },
           {
            "s": "UT"
@@ -9410,7 +9407,7 @@
    "type": "fail",
    "ts": "2026-12-04T08:50:33+08:00",
    "reason": "PCIE",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -9418,7 +9415,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R13",
-   "dut": 7
+   "dut": 7,
+   "closedAt": "2026-12-07T16:53:33+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx8a6spluknyr",
@@ -10451,6 +10450,21 @@
    "lineId": "W2",
    "rack": "R9",
    "dut": 8
+  },
+  {
+   "id": "omxd19kc60dzrr",
+   "type": "resolve",
+   "ts": "2026-12-07T16:53:33+08:00",
+   "reason": "PCIE",
+   "ref": "omx89ovpnqi72",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R13",
+   "dut": 7
   }
  ]
 }
