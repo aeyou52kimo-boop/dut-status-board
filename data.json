@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T19:15:28+08:00",
+ "updatedAt": "2026-12-07T19:15:45+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3107,10 +3107,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "Bojay 查修",
-           "ev": "omx9pn197xi0s",
-           "since": "2026-12-05T09:04:47+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -10164,7 +10161,7 @@
    "type": "fail",
    "ts": "2026-12-05T09:04:47+08:00",
    "reason": "Bojay 查修",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -10172,7 +10169,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R7",
-   "dut": 5
+   "dut": 5,
+   "closedAt": "2026-12-07T19:15:45+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx9pou3pwebp",
@@ -10595,6 +10594,21 @@
    "lineId": "W1",
    "rack": "R7",
    "dut": 4
+  },
+  {
+   "id": "omxd6cfxha09xr",
+   "type": "resolve",
+   "ts": "2026-12-07T19:15:45+08:00",
+   "reason": "Bojay 查修",
+   "ref": "omx9pn197xi0s",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R7",
+   "dut": 5
   }
  ]
 }
