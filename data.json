@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T11:21:46+08:00",
- "updatedBy": "peimin",
+ "updatedAt": "2026-12-07T13:43:44+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -3585,10 +3585,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "check uart device usb 沒插好，待確認下次測試結果",
-           "ev": "omx9fvr228jrn",
-           "since": "2026-12-05T04:31:38+08:00"
+           "s": "PASS",
+           "note": "check uart device usb 沒插好，待確認下次測試結果"
           }
          ]
         },
@@ -10016,7 +10014,7 @@
    "type": "fail",
    "ts": "2026-12-05T04:31:38+08:00",
    "reason": "check uart device usb 沒插好，待確認下次測試結果",
-   "status": "open",
+   "status": "closed",
    "by": "方成泓",
    "shift": "N",
    "floor": "3F",
@@ -10024,7 +10022,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R3",
-   "dut": 8
+   "dut": 8,
+   "closedAt": "2026-12-07T13:43:44+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx9fy73j93ze",
@@ -10363,6 +10363,22 @@
    "lineId": "W1",
    "rack": "R11",
    "dut": 6
+  },
+  {
+   "id": "omxcuhgn0j2ewr",
+   "type": "resolve",
+   "ts": "2026-12-07T13:43:44+08:00",
+   "reason": "check uart device usb 沒插好，待確認下次測試結果",
+   "ref": "omx9fvr228jrn",
+   "by": "",
+   "shift": "D",
+   "note": "check uart device usb 沒插好，待確認下次測試結果",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R3",
+   "dut": 8
   }
  ]
 }
