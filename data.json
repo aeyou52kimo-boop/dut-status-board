@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T17:43:11+08:00",
+ "updatedAt": "2026-12-07T17:48:21+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3604,7 +3604,7 @@
           },
           {
            "s": "PASS",
-           "note": "調整下壓深度"
+           "note": "temp調整下壓深度"
           },
           {
            "s": "PASS"
