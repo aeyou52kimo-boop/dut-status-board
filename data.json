@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-08T13:10:25+08:00",
+ "updatedAt": "2026-12-08T13:12:31+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3820,10 +3820,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "x86 uart",
-           "ev": "omxe1cuy3ktg9",
-           "since": "2026-12-08T09:43:53+08:00"
+           "s": "PASS",
+           "note": "x86 uart"
           },
           {
            "s": "PASS"
@@ -10694,7 +10692,7 @@
    "type": "fail",
    "ts": "2026-12-08T09:43:53+08:00",
    "reason": "x86 uart",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
@@ -10702,7 +10700,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R11",
-   "dut": 7
+   "dut": 7,
+   "closedAt": "2026-12-08T13:12:31+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omxe1s0ycdlb1r",
@@ -10794,6 +10794,22 @@
    "lineId": "W2",
    "rack": "R14",
    "dut": 3
+  },
+  {
+   "id": "omxe8t6b2grwcr",
+   "type": "resolve",
+   "ts": "2026-12-08T13:12:31+08:00",
+   "reason": "x86 uart",
+   "ref": "omxe1cuy3ktg9",
+   "by": "peimin",
+   "shift": "D",
+   "note": "x86 uart",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R11",
+   "dut": 7
   }
  ]
 }
