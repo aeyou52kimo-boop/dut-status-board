@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-08T13:27:57+08:00",
+ "updatedAt": "2026-12-08T13:28:24+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3883,7 +3883,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "X86 urcable",
+           "ev": "omxe9dlfazvww",
+           "since": "2026-12-08T13:28:24+08:00"
           }
          ]
         },
@@ -3994,6 +3997,7 @@
   }
  ],
  "reasons": [
+  "X86 urcable",
   "x86",
   "x86 uart",
   "cmdk待更換",
@@ -4017,7 +4021,6 @@
   "XL100待確認排除",
   "TEMPS",
   "bent pin again",
-  "X86 urcable",
   "TE",
   "VRV",
   "X86 error",
@@ -10810,6 +10813,21 @@
    "lineId": "W2",
    "rack": "R11",
    "dut": 7
+  },
+  {
+   "id": "omxe9dlfazvww",
+   "type": "fail",
+   "ts": "2026-12-08T13:28:24+08:00",
+   "reason": "X86 urcable",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R13",
+   "dut": 8
   }
  ]
 }
