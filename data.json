@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-08T09:26:52+08:00",
- "updatedBy": "",
+ "updatedAt": "2026-12-08T09:43:53+08:00",
+ "updatedBy": "peimin",
  "floors": [
   {
    "id": "3F",
@@ -3823,7 +3823,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "x86 uart",
+           "ev": "omxe1cuy3ktg9",
+           "since": "2026-12-08T09:43:53+08:00"
           },
           {
            "s": "PASS"
@@ -4007,8 +4010,8 @@
   }
  ],
  "reasons": [
-  "cmdk待更換",
   "x86 uart",
+  "cmdk待更換",
   "TEMP",
   "XL100",
   "Mac 網口指示燈不亮",
@@ -10686,6 +10689,21 @@
    "lineId": "W2",
    "rack": "R1",
    "dut": 8
+  },
+  {
+   "id": "omxe1cuy3ktg9",
+   "type": "fail",
+   "ts": "2026-12-08T09:43:53+08:00",
+   "reason": "x86 uart",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R11",
+   "dut": 7
   }
  ]
 }
