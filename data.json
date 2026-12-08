@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-08T10:31:15+08:00",
+ "updatedAt": "2026-12-08T10:36:35+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3529,10 +3529,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "X86 error",
-           "ev": "omx62eog23uhp",
-           "since": "2026-12-02T19:51:08+08:00"
+           "s": "PASS"
           },
           {
            "s": "FAIL",
@@ -7583,7 +7580,7 @@
    "type": "fail",
    "ts": "2026-12-02T19:51:08+08:00",
    "reason": "X86 error",
-   "status": "open",
+   "status": "closed",
    "by": "yuxiang",
    "shift": "D",
    "floor": "3F",
@@ -7591,7 +7588,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R2",
-   "dut": 5
+   "dut": 5,
+   "closedAt": "2026-12-08T10:36:35+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx62hvewbrfu",
@@ -10748,6 +10747,21 @@
    "lineId": "W2",
    "rack": "R16",
    "dut": 8
+  },
+  {
+   "id": "omxe38n8j1wfmr",
+   "type": "resolve",
+   "ts": "2026-12-08T10:36:35+08:00",
+   "reason": "X86 error",
+   "ref": "omx62eog23uhp",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R2",
+   "dut": 5
   }
  ]
 }
