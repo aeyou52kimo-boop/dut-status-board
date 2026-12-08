@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-08T09:16:33+08:00",
- "updatedBy": "peimin",
+ "updatedAt": "2026-12-08T09:26:52+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -3504,9 +3504,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "SYS",
-           "ev": "omx9ppzvgndiu",
-           "since": "2026-12-05T09:07:06+08:00"
+           "reason": "cmdk待更換",
+           "ev": "omxe0qzopxt9o",
+           "since": "2026-12-08T09:26:52+08:00"
           }
          ]
         },
@@ -4007,10 +4007,10 @@
   }
  ],
  "reasons": [
+  "cmdk待更換",
   "x86 uart",
   "TEMP",
   "XL100",
-  "cmdk待更換",
   "Mac 網口指示燈不亮",
   "CMDK I2C",
   "PCIE",
@@ -10212,7 +10212,7 @@
    "type": "fail",
    "ts": "2026-12-05T09:07:06+08:00",
    "reason": "SYS",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -10220,7 +10220,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R1",
-   "dut": 8
+   "dut": 8,
+   "closedAt": "2026-12-08T09:26:52+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx9prunuqw9d",
@@ -10669,6 +10671,21 @@
    "lineId": "W2",
    "rack": "R8",
    "dut": 2
+  },
+  {
+   "id": "omxe0qzopxt9o",
+   "type": "fail",
+   "ts": "2026-12-08T09:26:52+08:00",
+   "reason": "cmdk待更換",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R1",
+   "dut": 8
   }
  ]
 }
