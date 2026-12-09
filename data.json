@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-08T22:50:15+08:00",
- "updatedBy": "方成泓",
+ "updatedAt": "2026-12-09T17:22:58+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -3759,7 +3759,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "CMDK I2C",
+           "ev": "omxfx73s333lh",
+           "since": "2026-12-09T17:22:58+08:00"
           }
          ]
         },
@@ -3995,6 +3998,7 @@
   }
  ],
  "reasons": [
+  "CMDK I2C",
   "X86 urcable",
   "x86",
   "x86 uart",
@@ -4002,7 +4006,6 @@
   "TEMP",
   "XL100",
   "Mac 網口指示燈不亮",
-  "CMDK I2C",
   "PCIE",
   "SYS",
   "Bojay 查修",
@@ -10843,6 +10846,21 @@
    "lineId": "W2",
    "rack": "R7",
    "dut": 3
+  },
+  {
+   "id": "omxfx73s333lh",
+   "type": "fail",
+   "ts": "2026-12-09T17:22:58+08:00",
+   "reason": "CMDK I2C",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R9",
+   "dut": 8
   }
  ]
 }
