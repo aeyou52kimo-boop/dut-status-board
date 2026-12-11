@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-09T17:22:58+08:00",
- "updatedBy": "",
+ "updatedAt": "2026-12-11T23:03:47+08:00",
+ "updatedBy": "方成泓",
  "floors": [
   {
    "id": "3F",
@@ -2521,7 +2521,8 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "PASS",
+           "note": "ZA50038924 過熱爆板"
           },
           {
            "s": "PASS"
