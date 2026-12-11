@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-11T23:04:05+08:00",
+ "updatedAt": "2026-12-11T23:08:41+08:00",
  "updatedBy": "方成泓",
  "floors": [
   {
@@ -1958,7 +1958,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "Get RPi Version Fail.",
+           "ev": "omxj4femvufni",
+           "since": "2026-12-11T23:08:41+08:00"
           },
           {
            "s": "PASS"
@@ -3999,6 +4002,7 @@
   }
  ],
  "reasons": [
+  "Get RPi Version Fail.",
   "CMDK I2C",
   "X86 urcable",
   "x86",
@@ -10862,6 +10866,21 @@
    "lineId": "W2",
    "rack": "R9",
    "dut": 8
+  },
+  {
+   "id": "omxj4femvufni",
+   "type": "fail",
+   "ts": "2026-12-11T23:08:41+08:00",
+   "reason": "Get RPi Version Fail.",
+   "status": "open",
+   "by": "方成泓",
+   "shift": "N",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R1",
+   "dut": 5
   }
  ]
 }
