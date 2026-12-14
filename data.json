@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-14T15:25:53+08:00",
+ "updatedAt": "2026-12-14T15:26:14+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3193,7 +3193,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "XL100",
+           "ev": "omxmy88qq34gq",
+           "since": "2026-12-14T15:26:14+08:00"
           },
           {
            "s": "PASS"
@@ -4007,6 +4010,7 @@
   }
  ],
  "reasons": [
+  "XL100",
   "x86",
   "Get RPi Version Fail.",
   "手臂點位校正",
@@ -4015,7 +4019,6 @@
   "x86 uart",
   "cmdk待更換",
   "TEMP",
-  "XL100",
   "Mac 網口指示燈不亮",
   "PCIE",
   "SYS",
@@ -10967,6 +10970,21 @@
    "lineId": "W1",
    "rack": "R8",
    "dut": 3
+  },
+  {
+   "id": "omxmy88qq34gq",
+   "type": "fail",
+   "ts": "2026-12-14T15:26:14+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R9",
+   "dut": 7
   }
  ]
 }
