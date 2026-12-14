@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-11T23:08:41+08:00",
- "updatedBy": "方成泓",
+ "updatedAt": "2026-12-14T12:12:56+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -3041,10 +3041,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "TEMP",
-           "ev": "omxd69rknfvb0",
-           "since": "2026-12-07T19:13:40+08:00"
+           "s": "UT",
+           "note": "驗證中"
           },
           {
            "s": "PASS"
@@ -10583,7 +10581,7 @@
    "type": "fail",
    "ts": "2026-12-07T19:13:40+08:00",
    "reason": "TEMP",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
@@ -10591,7 +10589,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R5",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-14T12:12:56+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxd6c2n6k4q8r",
