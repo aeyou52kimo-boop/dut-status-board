@@ -1,6 +1,6 @@
 {
  "title": "Mariana LC 開站檢查表",
- "updated": "2026-12-14T01:00:18+00:00",
+ "updated": "2026-12-14T01:00:23+00:00",
  "by": "網頁",
  "sheets": [
   {
@@ -426,6 +426,14 @@
        "name": "ETPM申請\n(須提供治具購買PR)",
        "ch": [
         {
+         "id": "r0061",
+         "name": "FIX",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
          "id": "r0059",
          "name": "Riser",
          "desc": "",
@@ -438,14 +446,6 @@
          "name": "CMDK",
          "desc": "",
          "st": "Follow",
-         "note": "",
-         "owner": "Kenny\nyuxiang"
-        },
-        {
-         "id": "r0061",
-         "name": "FIX",
-         "desc": "",
-         "st": "PASS",
          "note": "",
          "owner": "Kenny\nyuxiang"
         }
