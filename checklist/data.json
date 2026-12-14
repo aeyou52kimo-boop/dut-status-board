@@ -1,0 +1,2873 @@
+{
+ "title": "Mariana LC 開站檢查表",
+ "updated": "2026-12-14T00:49:58+00:00",
+ "by": "Excel 匯入",
+ "sheets": [
+  {
+   "id": "s0056",
+   "name": "綜合事項",
+   "ch": [
+    {
+     "id": "c0001",
+     "name": "產品規格",
+     "ch": [
+      {
+       "id": "i0002",
+       "name": "Mariana LC",
+       "ch": [
+        {
+         "id": "r0003",
+         "name": "power",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0004",
+         "name": "功率",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0005",
+         "name": "發熱",
+         "desc": "1300W",
+         "st": "PASS",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0006",
+         "name": "流量",
+         "desc": "LPM",
+         "st": "PASS",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0007",
+         "name": "尺寸",
+         "desc": "長寬高",
+         "st": "PASS",
+         "note": "",
+         "owner": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0008",
+     "name": "FIX",
+     "ch": [
+      {
+       "id": "i0009",
+       "name": "廠商",
+       "ch": [
+        {
+         "id": "r0010",
+         "name": "",
+         "desc": "Bojay",
+         "st": "PASS",
+         "note": "客戶指定 only bojay",
+         "owner": "政岳"
+        }
+       ]
+      },
+      {
+       "id": "i0011",
+       "name": "設備規格",
+       "ch": [
+        {
+         "id": "r0012",
+         "name": "設備數量",
+         "desc": "",
+         "st": "PASS",
+         "note": "當前1040 DUT",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0013",
+         "name": "耗電量",
+         "desc": "380V 30A",
+         "st": "PASS",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0014",
+         "name": "需求流量",
+         "desc": "無(內循環",
+         "st": "PASS",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0015",
+         "name": "需求氣壓",
+         "desc": "6KG",
+         "st": "PASS",
+         "note": "",
+         "owner": "政岳"
+        }
+       ]
+      },
+      {
+       "id": "i0016",
+       "name": "所需資料",
+       "ch": [
+        {
+         "id": "r0017",
+         "name": "操作手冊",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0018",
+         "name": "維護手冊",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0019",
+         "name": "電路圖",
+         "desc": "",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0020",
+         "name": "SG報告(廠商端)",
+         "desc": "",
+         "st": "PASS",
+         "note": "廠商處理",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0021",
+         "name": "SG報告(工廠端)",
+         "desc": "",
+         "st": "Follow",
+         "note": "尚在更新",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0022",
+         "name": "機構設計圖",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0023",
+         "name": "驗證項目/進度/排程",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0024",
+         "name": "Issue list 更新/追蹤",
+         "desc": "",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0025",
+     "name": "產測",
+     "ch": [
+      {
+       "id": "i0026",
+       "name": "Diag驗證",
+       "ch": [
+        {
+         "id": "r0027",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0028",
+       "name": "Diag燒錄",
+       "ch": [
+        {
+         "id": "r0029",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0030",
+       "name": "erroe list",
+       "ch": [
+        {
+         "id": "r0031",
+         "name": "",
+         "desc": "",
+         "st": "Follow",
+         "note": "已建立，持續更新",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0032",
+     "name": "自動化",
+     "ch": [
+      {
+       "id": "i0033",
+       "name": "自動化設備規格",
+       "ch": [
+        {
+         "id": "r0034",
+         "name": "設備數量",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0035",
+         "name": "耗電量",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0036",
+         "name": "需求流量",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0037",
+         "name": "需求氣壓",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        }
+       ]
+      },
+      {
+       "id": "i0038",
+       "name": "所需資料",
+       "ch": [
+        {
+         "id": "r0039",
+         "name": "操作手冊",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0040",
+         "name": "維護手冊",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0041",
+         "name": "電路圖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0042",
+         "name": "SG報告(廠商端)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0043",
+         "name": "SG報告(工廠端)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0044",
+         "name": "機構設計圖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0045",
+         "name": "驗證項目/進度/排程",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0046",
+         "name": "Issue list 更新/追蹤",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0047",
+     "name": "生產",
+     "ch": [
+      {
+       "id": "i0048",
+       "name": "陪測/耗材管控",
+       "ch": [
+        {
+         "id": "r0049",
+         "name": "陪測清單建立",
+         "desc": "1.清單需詳細標明:廠商、價格、規格、料號(有的話)、通常交期",
+         "st": "Follow",
+         "note": "riser 提醒 kenny 報廢",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0050",
+         "name": "耗材庫存追蹤",
+         "desc": "1.確保安全庫存不低於兩個月",
+         "st": "Follow",
+         "note": "",
+         "owner": ""
+        }
+       ]
+      },
+      {
+       "id": "i0051",
+       "name": "Second source",
+       "ch": [
+        {
+         "id": "r0052",
+         "name": "Thermal pad",
+         "desc": "1.盡量避免重要耗材，僅一家提供",
+         "st": "Follow",
+         "note": "2026年底 480k",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0053",
+     "name": "其他",
+     "ch": [
+      {
+       "id": "i0054",
+       "name": "PFMTA",
+       "ch": [
+        {
+         "id": "r0055",
+         "name": "",
+         "desc": "",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s0138",
+   "name": "W12",
+   "ch": [
+    {
+     "id": "c0057",
+     "name": "陪測",
+     "ch": [
+      {
+       "id": "i0058",
+       "name": "ETPM申請\n(須提供治具購買PR)",
+       "ch": [
+        {
+         "id": "r0059",
+         "name": "Riser",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
+         "id": "r0060",
+         "name": "CMDK",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
+         "id": "r0061",
+         "name": "FIX",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0062",
+       "name": "陪測交期",
+       "ch": [
+        {
+         "id": "r0063",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny"
+        }
+       ]
+      },
+      {
+       "id": "i0064",
+       "name": "陪測安裝",
+       "ch": [
+        {
+         "id": "r0065",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0066",
+     "name": "治具",
+     "ch": [
+      {
+       "id": "i0067",
+       "name": "上單進度",
+       "ch": [
+        {
+         "id": "r0068",
+         "name": "報價單(兩家)",
+         "desc": "BOJAY",
+         "st": "PASS",
+         "note": "客戶指定 bojay",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0069",
+         "name": "DFM(安全開關)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0070",
+         "name": "需求證明",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0071",
+         "name": "Layout",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0072",
+         "name": "驗收資料",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0073",
+         "name": "氣電配置圖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0074",
+         "name": "供耗試算",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0075",
+         "name": "PO",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0076",
+         "name": "PR",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        }
+       ]
+      },
+      {
+       "id": "i0077",
+       "name": "雜項",
+       "ch": [
+        {
+         "id": "r0078",
+         "name": "機台標示",
+         "desc": "",
+         "st": "PASS",
+         "note": "廠商處理",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0079",
+         "name": "FIX barcode scan",
+         "desc": "",
+         "st": "PASS",
+         "note": "1.barcode 有驅動程式要安裝",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0080",
+         "name": "Berry pi barcode scan",
+         "desc": "",
+         "st": "PASS",
+         "note": "1./23 不要漏掉\n2.barcode 有驅動程式要安裝",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0081",
+     "name": "產測",
+     "ch": [
+      {
+       "id": "i0082",
+       "name": "SD 安裝",
+       "ch": [
+        {
+         "id": "r0083",
+         "name": "",
+         "desc": "注意所需數量",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        }
+       ]
+      },
+      {
+       "id": "i0084",
+       "name": "產測驗證",
+       "ch": [
+        {
+         "id": "r0085",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "手動/自動產測不一樣",
+         "owner": "kenny"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0086",
+     "name": "自動化",
+     "ch": [
+      {
+       "id": "i0087",
+       "name": "上單進度",
+       "ch": [
+        {
+         "id": "r0088",
+         "name": "報價單(兩家)",
+         "desc": "GIT",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0089",
+         "name": "DFM(安全開關)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0090",
+         "name": "需求證明",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0091",
+         "name": "Layout",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0092",
+         "name": "驗收資料",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0093",
+         "name": "氣電配置圖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0094",
+         "name": "供耗試算",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0095",
+         "name": "PO",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0096",
+         "name": "PR",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        }
+       ]
+      },
+      {
+       "id": "i0097",
+       "name": "硬體準備",
+       "ch": [
+        {
+         "id": "r0098",
+         "name": "手臂",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0099",
+         "name": "夾爪",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0100",
+         "name": "中控PC",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0101",
+         "name": "網路線",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0102",
+     "name": "架站",
+     "ch": [
+      {
+       "id": "i0103",
+       "name": "硬體準備",
+       "ch": [
+        {
+         "id": "r0104",
+         "name": "產測 PC",
+         "desc": "1 (單一個RACK)",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0105",
+         "name": "Switch",
+         "desc": "2 (單一個RACK)",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0106",
+         "name": "網路線",
+         "desc": "3 (單一個RACK)",
+         "st": "PASS",
+         "note": "SFIF，TEST，GAD",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0107",
+       "name": "硬體準備 › 通訊架構/架設",
+       "ch": [
+        {
+         "id": "r0108",
+         "name": "TEST IP定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0109",
+         "name": "GAD IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0110",
+         "name": "Beray pi IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0111",
+         "name": "Seizo IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0112",
+       "name": "軟體準備",
+       "ch": [
+        {
+         "id": "r0113",
+         "name": "產測程式安裝",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0114",
+         "name": "SetupTcl",
+         "desc": "1.Install C:\\BawtTcl\n2.以系統管理員執行",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0115",
+         "name": "DLL",
+         "desc": "1.Remove version(按順序執行)\n2.x64 86 gacutil 以系統管理員執行\n3.x64 86 re install\n4.need SFIF\n5.minconfig 要改zb",
+         "st": "PASS",
+         "note": "1.若產測驗證完無法上拋，可能是windows11，會把ACC註冊檔隔離，需手動重新註冊",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0116",
+         "name": "LicenseDiskO",
+         "desc": "1.啟動捷近複製到開機資料夾",
+         "st": "NG",
+         "note": "會一直更新",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0117",
+         "name": "7 ZIP",
+         "desc": "1.沒裝產測跑不了",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0118",
+         "name": "遠端程式(VNC)",
+         "desc": "1.黑畫面是因為顯卡驅動程式error",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0119",
+         "name": "notepad++",
+         "desc": "",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0120",
+         "name": "GAD",
+         "desc": "scanner 的程式",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0121",
+         "name": "token key",
+         "desc": "",
+         "st": "NG",
+         "note": "這邊暫時用不到",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0122",
+       "name": "產測 PC › 白名單申請\n(All PC上機在處理)",
+       "ch": [
+        {
+         "id": "r0123",
+         "name": "PC名稱(有規則)",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0124",
+         "name": "網卡 MAC",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0125",
+         "name": "SFIF IP(Accton IP)",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0126",
+         "name": "申請流程",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        }
+       ]
+      },
+      {
+       "id": "i0127",
+       "name": "產測 PC › 產測電腦規則定義",
+       "ch": [
+        {
+         "id": "r0128",
+         "name": "PC名稱定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0129",
+         "name": "RACK 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0130",
+       "name": "產測 PC › seizo",
+       "ch": [
+        {
+         "id": "r0131",
+         "name": "通知mis拉網線/光纖",
+         "desc": "",
+         "st": "PASS",
+         "note": "1G先上線",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0132",
+         "name": "設靜態路由/固定ip",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0133",
+       "name": "產測 PC",
+       "ch": [
+        {
+         "id": "r0134",
+         "name": "遠端跳板申請",
+         "desc": "提供項目與白名單一致",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0135",
+       "name": "其他",
+       "ch": [
+        {
+         "id": "r0136",
+         "name": "壓敏紙驗證",
+         "desc": "上下Cold plate 接觸性確認",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0137",
+         "name": "SG驗證",
+         "desc": "有專門的轉檔格式，測試點位，需要客人/CQA同意",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s0220",
+   "name": "W34",
+   "ch": [
+    {
+     "id": "c0139",
+     "name": "陪測",
+     "ch": [
+      {
+       "id": "i0140",
+       "name": "ETPM申請\n(須提供治具購買PR)",
+       "ch": [
+        {
+         "id": "r0141",
+         "name": "Riser",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
+         "id": "r0142",
+         "name": "CMDK",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
+         "id": "r0143",
+         "name": "FIX",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0144",
+       "name": "陪測交期",
+       "ch": [
+        {
+         "id": "r0145",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny"
+        }
+       ]
+      },
+      {
+       "id": "i0146",
+       "name": "陪測安裝",
+       "ch": [
+        {
+         "id": "r0147",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0148",
+     "name": "治具",
+     "ch": [
+      {
+       "id": "i0149",
+       "name": "上單進度",
+       "ch": [
+        {
+         "id": "r0150",
+         "name": "報價單(兩家)",
+         "desc": "BOJAY",
+         "st": "PASS",
+         "note": "客戶指定 only bojay",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0151",
+         "name": "DFM(安全開關)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0152",
+         "name": "需求證明",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0153",
+         "name": "Layout",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0154",
+         "name": "驗收資料",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0155",
+         "name": "氣電配置圖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0156",
+         "name": "供耗試算",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0157",
+         "name": "PO",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0158",
+         "name": "PR",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        }
+       ]
+      },
+      {
+       "id": "i0159",
+       "name": "雜項",
+       "ch": [
+        {
+         "id": "r0160",
+         "name": "機台標示",
+         "desc": "",
+         "st": "PASS",
+         "note": "廠商處理",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0161",
+         "name": "FIX barcode scan",
+         "desc": "",
+         "st": "PASS",
+         "note": "1.barcode 有驅動程式要安裝",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0162",
+         "name": "Berry pi barcode scan",
+         "desc": "",
+         "st": "PASS",
+         "note": "1./23 不要漏掉\n2.barcode 有驅動程式要安裝",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0163",
+     "name": "產測",
+     "ch": [
+      {
+       "id": "i0164",
+       "name": "SD 安裝",
+       "ch": [
+        {
+         "id": "r0165",
+         "name": "",
+         "desc": "注意所需數量",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        }
+       ]
+      },
+      {
+       "id": "i0166",
+       "name": "產測驗證",
+       "ch": [
+        {
+         "id": "r0167",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "手動/自動產測不一樣",
+         "owner": "kenny"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0168",
+     "name": "自動化",
+     "ch": [
+      {
+       "id": "i0169",
+       "name": "上單進度",
+       "ch": [
+        {
+         "id": "r0170",
+         "name": "報價單(兩家)",
+         "desc": "GIT",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0171",
+         "name": "DFM(安全開關)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0172",
+         "name": "需求證明",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0173",
+         "name": "Layout",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0174",
+         "name": "驗收資料",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0175",
+         "name": "氣電配置圖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0176",
+         "name": "供耗試算",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0177",
+         "name": "PO",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0178",
+         "name": "PR",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        }
+       ]
+      },
+      {
+       "id": "i0179",
+       "name": "硬體準備",
+       "ch": [
+        {
+         "id": "r0180",
+         "name": "手臂",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0181",
+         "name": "夾爪",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0182",
+         "name": "中控PC",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0183",
+         "name": "網路線",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0184",
+     "name": "架站",
+     "ch": [
+      {
+       "id": "i0185",
+       "name": "硬體準備",
+       "ch": [
+        {
+         "id": "r0186",
+         "name": "產測 PC",
+         "desc": "1 (單一個RACK)",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0187",
+         "name": "Switch",
+         "desc": "2 (單一個RACK)",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0188",
+         "name": "網路線",
+         "desc": "3 (單一個RACK)",
+         "st": "PASS",
+         "note": "SFIF，TEST，GAD 後面要加購",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0189",
+       "name": "硬體準備 › 通訊架構/架設",
+       "ch": [
+        {
+         "id": "r0190",
+         "name": "TEST IP定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0191",
+         "name": "GAD IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0192",
+         "name": "Beray pi IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0193",
+         "name": "Seizo IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0194",
+       "name": "軟體準備",
+       "ch": [
+        {
+         "id": "r0195",
+         "name": "產測程式安裝",
+         "desc": "",
+         "st": "PASS",
+         "note": "wait auto test progress",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0196",
+         "name": "SetupTcl",
+         "desc": "1.Install C:\\BawtTcl\n2.以系統管理員執行",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0197",
+         "name": "DLL",
+         "desc": "1.Remove version(按順序執行)\n2.x64 86 gacutil 以系統管理員執行\n3.x64 86 re install\n4.need SFIF\n5.minconfig 要改zb",
+         "st": "PASS",
+         "note": "1.若產測驗證完無法上拋，可能是windows11，會把ACC註冊檔隔離，需手動重新註冊",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0198",
+         "name": "LicenseDiskO",
+         "desc": "1.啟動捷近複製到開機資料夾",
+         "st": "NG",
+         "note": "會一直更新",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0199",
+         "name": "7 ZIP",
+         "desc": "1.沒裝產測跑不了",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0200",
+         "name": "遠端程式(VNC)",
+         "desc": "1.黑畫面是因為顯卡驅動程式error",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0201",
+         "name": "notepad++",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0202",
+         "name": "GAD",
+         "desc": "scanner 的程式",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0203",
+         "name": "token key",
+         "desc": "",
+         "st": "NG",
+         "note": "這邊暫時用不到",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0204",
+       "name": "產測 PC › 白名單申請\n(All PC上機在處理)",
+       "ch": [
+        {
+         "id": "r0205",
+         "name": "PC名稱(有規則)",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0206",
+         "name": "網卡 MAC",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0207",
+         "name": "SFIF IP(Accton IP)",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0208",
+         "name": "申請流程",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        }
+       ]
+      },
+      {
+       "id": "i0209",
+       "name": "產測 PC › 產測電腦規則定義",
+       "ch": [
+        {
+         "id": "r0210",
+         "name": "PC名稱定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0211",
+         "name": "RACK 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0212",
+       "name": "產測 PC › seizo",
+       "ch": [
+        {
+         "id": "r0213",
+         "name": "通知mis拉網線/光纖",
+         "desc": "",
+         "st": "PASS",
+         "note": "1G先上線",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0214",
+         "name": "設靜態路由/固定ip",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0215",
+       "name": "產測 PC",
+       "ch": [
+        {
+         "id": "r0216",
+         "name": "遠端跳板申請",
+         "desc": "提供項目與白名單一致",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0217",
+       "name": "其他",
+       "ch": [
+        {
+         "id": "r0218",
+         "name": "壓敏紙驗證",
+         "desc": "上下Cold plate 接觸性確認",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0219",
+         "name": "SG驗證",
+         "desc": "有專門的轉檔格式，測試點位，需要客人/CQA同意",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s0303",
+   "name": "W56",
+   "ch": [
+    {
+     "id": "c0221",
+     "name": "陪測",
+     "ch": [
+      {
+       "id": "i0222",
+       "name": "ETPM申請\n(須提供治具購買PR)",
+       "ch": [
+        {
+         "id": "r0223",
+         "name": "Riser",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
+         "id": "r0224",
+         "name": "CMDK",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
+         "id": "r0225",
+         "name": "FIX",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0226",
+       "name": "陪測交期",
+       "ch": [
+        {
+         "id": "r0227",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny"
+        }
+       ]
+      },
+      {
+       "id": "i0228",
+       "name": "陪測安裝",
+       "ch": [
+        {
+         "id": "r0229",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0230",
+     "name": "治具",
+     "ch": [
+      {
+       "id": "i0231",
+       "name": "上單進度",
+       "ch": [
+        {
+         "id": "r0232",
+         "name": "報價單(兩家)",
+         "desc": "BOJAY",
+         "st": "PASS",
+         "note": "客戶指定 only bojay",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0233",
+         "name": "DFM(安全開關)",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0234",
+         "name": "需求證明",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0235",
+         "name": "Layout",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0236",
+         "name": "驗收資料",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0237",
+         "name": "氣電配置圖",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0238",
+         "name": "供耗試算",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0239",
+         "name": "PO",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0240",
+         "name": "PR",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        }
+       ]
+      },
+      {
+       "id": "i0241",
+       "name": "雜項",
+       "ch": [
+        {
+         "id": "r0242",
+         "name": "機台標示",
+         "desc": "",
+         "st": "PASS",
+         "note": "廠商處理",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0243",
+         "name": "FIX barcode scan",
+         "desc": "",
+         "st": "PASS",
+         "note": "1.barcode 有驅動程式要安裝",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0244",
+         "name": "Berry pi barcode scan",
+         "desc": "",
+         "st": "PASS",
+         "note": "1./23 不要漏掉\n2.barcode 有驅動程式要安裝",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0245",
+     "name": "產測",
+     "ch": [
+      {
+       "id": "i0246",
+       "name": "SD 安裝",
+       "ch": [
+        {
+         "id": "r0247",
+         "name": "",
+         "desc": "注意所需數量",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0248",
+       "name": "產測驗證",
+       "ch": [
+        {
+         "id": "r0249",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "手動/自動產測不一樣",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0250",
+     "name": "自動化",
+     "ch": [
+      {
+       "id": "i0251",
+       "name": "上單進度",
+       "ch": [
+        {
+         "id": "r0252",
+         "name": "報價單(兩家)",
+         "desc": "GIT",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0253",
+         "name": "DFM(安全開關)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0254",
+         "name": "需求證明",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0255",
+         "name": "Layout",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0256",
+         "name": "驗收資料",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0257",
+         "name": "氣電配置圖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0258",
+         "name": "供耗試算",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0259",
+         "name": "PO",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0260",
+         "name": "PR",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        }
+       ]
+      },
+      {
+       "id": "i0261",
+       "name": "硬體準備",
+       "ch": [
+        {
+         "id": "r0262",
+         "name": "手臂",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0263",
+         "name": "夾爪",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0264",
+         "name": "中控PC",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0265",
+         "name": "網路線",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0266",
+     "name": "架站",
+     "ch": [
+      {
+       "id": "i0267",
+       "name": "硬體準備",
+       "ch": [
+        {
+         "id": "r0268",
+         "name": "產測 PC",
+         "desc": "1 (單一個RACK)",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0269",
+         "name": "Switch",
+         "desc": "2 (單一個RACK)",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0270",
+         "name": "網路線",
+         "desc": "3 (單一個RACK)",
+         "st": "PASS",
+         "note": "SFIF，TEST，GAD 後面要加購",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0271",
+         "name": "工業電腦",
+         "desc": "1 (單一個RACK)",
+         "st": "PASS",
+         "note": "須拆下來給自動化更新",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0272",
+       "name": "硬體準備 › 通訊架構/架設",
+       "ch": [
+        {
+         "id": "r0273",
+         "name": "TEST IP定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0274",
+         "name": "GAD IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0275",
+         "name": "Beray pi IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0276",
+         "name": "Seizo IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0277",
+       "name": "軟體準備",
+       "ch": [
+        {
+         "id": "r0278",
+         "name": "產測程式安裝",
+         "desc": "",
+         "st": "PASS",
+         "note": "wait auto test progress",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0279",
+         "name": "SetupTcl",
+         "desc": "1.Install C:\\BawtTcl\n2.以系統管理員執行",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0280",
+         "name": "DLL",
+         "desc": "1.Remove version(按順序執行)\n2.x64 86 gacutil 以系統管理員執行\n3.x64 86 re install\n4.need SFIF\n5.minconfig 要改zb",
+         "st": "PASS",
+         "note": "1.若產測驗證完無法上拋，可能是windows11，會把ACC註冊檔隔離，需手動重新註冊",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0281",
+         "name": "LicenseDiskO",
+         "desc": "1.啟動捷近複製到開機資料夾",
+         "st": "NG",
+         "note": "會一直更新",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0282",
+         "name": "7 ZIP",
+         "desc": "1.沒裝產測跑不了",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0283",
+         "name": "遠端程式(VNC)",
+         "desc": "1.黑畫面是因為顯卡驅動程式error",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0284",
+         "name": "notepad++",
+         "desc": "",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0285",
+         "name": "GAD",
+         "desc": "scanner 的程式",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0286",
+         "name": "token key",
+         "desc": "",
+         "st": "NG",
+         "note": "這邊暫時用不到",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0287",
+       "name": "產測 PC › 白名單申請\n(All PC上機在處理)",
+       "ch": [
+        {
+         "id": "r0288",
+         "name": "PC名稱(有規則)",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0289",
+         "name": "網卡 MAC",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0290",
+         "name": "SFIF IP(Accton IP)",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0291",
+         "name": "申請流程",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        }
+       ]
+      },
+      {
+       "id": "i0292",
+       "name": "產測 PC › 產測電腦規則定義",
+       "ch": [
+        {
+         "id": "r0293",
+         "name": "PC名稱定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0294",
+         "name": "RACK 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0295",
+       "name": "產測 PC › seizo",
+       "ch": [
+        {
+         "id": "r0296",
+         "name": "通知mis拉網線/光纖",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0297",
+         "name": "設靜態路由/固定ip",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0298",
+       "name": "產測 PC",
+       "ch": [
+        {
+         "id": "r0299",
+         "name": "遠端跳板申請",
+         "desc": "提供項目與白名單一致",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0300",
+       "name": "其他",
+       "ch": [
+        {
+         "id": "r0301",
+         "name": "壓敏紙驗證",
+         "desc": "上下Cold plate 接觸性確認",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0302",
+         "name": "SG驗證",
+         "desc": "有專門的轉檔格式，測試點位，需要客人/CQA同意",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s0386",
+   "name": "W78",
+   "ch": [
+    {
+     "id": "c0304",
+     "name": "陪測",
+     "ch": [
+      {
+       "id": "i0305",
+       "name": "ETPM申請\n(須提供治具購買PR)",
+       "ch": [
+        {
+         "id": "r0306",
+         "name": "Riser",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
+         "id": "r0307",
+         "name": "CMDK",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
+         "id": "r0308",
+         "name": "FIX",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0309",
+       "name": "陪測交期",
+       "ch": [
+        {
+         "id": "r0310",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny"
+        }
+       ]
+      },
+      {
+       "id": "i0311",
+       "name": "陪測安裝",
+       "ch": [
+        {
+         "id": "r0312",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "Kenny"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0313",
+     "name": "治具",
+     "ch": [
+      {
+       "id": "i0314",
+       "name": "上單進度",
+       "ch": [
+        {
+         "id": "r0315",
+         "name": "報價單(兩家)",
+         "desc": "BOJAY",
+         "st": "PASS",
+         "note": "客戶指定 only bojay",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0316",
+         "name": "DFM(安全開關)",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0317",
+         "name": "需求證明",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0318",
+         "name": "Layout",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0319",
+         "name": "驗收資料",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0320",
+         "name": "氣電配置圖",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0321",
+         "name": "供耗試算",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0322",
+         "name": "PO",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        },
+        {
+         "id": "r0323",
+         "name": "PR",
+         "desc": "",
+         "st": "",
+         "note": "政岳處理",
+         "owner": "政岳"
+        }
+       ]
+      },
+      {
+       "id": "i0324",
+       "name": "雜項",
+       "ch": [
+        {
+         "id": "r0325",
+         "name": "機台標示",
+         "desc": "",
+         "st": "PASS",
+         "note": "廠商處理",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0326",
+         "name": "FIX barcode scan",
+         "desc": "",
+         "st": "PASS",
+         "note": "1.barcode 有驅動程式要安裝",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0327",
+         "name": "Berry pi barcode scan",
+         "desc": "",
+         "st": "PASS",
+         "note": "1./23 不要漏掉\n2.barcode 有驅動程式要安裝",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0328",
+     "name": "產測",
+     "ch": [
+      {
+       "id": "i0329",
+       "name": "SD 安裝",
+       "ch": [
+        {
+         "id": "r0330",
+         "name": "",
+         "desc": "注意所需數量",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0331",
+       "name": "產測驗證",
+       "ch": [
+        {
+         "id": "r0332",
+         "name": "",
+         "desc": "",
+         "st": "PASS",
+         "note": "手動/自動產測不一樣",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0333",
+     "name": "自動化",
+     "ch": [
+      {
+       "id": "i0334",
+       "name": "上單進度",
+       "ch": [
+        {
+         "id": "r0335",
+         "name": "報價單(兩家)",
+         "desc": "GIT",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0336",
+         "name": "DFM(安全開關)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0337",
+         "name": "需求證明",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0338",
+         "name": "Layout",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0339",
+         "name": "驗收資料",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0340",
+         "name": "氣電配置圖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0341",
+         "name": "供耗試算",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0342",
+         "name": "PO",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "r0343",
+         "name": "PR",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        }
+       ]
+      },
+      {
+       "id": "i0344",
+       "name": "硬體準備",
+       "ch": [
+        {
+         "id": "r0345",
+         "name": "手臂",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0346",
+         "name": "夾爪",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0347",
+         "name": "中控PC",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0348",
+         "name": "網路線",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "c0349",
+     "name": "架站",
+     "ch": [
+      {
+       "id": "i0350",
+       "name": "硬體準備",
+       "ch": [
+        {
+         "id": "r0351",
+         "name": "產測 PC",
+         "desc": "1 (單一個RACK)",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0352",
+         "name": "Switch",
+         "desc": "2 (單一個RACK)",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0353",
+         "name": "網路線",
+         "desc": "3 (單一個RACK)",
+         "st": "PASS",
+         "note": "SFIF，TEST，GAD 後面要加購",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0354",
+         "name": "工業電腦",
+         "desc": "1 (單一個RACK)",
+         "st": "PASS",
+         "note": "須拆下來給自動化更新",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0355",
+       "name": "硬體準備 › 通訊架構/架設",
+       "ch": [
+        {
+         "id": "r0356",
+         "name": "TEST IP定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0357",
+         "name": "GAD IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0358",
+         "name": "Beray pi IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0359",
+         "name": "Seizo IP 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "自動化負責",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0360",
+       "name": "軟體準備",
+       "ch": [
+        {
+         "id": "r0361",
+         "name": "產測程式安裝",
+         "desc": "",
+         "st": "PASS",
+         "note": "wait auto test progress",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0362",
+         "name": "SetupTcl",
+         "desc": "1.Install C:\\BawtTcl\n2.以系統管理員執行",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0363",
+         "name": "DLL",
+         "desc": "1.Remove version(按順序執行)\n2.x64 86 gacutil 以系統管理員執行\n3.x64 86 re install\n4.need SFIF\n5.minconfig 要改zb",
+         "st": "PASS",
+         "note": "1.若產測驗證完無法上拋，可能是windows11，會把ACC註冊檔隔離，需手動重新註冊",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0364",
+         "name": "LicenseDiskO",
+         "desc": "1.啟動捷近複製到開機資料夾",
+         "st": "NG",
+         "note": "會一直更新",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0365",
+         "name": "7 ZIP",
+         "desc": "1.沒裝產測跑不了",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0366",
+         "name": "遠端程式(VNC)",
+         "desc": "1.黑畫面是因為顯卡驅動程式error",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0367",
+         "name": "notepad++",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0368",
+         "name": "GAD",
+         "desc": "scanner 的程式",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0369",
+         "name": "token key",
+         "desc": "",
+         "st": "NG",
+         "note": "這邊暫時用不到",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0370",
+       "name": "產測 PC › 白名單申請\n(All PC上機在處理)",
+       "ch": [
+        {
+         "id": "r0371",
+         "name": "PC名稱(有規則)",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0372",
+         "name": "網卡 MAC",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0373",
+         "name": "SFIF IP(Accton IP)",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "r0374",
+         "name": "申請流程",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "kenny"
+        }
+       ]
+      },
+      {
+       "id": "i0375",
+       "name": "產測 PC › 產測電腦規則定義",
+       "ch": [
+        {
+         "id": "r0376",
+         "name": "PC名稱定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0377",
+         "name": "RACK 定義/提供",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0378",
+       "name": "產測 PC › seizo",
+       "ch": [
+        {
+         "id": "r0379",
+         "name": "通知mis拉網線/光纖",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0380",
+         "name": "設靜態路由/固定ip",
+         "desc": "",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0381",
+       "name": "產測 PC",
+       "ch": [
+        {
+         "id": "r0382",
+         "name": "遠端跳板申請",
+         "desc": "提供項目與白名單一致",
+         "st": "PASS",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "i0383",
+       "name": "其他",
+       "ch": [
+        {
+         "id": "r0384",
+         "name": "壓敏紙驗證",
+         "desc": "上下Cold plate 接觸性確認",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "r0385",
+         "name": "SG驗證",
+         "desc": "有專門的轉檔格式，測試點位，需要客人/CQA同意",
+         "st": "Follow",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
