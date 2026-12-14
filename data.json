@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-14T15:26:14+08:00",
+ "updatedAt": "2026-12-14T15:27:58+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3321,8 +3321,11 @@
            "s": "PASS"
           },
           {
-           "s": "UT",
-           "note": "Bojay 查修"
+           "s": "FAIL",
+           "note": "Bojay 查修",
+           "reason": "XL100",
+           "ev": "omxmyagsd8uhr",
+           "since": "2026-12-14T15:27:58+08:00"
           }
          ]
         },
@@ -10985,6 +10988,22 @@
    "lineId": "W1",
    "rack": "R9",
    "dut": 7
+  },
+  {
+   "id": "omxmyagsd8uhr",
+   "type": "fail",
+   "ts": "2026-12-14T15:27:58+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "note": "Bojay 查修",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R13",
+   "dut": 8
   }
  ]
 }
