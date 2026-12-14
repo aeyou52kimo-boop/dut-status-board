@@ -1,7 +1,7 @@
 {
  "title": "Mariana LC 開站檢查表",
- "updated": "2026-12-14T00:49:58+00:00",
- "by": "Excel 匯入",
+ "updated": "2026-12-14T01:00:58+00:00",
+ "by": "網頁",
  "sheets": [
   {
    "id": "s0056",
@@ -19,7 +19,7 @@
          "id": "r0003",
          "name": "power",
          "desc": "",
-         "st": "PASS",
+         "st": "NG",
          "note": "",
          "owner": ""
         },
