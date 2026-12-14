@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-14T13:29:29+08:00",
+ "updatedAt": "2026-12-14T15:24:03+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2972,7 +2972,10 @@
          "name": "R3",
          "cells": [
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "Get RPi Version Fail.",
+           "ev": "omxmy5f9i12nu",
+           "since": "2026-12-14T15:24:03+08:00"
           },
           {
            "s": "PASS"
@@ -4007,8 +4010,8 @@
   }
  ],
  "reasons": [
-  "手臂點位校正",
   "Get RPi Version Fail.",
+  "手臂點位校正",
   "CMDK I2C",
   "X86 urcable",
   "x86",
@@ -10919,6 +10922,21 @@
    "lineId": "W1",
    "rack": "R8",
    "dut": 7
+  },
+  {
+   "id": "omxmy5f9i12nu",
+   "type": "fail",
+   "ts": "2026-12-14T15:24:03+08:00",
+   "reason": "Get RPi Version Fail.",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R3",
+   "dut": 1
   }
  ]
 }
