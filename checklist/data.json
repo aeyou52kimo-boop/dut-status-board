@@ -1,6 +1,6 @@
 {
  "title": "Mariana LC 開站檢查表",
- "updated": "2026-12-14T00:58:39+00:00",
+ "updated": "2026-12-14T00:58:43+00:00",
  "by": "網頁",
  "sheets": [
   {
@@ -890,14 +890,6 @@
          "st": "PASS",
          "note": "",
          "owner": "yuxiang"
-        },
-        {
-         "id": "r0121",
-         "name": "token key",
-         "desc": "",
-         "st": "NG",
-         "note": "這邊暫時用不到",
-         "owner": "yuxiang"
         }
        ]
       },
@@ -1024,6 +1016,26 @@
          "st": "NG",
          "note": "測試備註",
          "owner": "bot"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cmxmkdshnjx56",
+     "name": "TEST-分類",
+     "ch": [
+      {
+       "id": "imxmkdsjihj7f",
+       "name": "TEST-項目",
+       "ch": [
+        {
+         "id": "rmxmkdsjiqh86",
+         "name": "",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
         }
        ]
       }
@@ -2870,6 +2882,636 @@
          "st": "Follow",
          "note": "",
          "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "smxmkdslduw87",
+   "name": "TEST-W910",
+   "ch": [
+    {
+     "id": "cmxmkdslde4m5",
+     "name": "陪測",
+     "ch": [
+      {
+       "id": "imxmkdsld9j7o",
+       "name": "ETPM申請\n(須提供治具購買PR)",
+       "ch": [
+        {
+         "id": "rmxmkdsld78qc",
+         "name": "Riser",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
+         "id": "rmxmkdsld2brp",
+         "name": "CMDK",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        },
+        {
+         "id": "rmxmkdsld9psn",
+         "name": "FIX",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "Kenny\nyuxiang"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsld0r81",
+       "name": "陪測交期",
+       "ch": [
+        {
+         "id": "rmxmkdsldmxw7",
+         "name": "",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "Kenny"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsldb2ri",
+       "name": "陪測安裝",
+       "ch": [
+        {
+         "id": "rmxmkdsld9lp2",
+         "name": "",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "Kenny"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cmxmkdsldzcqm",
+     "name": "治具",
+     "ch": [
+      {
+       "id": "imxmkdsldrwir",
+       "name": "上單進度",
+       "ch": [
+        {
+         "id": "rmxmkdsld32lb",
+         "name": "報價單(兩家)",
+         "desc": "BOJAY",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "rmxmkdsld9sbw",
+         "name": "DFM(安全開關)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "rmxmkdsldtd6v",
+         "name": "需求證明",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "rmxmkdsldhnpc",
+         "name": "Layout",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "rmxmkdsldqi34",
+         "name": "驗收資料",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "rmxmkdsld6xwu",
+         "name": "氣電配置圖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "rmxmkdsld326t",
+         "name": "供耗試算",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "rmxmkdsldarp9",
+         "name": "PO",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        },
+        {
+         "id": "rmxmkdsldyzfm",
+         "name": "PR",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "政岳"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsldl8vu",
+       "name": "雜項",
+       "ch": [
+        {
+         "id": "rmxmkdsldsr08",
+         "name": "機台標示",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsld5aj9",
+         "name": "FIX barcode scan",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldp6y2",
+         "name": "Berry pi barcode scan",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cmxmkdsldzjxj",
+     "name": "產測",
+     "ch": [
+      {
+       "id": "imxmkdsldqfa6",
+       "name": "SD 安裝",
+       "ch": [
+        {
+         "id": "rmxmkdsld5i7z",
+         "name": "",
+         "desc": "注意所需數量",
+         "st": "",
+         "note": "",
+         "owner": "kenny"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsldfcwb",
+       "name": "產測驗證",
+       "ch": [
+        {
+         "id": "rmxmkdsldc6rv",
+         "name": "",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "kenny"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cmxmkdsldd8au",
+     "name": "自動化",
+     "ch": [
+      {
+       "id": "imxmkdsldld4q",
+       "name": "上單進度",
+       "ch": [
+        {
+         "id": "rmxmkdsld6i0w",
+         "name": "報價單(兩家)",
+         "desc": "GIT",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "rmxmkdslddqe9",
+         "name": "DFM(安全開關)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "rmxmkdsldy2mf",
+         "name": "需求證明",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "rmxmkdsldyr3u",
+         "name": "Layout",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "rmxmkdsld9ck1",
+         "name": "驗收資料",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "rmxmkdsld7xdb",
+         "name": "氣電配置圖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "rmxmkdsldhr9n",
+         "name": "供耗試算",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "rmxmkdsldyrir",
+         "name": "PO",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        },
+        {
+         "id": "rmxmkdsldya1t",
+         "name": "PR",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsld9zj2",
+       "name": "硬體準備",
+       "ch": [
+        {
+         "id": "rmxmkdsldavb9",
+         "name": "手臂",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsld25b5",
+         "name": "夾爪",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldia7v",
+         "name": "中控PC",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldagro",
+         "name": "網路線",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cmxmkdsldg9vp",
+     "name": "架站",
+     "ch": [
+      {
+       "id": "imxmkdsld8fh2",
+       "name": "硬體準備",
+       "ch": [
+        {
+         "id": "rmxmkdsld9tzk",
+         "name": "產測 PC",
+         "desc": "1 (單一個RACK)",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldspez",
+         "name": "Switch",
+         "desc": "2 (單一個RACK)",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdslddstj",
+         "name": "網路線",
+         "desc": "3 (單一個RACK)",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsldgwoq",
+       "name": "硬體準備 › 通訊架構/架設",
+       "ch": [
+        {
+         "id": "rmxmkdsldn6p6",
+         "name": "TEST IP定義/提供",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldpiy3",
+         "name": "GAD IP 定義/提供",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsld1un6",
+         "name": "Beray pi IP 定義/提供",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldc747",
+         "name": "Seizo IP 定義/提供",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsldaegz",
+       "name": "軟體準備",
+       "ch": [
+        {
+         "id": "rmxmkdsldfb4g",
+         "name": "產測程式安裝",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldf4eh",
+         "name": "SetupTcl",
+         "desc": "1.Install C:\\BawtTcl\n2.以系統管理員執行",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldy8iy",
+         "name": "DLL",
+         "desc": "1.Remove version(按順序執行)\n2.x64 86 gacutil 以系統管理員執行\n3.x64 86 re install\n4.need SFIF\n5.minconfig 要改zb",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldy9a6",
+         "name": "LicenseDiskO",
+         "desc": "1.啟動捷近複製到開機資料夾",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldxvsu",
+         "name": "7 ZIP",
+         "desc": "1.沒裝產測跑不了",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsld3imy",
+         "name": "遠端程式(VNC)",
+         "desc": "1.黑畫面是因為顯卡驅動程式error",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsld8ljn",
+         "name": "notepad++",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsld3z1g",
+         "name": "GAD",
+         "desc": "scanner 的程式",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsldr6fe",
+       "name": "產測 PC › 白名單申請\n(All PC上機在處理)",
+       "ch": [
+        {
+         "id": "rmxmkdsldncxx",
+         "name": "PC名稱(有規則)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "rmxmkdsld4lk3",
+         "name": "網卡 MAC",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "rmxmkdsldhaqs",
+         "name": "SFIF IP(Accton IP)",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "kenny"
+        },
+        {
+         "id": "rmxmkdsld08yo",
+         "name": "申請流程",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "kenny"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsldyad4",
+       "name": "產測 PC › 產測電腦規則定義",
+       "ch": [
+        {
+         "id": "rmxmkdsld723w",
+         "name": "PC名稱定義/提供",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsld1bmw",
+         "name": "RACK 定義/提供",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsld46eu",
+       "name": "產測 PC › seizo",
+       "ch": [
+        {
+         "id": "rmxmkdsldljzr",
+         "name": "通知mis拉網線/光纖",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldqgbd",
+         "name": "設靜態路由/固定ip",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsldm1p7",
+       "name": "產測 PC",
+       "ch": [
+        {
+         "id": "rmxmkdsldk935",
+         "name": "遠端跳板申請",
+         "desc": "提供項目與白名單一致",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        }
+       ]
+      },
+      {
+       "id": "imxmkdsldw1r4",
+       "name": "其他",
+       "ch": [
+        {
+         "id": "rmxmkdsld9r4p",
+         "name": "壓敏紙驗證",
+         "desc": "上下Cold plate 接觸性確認",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsld21kj",
+         "name": "SG驗證",
+         "desc": "有專門的轉檔格式，測試點位，需要客人/CQA同意",
+         "st": "",
+         "note": "",
+         "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdsldx4o1",
+         "name": "TEST-新增細項",
+         "desc": "第一行\n第二行",
+         "st": "",
+         "note": "",
+         "owner": "bot"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cmxmkdsld41mc",
+     "name": "TEST-分類",
+     "ch": [
+      {
+       "id": "imxmkdsldxizx",
+       "name": "TEST-項目",
+       "ch": [
+        {
+         "id": "rmxmkdsld79nq",
+         "name": "",
+         "desc": "",
+         "st": "",
+         "note": "",
+         "owner": ""
         }
        ]
       }
