@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-14T15:24:20+08:00",
+ "updatedAt": "2026-12-14T15:24:50+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3046,7 +3046,11 @@
            "note": "驗證中"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "note": "X86",
+           "reason": "x86",
+           "ev": "omxmy6fusrst3",
+           "since": "2026-12-14T15:24:50+08:00"
           },
           {
            "s": "PASS"
@@ -4008,11 +4012,11 @@
   }
  ],
  "reasons": [
+  "x86",
   "Get RPi Version Fail.",
   "手臂點位校正",
   "CMDK I2C",
   "X86 urcable",
-  "x86",
   "x86 uart",
   "cmdk待更換",
   "TEMP",
@@ -10935,6 +10939,22 @@
    "lineId": "W1",
    "rack": "R3",
    "dut": 1
+  },
+  {
+   "id": "omxmy6fusrst3",
+   "type": "fail",
+   "ts": "2026-12-14T15:24:50+08:00",
+   "reason": "x86",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "note": "X86",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R5",
+   "dut": 4
   }
  ]
 }
