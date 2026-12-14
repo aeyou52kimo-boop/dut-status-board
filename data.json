@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-14T15:24:11+08:00",
+ "updatedAt": "2026-12-14T15:24:20+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2993,8 +2993,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "Pass Bojay 查修"
+           "s": "PASS"
           },
           {
            "s": "PASS"
