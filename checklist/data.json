@@ -1,7 +1,7 @@
 {
  "title": "Mariana LC 開站檢查表",
- "updated": "2026-12-14T00:49:58+00:00",
- "by": "Excel 匯入",
+ "updated": "2026-12-14T00:58:39+00:00",
+ "by": "網頁",
  "sheets": [
   {
    "id": "s0056",
@@ -1013,9 +1013,17 @@
          "id": "r0137",
          "name": "SG驗證",
          "desc": "有專門的轉檔格式，測試點位，需要客人/CQA同意",
-         "st": "Follow",
-         "note": "",
+         "st": "PASS",
+         "note": "TEST-編輯備註",
          "owner": "yuxiang"
+        },
+        {
+         "id": "rmxmkdresmgya",
+         "name": "TEST-新增細項",
+         "desc": "第一行\n第二行",
+         "st": "NG",
+         "note": "測試備註",
+         "owner": "bot"
         }
        ]
       }
