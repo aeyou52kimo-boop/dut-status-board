@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-14T15:28:10+08:00",
+ "updatedAt": "2026-12-14T15:52:00+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3504,9 +3504,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "cmdk待更換",
-           "ev": "omxd2q4kru9qg",
-           "since": "2026-12-07T17:34:25+08:00"
+           "reason": "x86",
+           "ev": "omxmz5dj2kmrw",
+           "since": "2026-12-14T15:52:00+08:00"
           },
           {
            "s": "PASS"
@@ -4012,8 +4012,8 @@
   }
  ],
  "reasons": [
-  "XL100",
   "x86",
+  "XL100",
   "Get RPi Version Fail.",
   "手臂點位校正",
   "CMDK I2C",
@@ -10501,7 +10501,7 @@
    "type": "fail",
    "ts": "2026-12-07T17:34:25+08:00",
    "reason": "cmdk待更換",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -10509,7 +10509,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R1",
-   "dut": 4
+   "dut": 4,
+   "closedAt": "2026-12-14T15:52:00+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxd30r97j0mdr",
@@ -11003,6 +11005,21 @@
    "lineId": "W1",
    "rack": "R13",
    "dut": 8
+  },
+  {
+   "id": "omxmz5dj2kmrw",
+   "type": "fail",
+   "ts": "2026-12-14T15:52:00+08:00",
+   "reason": "x86",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R1",
+   "dut": 4
   }
  ]
 }
