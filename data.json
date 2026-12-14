@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-14T15:27:58+08:00",
+ "updatedAt": "2026-12-14T15:28:04+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3322,7 +3322,6 @@
           },
           {
            "s": "FAIL",
-           "note": "Bojay 查修",
            "reason": "XL100",
            "ev": "omxmyagsd8uhr",
            "since": "2026-12-14T15:27:58+08:00"
