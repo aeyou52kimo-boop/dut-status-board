@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-14T15:24:50+08:00",
+ "updatedAt": "2026-12-14T15:25:18+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3142,10 +3142,7 @@
            "since": "2026-12-05T08:54:00+08:00"
           },
           {
-           "s": "FAIL",
-           "reason": "手臂點位校正",
-           "ev": "omxmu1znchu6u",
-           "since": "2026-12-14T13:29:24+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -10900,7 +10897,7 @@
    "type": "fail",
    "ts": "2026-12-14T13:29:24+08:00",
    "reason": "手臂點位校正",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -10908,7 +10905,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R8",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-14T15:25:18+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxmu23sunpgq",
@@ -10955,6 +10954,21 @@
    "lineId": "W1",
    "rack": "R5",
    "dut": 4
+  },
+  {
+   "id": "omxmy718aw5tdr",
+   "type": "resolve",
+   "ts": "2026-12-14T15:25:18+08:00",
+   "reason": "手臂點位校正",
+   "ref": "omxmu1znchu6u",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R8",
+   "dut": 3
   }
  ]
 }
