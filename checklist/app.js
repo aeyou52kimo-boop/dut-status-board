@@ -153,10 +153,10 @@ function render(){
   if(editMode&&!f&&window.Sortable) bindSortable();
 }
 function bindSortable(){
-  const mk=(el,group)=>Sortable.create(el,{group,handle:'.h',draggable:'.'+({cats:'cat',items:'item',rows:'row'}[group]),animation:150,ghostClass:'ghostdrag',fallbackOnBody:true,
+  const mk=(el,group)=>Sortable.create(el,{group,handle:'.h',draggable:'.'+({cats:'cat',items:'item',rows:'row'}[group]),animation:150,ghostClass:'ghostdrag',forceFallback:true,fallbackTolerance:3,fallbackOnBody:true,
     onEnd:e=>{ if(e.from===e.to&&e.oldIndex===e.newIndex) return; doOp({t:'move',id:e.item.dataset.id,pid:e.to.dataset.pid||null,idx:e.newIndex}); toast('已移動'); }});
   const sh=curSheet();
-  const cats=document.querySelector('.cats'); if(cats) Sortable.create(cats,{group:'cats',handle:'.h',draggable:'.cat',animation:150,ghostClass:'ghostdrag',
+  const cats=document.querySelector('.cats'); if(cats) Sortable.create(cats,{group:'cats',handle:'.h',draggable:'.cat',animation:150,ghostClass:'ghostdrag',forceFallback:true,fallbackTolerance:3,
     onEnd:e=>{ if(e.oldIndex===e.newIndex) return; doOp({t:'move',id:e.item.dataset.id,pid:sh.id,idx:e.newIndex}); toast('已移動'); }});
   document.querySelectorAll('.items').forEach(el=>mk(el,'items'));
   document.querySelectorAll('.rows').forEach(el=>mk(el,'rows'));
