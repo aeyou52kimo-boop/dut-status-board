@@ -79,3 +79,4 @@ main{max-width:920px;margin:0 auto;padding:8px 8px 80px}
 .pop{position:fixed;z-index:40;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.15);padding:4px;display:flex;flex-direction:column;gap:3px}
 .pop button{font-weight:700;border:none;min-width:84px;text-align:left}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#111827;color:#fff;padding:8px 14px;border-radius:999px;z-index:60;font-size:13px}
+@media(max-width:600px){.tools>span:first-child{display:none}.tools{justify-content:flex-end}}
