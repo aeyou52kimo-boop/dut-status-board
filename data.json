@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-15T10:53:17+08:00",
+ "updatedAt": "2026-12-15T10:53:25+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2223,11 +2223,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "note": "尚未處理",
-           "reason": "TEMPS",
-           "ev": "omx9c074lyj6f",
-           "since": "2026-12-05T02:43:07+08:00"
+           "s": "PASS",
+           "note": "尚未處理"
           },
           {
            "s": "PASS"
@@ -9827,7 +9824,7 @@
    "type": "fail",
    "ts": "2026-12-05T02:43:07+08:00",
    "reason": "TEMPS",
-   "status": "open",
+   "status": "closed",
    "by": "方成泓",
    "shift": "N",
    "note": "尚未處理",
@@ -9836,7 +9833,9 @@
    "line": "W3",
    "lineId": "W3",
    "rack": "R11",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-15T10:53:25+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx9c5c1kht37",
@@ -11139,6 +11138,22 @@
    "lineId": "W3",
    "rack": "R5",
    "dut": 2
+  },
+  {
+   "id": "omxo3x95evkjgr",
+   "type": "resolve",
+   "ts": "2026-12-15T10:53:25+08:00",
+   "reason": "TEMPS",
+   "ref": "omx9c074lyj6f",
+   "by": "",
+   "shift": "D",
+   "note": "尚未處理",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R11",
+   "dut": 3
   }
  ]
 }
