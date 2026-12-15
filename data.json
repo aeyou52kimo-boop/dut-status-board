@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-15T14:27:06+08:00",
+ "updatedAt": "2026-12-15T14:27:28+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3548,7 +3548,10 @@
          "name": "R3",
          "cells": [
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "TEMPS",
+           "ev": "omxobkihtgzrr",
+           "since": "2026-12-15T14:27:28+08:00"
           },
           {
            "s": "FAIL",
@@ -3996,6 +3999,7 @@
   }
  ],
  "reasons": [
+  "TEMPS",
   "TEMP",
   "CMDK I2C",
   "XL100",
@@ -4020,7 +4024,6 @@
   "TEMD1",
   "L100待確認排除",
   "XL100待確認排除",
-  "TEMPS",
   "bent pin again",
   "TE",
   "VRV",
@@ -11240,6 +11243,21 @@
    "lineId": "W1",
    "rack": "R5",
    "dut": 7
+  },
+  {
+   "id": "omxobkihtgzrr",
+   "type": "fail",
+   "ts": "2026-12-15T14:27:28+08:00",
+   "reason": "TEMPS",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R3",
+   "dut": 1
   }
  ]
 }
