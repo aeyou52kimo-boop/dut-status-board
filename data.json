@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-15T11:02:08+08:00",
+ "updatedAt": "2026-12-15T14:27:06+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3049,8 +3049,11 @@
            "s": "PASS"
           },
           {
-           "s": "UT",
-           "note": "驗證中"
+           "s": "FAIL",
+           "note": "驗證中",
+           "reason": "TEMP",
+           "ev": "omxobk1dn1wo5",
+           "since": "2026-12-15T14:27:06+08:00"
           },
           {
            "s": "PASS"
@@ -3993,6 +3996,7 @@
   }
  ],
  "reasons": [
+  "TEMP",
   "CMDK I2C",
   "XL100",
   "cmdk待更換",
@@ -4001,7 +4005,6 @@
   "手臂點位校正",
   "X86 urcable",
   "x86 uart",
-  "TEMP",
   "Mac 網口指示燈不亮",
   "PCIE",
   "SYS",
@@ -11221,6 +11224,22 @@
    "lineId": "W3",
    "rack": "R18",
    "dut": 8
+  },
+  {
+   "id": "omxobk1dn1wo5",
+   "type": "fail",
+   "ts": "2026-12-15T14:27:06+08:00",
+   "reason": "TEMP",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "note": "驗證中",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R5",
+   "dut": 7
   }
  ]
 }
