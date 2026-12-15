@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-15T10:53:25+08:00",
+ "updatedAt": "2026-12-15T10:53:34+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2306,11 +2306,8 @@
          "name": "R14",
          "cells": [
           {
-           "s": "FAIL",
-           "note": "偷開觀察",
-           "reason": "SYS",
-           "ev": "omx899dlqkxji",
-           "since": "2026-12-04T08:38:30+08:00"
+           "s": "PASS",
+           "note": "偷開觀察"
           },
           {
            "s": "PASS"
@@ -9304,7 +9301,7 @@
    "type": "fail",
    "ts": "2026-12-04T08:38:30+08:00",
    "reason": "SYS",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "note": "偷開觀察",
@@ -9313,7 +9310,9 @@
    "line": "W3",
    "lineId": "W3",
    "rack": "R14",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-15T10:53:34+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx89c2eix6sw",
@@ -11154,6 +11153,22 @@
    "lineId": "W3",
    "rack": "R11",
    "dut": 3
+  },
+  {
+   "id": "omxo3xfzr47e6r",
+   "type": "resolve",
+   "ts": "2026-12-15T10:53:34+08:00",
+   "reason": "SYS",
+   "ref": "omx899dlqkxji",
+   "by": "",
+   "shift": "D",
+   "note": "偷開觀察",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R14",
+   "dut": 1
   }
  ]
 }
