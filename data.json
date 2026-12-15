@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-15T14:35:30+08:00",
+ "updatedAt": "2026-12-15T14:35:42+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2449,7 +2449,8 @@
            "since": "2026-12-15T11:01:19+08:00"
           },
           {
-           "s": "PASS"
+           "s": "PASS",
+           "note": "已換riser"
           }
          ]
         }
