@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-15T11:01:19+08:00",
+ "updatedAt": "2026-12-15T11:02:08+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2449,7 +2449,10 @@
            "since": "2026-12-15T11:01:19+08:00"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "CMDK I2C",
+           "ev": "omxo48gnjhwni",
+           "since": "2026-12-15T11:02:08+08:00"
           }
          ]
         }
@@ -3990,12 +3993,12 @@
   }
  ],
  "reasons": [
+  "CMDK I2C",
   "XL100",
   "cmdk待更換",
   "x86",
   "Get RPi Version Fail.",
   "手臂點位校正",
-  "CMDK I2C",
   "X86 urcable",
   "x86 uart",
   "TEMP",
@@ -11203,6 +11206,21 @@
    "lineId": "W3",
    "rack": "R18",
    "dut": 7
+  },
+  {
+   "id": "omxo48gnjhwni",
+   "type": "fail",
+   "ts": "2026-12-15T11:02:08+08:00",
+   "reason": "CMDK I2C",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R18",
+   "dut": 8
   }
  ]
 }
