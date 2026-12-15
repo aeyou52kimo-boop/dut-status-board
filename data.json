@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-15T10:23:30+08:00",
+ "updatedAt": "2026-12-15T10:48:08+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2268,10 +2268,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "已查thermal pad流量 待N",
-           "since": "2026-11-30T11:48:00+08:00",
-           "ev": "x12"
+           "s": "PASS",
+           "note": "偷開看還有無temp"
           },
           {
            "s": "PASS"
@@ -4293,8 +4291,10 @@
    "rack": "R12",
    "dut": 6,
    "reason": "已查thermal pad流量 待N",
-   "status": "open",
-   "src": "Excel 目前狀態"
+   "status": "closed",
+   "src": "Excel 目前狀態",
+   "closedAt": "2026-12-15T10:48:08+08:00",
+   "closedBy": ""
   },
   {
    "id": "x13",
@@ -11109,6 +11109,22 @@
    "lineId": "W3",
    "rack": "R8",
    "dut": 2
+  },
+  {
+   "id": "omxo3qg8r87dmr",
+   "type": "resolve",
+   "ts": "2026-12-15T10:48:08+08:00",
+   "reason": "已查thermal pad流量 待N",
+   "ref": "x12",
+   "by": "",
+   "shift": "D",
+   "note": "偷開看還有無temp",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R12",
+   "dut": 6
   }
  ]
 }
