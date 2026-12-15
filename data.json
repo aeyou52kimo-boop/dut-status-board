@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-15T10:54:51+08:00",
+ "updatedAt": "2026-12-15T11:01:19+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2443,7 +2443,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "XL100",
+           "ev": "omxo47ej5r04q",
+           "since": "2026-12-15T11:01:19+08:00"
           },
           {
            "s": "PASS"
@@ -3987,9 +3990,9 @@
   }
  ],
  "reasons": [
+  "XL100",
   "cmdk待更換",
   "x86",
-  "XL100",
   "Get RPi Version Fail.",
   "手臂點位校正",
   "CMDK I2C",
@@ -11185,6 +11188,21 @@
    "lineId": "W3",
    "rack": "R17",
    "dut": 4
+  },
+  {
+   "id": "omxo47ej5r04q",
+   "type": "fail",
+   "ts": "2026-12-15T11:01:19+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R18",
+   "dut": 7
   }
  ]
 }
