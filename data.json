@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-16T16:34:21+08:00",
+ "updatedAt": "2026-12-16T16:59:26+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3923,7 +3923,10 @@
          "name": "R15",
          "cells": [
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "CCD十字拍不過",
+           "ev": "omxpwfsi570jf",
+           "since": "2026-12-16T16:59:26+08:00"
           },
           {
            "s": "PASS"
@@ -3988,6 +3991,7 @@
   }
  ],
  "reasons": [
+  "CCD十字拍不過",
   "x86 uart",
   "待換cmdk",
   "MNM",
@@ -11411,6 +11415,21 @@
    "lineId": "W2",
    "rack": "R14",
    "dut": 3
+  },
+  {
+   "id": "omxpwfsi570jf",
+   "type": "fail",
+   "ts": "2026-12-16T16:59:26+08:00",
+   "reason": "CCD十字拍不過",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R15",
+   "dut": 1
   }
  ]
 }
