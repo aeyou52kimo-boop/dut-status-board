@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-16T16:10:05+08:00",
+ "updatedAt": "2026-12-16T16:16:10+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3891,7 +3891,10 @@
          "name": "R14",
          "cells": [
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "x86 uart",
+           "ev": "omxpuw5v9jfcu",
+           "since": "2026-12-16T16:16:10+08:00"
           },
           {
            "s": "PASS"
@@ -3988,6 +3991,7 @@
   }
  ],
  "reasons": [
+  "x86 uart",
   "待換cmdk",
   "MNM",
   "TEMPS",
@@ -3999,7 +4003,6 @@
   "Get RPi Version Fail.",
   "手臂點位校正",
   "X86 urcable",
-  "x86 uart",
   "Mac 網口指示燈不亮",
   "PCIE",
   "SYS",
@@ -11371,6 +11374,21 @@
    "ts": "2026-12-16T16:10:05+08:00",
    "reason": "x86 uart",
    "ref": "omxdzfr0o2rnd",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R14",
+   "dut": 1
+  },
+  {
+   "id": "omxpuw5v9jfcu",
+   "type": "fail",
+   "ts": "2026-12-16T16:16:10+08:00",
+   "reason": "x86 uart",
+   "status": "open",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
