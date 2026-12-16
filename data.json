@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-16T11:16:07+08:00",
+ "updatedAt": "2026-12-16T16:04:52+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3755,7 +3755,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "待換cmdk",
+           "ev": "omxpuhmy1q724",
+           "since": "2026-12-16T16:04:52+08:00"
           }
          ]
         },
@@ -3991,6 +3994,7 @@
   }
  ],
  "reasons": [
+  "待換cmdk",
   "MNM",
   "TEMPS",
   "TEMP",
@@ -4053,7 +4057,6 @@
   "CMDK待換,測溫MUX掛掉",
   "Bojoy待換水泵",
   "治具內物料感知器異常",
-  "待換cmdk",
   "cp flow senser異常待廠商",
   "SYS待確認排除",
   "出料氣缸作動異常(不順)待Bojoy",
@@ -11325,6 +11328,21 @@
    "ts": "2026-12-16T11:16:07+08:00",
    "reason": "CMDK I2C",
    "ref": "omxfx73s333lh",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R9",
+   "dut": 8
+  },
+  {
+   "id": "omxpuhmy1q724",
+   "type": "fail",
+   "ts": "2026-12-16T16:04:52+08:00",
+   "reason": "待換cmdk",
+   "status": "open",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
