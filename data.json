@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-16T10:06:41+08:00",
+ "updatedAt": "2026-12-16T11:01:35+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3273,7 +3273,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "MNM",
+           "ev": "omxpjnlr9lofg",
+           "since": "2026-12-16T11:01:35+08:00"
           },
           {
            "s": "PASS"
@@ -3994,6 +3997,7 @@
   }
  ],
  "reasons": [
+  "MNM",
   "TEMPS",
   "TEMP",
   "CMDK I2C",
@@ -4008,7 +4012,6 @@
   "PCIE",
   "SYS",
   "Bojay 查修",
-  "MNM",
   "N100",
   "L100",
   "CMDK POWER ON FAIL",
@@ -11287,6 +11290,21 @@
    "lineId": "W2",
    "rack": "R3",
    "dut": 3
+  },
+  {
+   "id": "omxpjnlr9lofg",
+   "type": "fail",
+   "ts": "2026-12-16T11:01:35+08:00",
+   "reason": "MNM",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R12",
+   "dut": 6
   }
  ]
 }
