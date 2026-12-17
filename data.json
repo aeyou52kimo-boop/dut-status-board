@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-17T09:28:20+08:00",
+ "updatedAt": "2026-12-17T09:45:45+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3097,11 +3097,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "note": "PCIE",
-           "reason": "XL100",
-           "ev": "omx9p7sy63bv1",
-           "since": "2026-12-05T08:52:57+08:00"
+           "s": "PASS",
+           "note": "PCIE"
           },
           {
            "s": "PASS"
@@ -10082,7 +10079,7 @@
    "type": "fail",
    "ts": "2026-12-05T08:52:57+08:00",
    "reason": "XL100",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "note": "PCIE",
@@ -10091,7 +10088,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R7",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-17T09:45:45+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx9p8mlq3j0k",
@@ -11480,6 +11479,22 @@
    "lineId": "W2",
    "rack": "R14",
    "dut": 1
+  },
+  {
+   "id": "omxqwdxedg6ywr",
+   "type": "resolve",
+   "ts": "2026-12-17T09:45:45+08:00",
+   "reason": "XL100",
+   "ref": "omx9p7sy63bv1",
+   "by": "peimin",
+   "shift": "D",
+   "note": "PCIE",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R7",
+   "dut": 3
   }
  ]
 }
