@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-16T17:02:14+08:00",
+ "updatedAt": "2026-12-17T09:04:06+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3912,10 +3912,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "少x86 to cmdk的eth",
-           "ev": "omxpwje7viaji",
-           "since": "2026-12-16T17:02:14+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -11440,7 +11437,24 @@
    "type": "fail",
    "ts": "2026-12-16T17:02:14+08:00",
    "reason": "少x86 to cmdk的eth",
-   "status": "open",
+   "status": "closed",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R14",
+   "dut": 7,
+   "closedAt": "2026-12-17T09:04:06+08:00",
+   "closedBy": "peimin"
+  },
+  {
+   "id": "omxquwdp29csor",
+   "type": "resolve",
+   "ts": "2026-12-17T09:04:06+08:00",
+   "reason": "少x86 to cmdk的eth",
+   "ref": "omxpwje7viaji",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
