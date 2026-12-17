@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-17T09:04:06+08:00",
+ "updatedAt": "2026-12-17T09:28:20+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3892,9 +3892,9 @@
          "cells": [
           {
            "s": "FAIL",
-           "reason": "x86 uart",
-           "ev": "omxpuw5v9jfcu",
-           "since": "2026-12-16T16:16:10+08:00"
+           "reason": "待換cmdk",
+           "ev": "omxqvrj6jfa7s",
+           "since": "2026-12-17T09:28:20+08:00"
           },
           {
            "s": "PASS"
@@ -3991,10 +3991,10 @@
   }
  ],
  "reasons": [
+  "待換cmdk",
   "少x86 to cmdk的eth",
   "CCD十字拍不過",
   "x86 uart",
-  "待換cmdk",
   "MNM",
   "TEMPS",
   "TEMP",
@@ -11392,7 +11392,7 @@
    "type": "fail",
    "ts": "2026-12-16T16:16:10+08:00",
    "reason": "x86 uart",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
@@ -11400,7 +11400,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R14",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-17T09:28:20+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omxpvjjjb6p3ur",
@@ -11463,6 +11465,21 @@
    "lineId": "W2",
    "rack": "R14",
    "dut": 7
+  },
+  {
+   "id": "omxqvrj6jfa7s",
+   "type": "fail",
+   "ts": "2026-12-17T09:28:20+08:00",
+   "reason": "待換cmdk",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R14",
+   "dut": 1
   }
  ]
 }
