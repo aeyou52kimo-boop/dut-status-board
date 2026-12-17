@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-17T09:45:45+08:00",
+ "updatedAt": "2026-12-17T09:46:29+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3097,8 +3097,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "PCIE"
+           "s": "FAIL",
+           "note": "PCIE",
+           "reason": "XL100",
+           "ev": "omxqwevkgiuc9",
+           "since": "2026-12-17T09:46:29+08:00"
           },
           {
            "s": "PASS"
@@ -3988,6 +3991,7 @@
   }
  ],
  "reasons": [
+  "XL100",
   "待換cmdk",
   "少x86 to cmdk的eth",
   "CCD十字拍不過",
@@ -3996,7 +4000,6 @@
   "TEMPS",
   "TEMP",
   "CMDK I2C",
-  "XL100",
   "cmdk待更換",
   "x86",
   "Get RPi Version Fail.",
@@ -11486,6 +11489,22 @@
    "ts": "2026-12-17T09:45:45+08:00",
    "reason": "XL100",
    "ref": "omx9p7sy63bv1",
+   "by": "peimin",
+   "shift": "D",
+   "note": "PCIE",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R7",
+   "dut": 3
+  },
+  {
+   "id": "omxqwevkgiuc9",
+   "type": "fail",
+   "ts": "2026-12-17T09:46:29+08:00",
+   "reason": "XL100",
+   "status": "open",
    "by": "peimin",
    "shift": "D",
    "note": "PCIE",
