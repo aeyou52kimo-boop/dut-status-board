@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-17T17:35:15+08:00",
+ "updatedAt": "2026-12-18T09:25:50+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -1949,7 +1949,10 @@
          "name": "R1",
          "cells": [
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "CCD十字拍不過",
+           "ev": "omxsb462vi3lo",
+           "since": "2026-12-18T09:25:50+08:00"
           },
           {
            "s": "PASS"
@@ -3989,11 +3992,11 @@
   }
  ],
  "reasons": [
+  "CCD十字拍不過",
   "x86 uart",
   "XL100",
   "待換cmdk",
   "少x86 to cmdk的eth",
-  "CCD十字拍不過",
   "MNM",
   "TEMPS",
   "TEMP",
@@ -11547,6 +11550,21 @@
    "lineId": "W2",
    "rack": "R2",
    "dut": 6
+  },
+  {
+   "id": "omxsb462vi3lo",
+   "type": "fail",
+   "ts": "2026-12-18T09:25:50+08:00",
+   "reason": "CCD十字拍不過",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R1",
+   "dut": 1
   }
  ]
 }
