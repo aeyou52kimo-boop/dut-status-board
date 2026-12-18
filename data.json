@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:51:11+08:00",
+ "updatedAt": "2026-12-18T17:51:21+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2431,7 +2431,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "x86",
+           "ev": "omxst69bnvjeb",
+           "since": "2026-12-18T17:51:21+08:00"
           },
           {
            "s": "PASS"
@@ -3997,11 +4000,11 @@
   }
  ],
  "reasons": [
+  "x86",
   "CMDK I2C",
   "XL100",
   "Get RPI version fail",
   "M001",
-  "x86",
   "x86 ssd format fail",
   "x86 ping fail,跟14-1交換樹梅派後x86就ping不到了",
   "CMDK RJ45不會亮",
@@ -11948,6 +11951,21 @@
    "lineId": "W3",
    "rack": "R18",
    "dut": 7
+  },
+  {
+   "id": "omxst69bnvjeb",
+   "type": "fail",
+   "ts": "2026-12-18T17:51:21+08:00",
+   "reason": "x86",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R17",
+   "dut": 6
   }
  ]
 }
