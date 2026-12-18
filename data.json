@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:49:25+08:00",
+ "updatedAt": "2026-12-18T17:50:01+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2114,7 +2114,10 @@
            "since": "2026-12-18T17:49:25+08:00"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "Get RPI version fail",
+           "ev": "omxst4k1sq6v6",
+           "since": "2026-12-18T17:50:01+08:00"
           },
           {
            "s": "PASS"
@@ -3989,6 +3992,7 @@
   }
  ],
  "reasons": [
+  "Get RPI version fail",
   "M001",
   "x86",
   "x86 ssd format fail",
@@ -11862,6 +11866,21 @@
    "lineId": "W3",
    "rack": "R7",
    "dut": 2
+  },
+  {
+   "id": "omxst4k1sq6v6",
+   "type": "fail",
+   "ts": "2026-12-18T17:50:01+08:00",
+   "reason": "Get RPI version fail",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R7",
+   "dut": 3
   }
  ]
 }
