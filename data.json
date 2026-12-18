@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T18:01:03+08:00",
+ "updatedAt": "2026-12-18T18:01:31+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2897,7 +2897,10 @@
            "since": "2026-12-18T18:00:53+08:00"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "XL100",
+           "ev": "omxstjcl7pzcp",
+           "since": "2026-12-18T18:01:31+08:00"
           },
           {
            "s": "PASS"
@@ -4019,6 +4022,7 @@
   }
  ],
  "reasons": [
+  "XL100",
   "DF01",
   "X86 uart connect fail",
   "I2C",
@@ -4031,7 +4035,6 @@
   "Check DUT connect fail",
   "X86 DDR",
   "CMDK I2C",
-  "XL100",
   "會一直斷線",
   "x86",
   "M001",
@@ -12343,6 +12346,21 @@
    "lineId": "W4",
    "rack": "R14",
    "dut": 2
+  },
+  {
+   "id": "omxstjcl7pzcp",
+   "type": "fail",
+   "ts": "2026-12-18T18:01:31+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R14",
+   "dut": 3
   }
  ]
 }
