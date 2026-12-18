@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:54:14+08:00",
+ "updatedAt": "2026-12-18T17:54:26+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3821,8 +3821,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "Temp vr"
+           "s": "FAIL",
+           "note": "Temp vr",
+           "reason": "Temp vr",
+           "ev": "omxsta8afsbt0",
+           "since": "2026-12-18T17:54:26+08:00"
           },
           {
            "s": "PASS"
@@ -3999,6 +4002,7 @@
   }
  ],
  "reasons": [
+  "Temp vr",
   "X86 DDR",
   "CMDK I2C",
   "XL100",
@@ -12081,6 +12085,22 @@
    "lineId": "W2",
    "rack": "R11",
    "dut": 1
+  },
+  {
+   "id": "omxsta8afsbt0",
+   "type": "fail",
+   "ts": "2026-12-18T17:54:26+08:00",
+   "reason": "Temp vr",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "note": "Temp vr",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R11",
+   "dut": 7
   }
  ]
 }
