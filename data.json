@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:53:27+08:00",
+ "updatedAt": "2026-12-18T17:53:48+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3801,9 +3801,9 @@
          "cells": [
           {
            "s": "FAIL",
-           "reason": "VRV",
-           "ev": "omx89c2eix6sw",
-           "since": "2026-12-04T08:40:36+08:00"
+           "reason": "X86 DDR",
+           "ev": "omxst9fen27k8",
+           "since": "2026-12-18T17:53:48+08:00"
           },
           {
            "s": "PASS"
@@ -4000,6 +4000,7 @@
   }
  ],
  "reasons": [
+  "X86 DDR",
   "CMDK I2C",
   "XL100",
   "DF01",
@@ -9347,7 +9348,7 @@
    "type": "fail",
    "ts": "2026-12-04T08:40:36+08:00",
    "reason": "VRV",
-   "status": "open",
+   "status": "closed",
    "by": "kenny",
    "shift": "D",
    "floor": "3F",
@@ -9355,7 +9356,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R11",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-18T17:53:48+08:00",
+   "closedBy": ""
   },
   {
    "id": "omx89cvqwtrxf",
@@ -12064,6 +12067,21 @@
    "lineId": "W2",
    "rack": "R9",
    "dut": 8
+  },
+  {
+   "id": "omxst9fen27k8",
+   "type": "fail",
+   "ts": "2026-12-18T17:53:48+08:00",
+   "reason": "X86 DDR",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R11",
+   "dut": 1
   }
  ]
 }
