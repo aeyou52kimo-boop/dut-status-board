@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:52:00+08:00",
+ "updatedAt": "2026-12-18T17:52:13+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3504,7 +3504,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "會一直斷線",
+           "ev": "omxst7dv0772n",
+           "since": "2026-12-18T17:52:13+08:00"
           },
           {
            "s": "PASS"
@@ -3997,6 +4000,7 @@
   }
  ],
  "reasons": [
+  "會一直斷線",
   "x86",
   "CMDK I2C",
   "XL100",
@@ -11963,6 +11967,21 @@
    "lineId": "W3",
    "rack": "R17",
    "dut": 6
+  },
+  {
+   "id": "omxst7dv0772n",
+   "type": "fail",
+   "ts": "2026-12-18T17:52:13+08:00",
+   "reason": "會一直斷線",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R1",
+   "dut": 4
   }
  ]
 }
