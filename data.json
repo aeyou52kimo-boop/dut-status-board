@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T18:01:39+08:00",
+ "updatedAt": "2026-12-18T18:02:01+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2935,7 +2935,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "L100",
+           "ev": "omxstjzmsswxv",
+           "since": "2026-12-18T18:02:01+08:00"
           },
           {
            "s": "PASS",
@@ -4025,12 +4028,12 @@
   }
  ],
  "reasons": [
+  "L100",
   "HBM03",
   "XL100",
   "DF01",
   "X86 uart connect fail",
   "I2C",
-  "L100",
   "Temp vr",
   "TEMP",
   "Get RPI version fail",
@@ -12379,6 +12382,21 @@
    "lineId": "W4",
    "rack": "R14",
    "dut": 7
+  },
+  {
+   "id": "omxstjzmsswxv",
+   "type": "fail",
+   "ts": "2026-12-18T18:02:01+08:00",
+   "reason": "L100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R15",
+   "dut": 4
   }
  ]
 }
