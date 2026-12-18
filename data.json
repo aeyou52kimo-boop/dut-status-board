@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:58:09+08:00",
+ "updatedAt": "2026-12-18T17:58:20+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2496,9 +2496,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
+           "s": "FAIL",
            "note": "頻發載板到位輕觸開關異常",
-           "xlNote": "PASS頻發載板到位輕觸開關異常"
+           "reason": "Get RPI version fail",
+           "ev": "omxstf8pxaa7h",
+           "since": "2026-12-18T17:58:20+08:00"
           },
           {
            "s": "PASS"
@@ -4010,6 +4012,7 @@
   }
  ],
  "reasons": [
+  "Get RPI version fail",
   "CCD十字拍不過",
   "X86 uart connect fail",
   "X86 bios version fail",
@@ -4021,7 +4024,6 @@
   "DF01",
   "會一直斷線",
   "x86",
-  "Get RPI version fail",
   "M001",
   "x86 ssd format fail",
   "x86 ping fail,跟14-1交換樹梅派後x86就ping不到了",
@@ -12206,6 +12208,22 @@
    "lineId": "W4",
    "rack": "R1",
    "dut": 1
+  },
+  {
+   "id": "omxstf8pxaa7h",
+   "type": "fail",
+   "ts": "2026-12-18T17:58:20+08:00",
+   "reason": "Get RPI version fail",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "note": "頻發載板到位輕觸開關異常",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R1",
+   "dut": 4
   }
  ]
 }
