@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T18:00:58+08:00",
+ "updatedAt": "2026-12-18T18:01:03+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2880,8 +2880,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "pass，網路接回去就好"
+           "s": "PASS"
           }
          ]
         },
