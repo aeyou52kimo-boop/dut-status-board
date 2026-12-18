@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:52:59+08:00",
+ "updatedAt": "2026-12-18T17:53:08+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3725,7 +3725,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "XL100",
+           "ev": "omxst8kai9oi3",
+           "since": "2026-12-18T17:53:08+08:00"
           },
           {
            "s": "PASS"
@@ -3997,11 +4000,11 @@
   }
  ],
  "reasons": [
+  "XL100",
   "DF01",
   "會一直斷線",
   "x86",
   "CMDK I2C",
-  "XL100",
   "Get RPI version fail",
   "M001",
   "x86 ssd format fail",
@@ -12029,6 +12032,21 @@
    "lineId": "W2",
    "rack": "R6",
    "dut": 8
+  },
+  {
+   "id": "omxst8kai9oi3",
+   "type": "fail",
+   "ts": "2026-12-18T17:53:08+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R8",
+   "dut": 7
   }
  ]
 }
