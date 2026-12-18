@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:48:52+08:00",
+ "updatedAt": "2026-12-18T17:49:10+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2102,7 +2102,10 @@
          "name": "R7",
          "cells": [
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "x86",
+           "ev": "omxst3gh7rg5x",
+           "since": "2026-12-18T17:49:10+08:00"
           },
           {
            "s": "PASS"
@@ -3983,8 +3986,8 @@
   }
  ],
  "reasons": [
-  "x86 ssd format fail",
   "x86",
+  "x86 ssd format fail",
   "x86 ping fail,跟14-1交換樹梅派後x86就ping不到了",
   "XL100",
   "CMDK RJ45不會亮",
@@ -11825,6 +11828,21 @@
    "lineId": "W3",
    "rack": "R3",
    "dut": 6
+  },
+  {
+   "id": "omxst3gh7rg5x",
+   "type": "fail",
+   "ts": "2026-12-18T17:49:10+08:00",
+   "reason": "x86",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R7",
+   "dut": 1
   }
  ]
 }
