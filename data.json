@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T18:00:05+08:00",
+ "updatedAt": "2026-12-18T18:00:32+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2755,7 +2755,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "X86 uart connect fail",
+           "ev": "omxsti2x4yrkh",
+           "since": "2026-12-18T18:00:32+08:00"
           },
           {
            "s": "PASS"
@@ -4015,13 +4018,13 @@
   }
  ],
  "reasons": [
+  "X86 uart connect fail",
   "I2C",
   "L100",
   "Temp vr",
   "TEMP",
   "Get RPI version fail",
   "CCD十字拍不過",
-  "X86 uart connect fail",
   "X86 bios version fail",
   "Check DUT connect fail",
   "X86 DDR",
@@ -12309,6 +12312,21 @@
    "lineId": "W4",
    "rack": "R7",
    "dut": 4
+  },
+  {
+   "id": "omxsti2x4yrkh",
+   "type": "fail",
+   "ts": "2026-12-18T18:00:32+08:00",
+   "reason": "X86 uart connect fail",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R9",
+   "dut": 7
   }
  ]
 }
