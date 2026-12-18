@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:57:13+08:00",
+ "updatedAt": "2026-12-18T17:57:49+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2484,7 +2484,10 @@
          "name": "R1",
          "cells": [
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "CCD十字拍不過",
+           "ev": "omxstekpg6q4y",
+           "since": "2026-12-18T17:57:49+08:00"
           },
           {
            "s": "PASS"
@@ -4008,8 +4011,8 @@
   }
  ],
  "reasons": [
-  "X86 uart connect fail",
   "CCD十字拍不過",
+  "X86 uart connect fail",
   "X86 bios version fail",
   "Check DUT connect fail",
   "Temp vr",
@@ -12189,6 +12192,21 @@
    "lineId": "W2",
    "rack": "R16",
    "dut": 3
+  },
+  {
+   "id": "omxstekpg6q4y",
+   "type": "fail",
+   "ts": "2026-12-18T17:57:49+08:00",
+   "reason": "CCD十字拍不過",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R1",
+   "dut": 1
   }
  ]
 }
