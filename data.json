@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:52:13+08:00",
+ "updatedAt": "2026-12-18T17:52:29+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3498,7 +3498,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "DF01",
+           "ev": "omxst7pucls2v",
+           "since": "2026-12-18T17:52:29+08:00"
           },
           {
            "s": "PASS"
@@ -4000,6 +4003,7 @@
   }
  ],
  "reasons": [
+  "DF01",
   "會一直斷線",
   "x86",
   "CMDK I2C",
@@ -11982,6 +11986,21 @@
    "lineId": "W2",
    "rack": "R1",
    "dut": 4
+  },
+  {
+   "id": "omxst7pucls2v",
+   "type": "fail",
+   "ts": "2026-12-18T17:52:29+08:00",
+   "reason": "DF01",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R1",
+   "dut": 2
   }
  ]
 }
