@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T09:27:51+08:00",
- "updatedBy": "",
+ "updatedAt": "2026-12-18T11:17:26+08:00",
+ "updatedBy": "peimin",
  "floors": [
   {
    "id": "3F",
@@ -3409,7 +3409,7 @@
           },
           {
            "s": "FAIL",
-           "note": "XL100",
+           "note": "已換pcie,x86 to cmdk eth,",
            "reason": "XL100",
            "ev": "omx9cg4bs4c62",
            "since": "2026-12-05T02:55:30+08:00"
@@ -3986,9 +3986,9 @@
   }
  ],
  "reasons": [
+  "XL100",
   "CCD十字拍不過",
   "x86 uart",
-  "XL100",
   "待換cmdk",
   "少x86 to cmdk的eth",
   "MNM",
@@ -9918,7 +9918,7 @@
    "status": "open",
    "by": "方成泓",
    "shift": "N",
-   "note": "XL100",
+   "note": "已換pcie,x86 to cmdk eth,",
    "floor": "3F",
    "zone": "Zone3-3",
    "line": "W1",
