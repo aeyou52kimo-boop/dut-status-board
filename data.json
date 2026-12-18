@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T14:10:31+08:00",
+ "updatedAt": "2026-12-18T14:10:45+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3408,8 +3408,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "已換pcie,x86 to cmdk eth,riser,golden"
+           "s": "PASS"
           },
           {
            "s": "PASS"
