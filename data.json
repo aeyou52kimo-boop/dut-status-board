@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T18:01:31+08:00",
+ "updatedAt": "2026-12-18T18:01:39+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2912,7 +2912,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "HBM03",
+           "ev": "omxstjirqe1n8",
+           "since": "2026-12-18T18:01:39+08:00"
           },
           {
            "s": "PASS"
@@ -4022,6 +4025,7 @@
   }
  ],
  "reasons": [
+  "HBM03",
   "XL100",
   "DF01",
   "X86 uart connect fail",
@@ -4072,7 +4076,6 @@
   "X86 ping fail",
   "網路尚未處理",
   "MNL0",
-  "HBM03",
   "MAC",
   "XSD",
   "待換載盤",
@@ -12361,6 +12364,21 @@
    "lineId": "W4",
    "rack": "R14",
    "dut": 3
+  },
+  {
+   "id": "omxstjirqe1n8",
+   "type": "fail",
+   "ts": "2026-12-18T18:01:39+08:00",
+   "reason": "HBM03",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R14",
+   "dut": 7
   }
  ]
 }
