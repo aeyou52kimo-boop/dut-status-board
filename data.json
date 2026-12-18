@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:58:20+08:00",
+ "updatedAt": "2026-12-18T17:58:48+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2535,8 +2535,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "ZA50038924 過熱爆板 2026/12/11 21:49"
+           "s": "FAIL",
+           "note": "ZA50038924 過熱爆板 2026/12/11 21:49",
+           "reason": "TEMP",
+           "ev": "omxstfuwbfkkp",
+           "since": "2026-12-18T17:58:48+08:00"
           },
           {
            "s": "PASS"
@@ -4012,6 +4015,7 @@
   }
  ],
  "reasons": [
+  "TEMP",
   "Get RPI version fail",
   "CCD十字拍不過",
   "X86 uart connect fail",
@@ -4034,7 +4038,6 @@
   "少x86 to cmdk的eth",
   "MNM",
   "TEMPS",
-  "TEMP",
   "cmdk待更換",
   "Get RPi Version Fail.",
   "手臂點位校正",
@@ -12224,6 +12227,22 @@
    "lineId": "W4",
    "rack": "R1",
    "dut": 4
+  },
+  {
+   "id": "omxstfuwbfkkp",
+   "type": "fail",
+   "ts": "2026-12-18T17:58:48+08:00",
+   "reason": "TEMP",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "note": "ZA50038924 過熱爆板 2026/12/11 21:49",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R2",
+   "dut": 6
   }
  ]
 }
