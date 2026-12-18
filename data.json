@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:56:33+08:00",
+ "updatedAt": "2026-12-18T17:57:13+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3975,7 +3975,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "X86 uart connect fail",
+           "ev": "omxstdtb6kgax",
+           "since": "2026-12-18T17:57:13+08:00"
           },
           {
            "s": "PASS"
@@ -4005,6 +4008,7 @@
   }
  ],
  "reasons": [
+  "X86 uart connect fail",
   "CCD十字拍不過",
   "X86 bios version fail",
   "Check DUT connect fail",
@@ -12170,6 +12174,21 @@
    "lineId": "W2",
    "rack": "R15",
    "dut": 2
+  },
+  {
+   "id": "omxstdtb6kgax",
+   "type": "fail",
+   "ts": "2026-12-18T17:57:13+08:00",
+   "reason": "X86 uart connect fail",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R16",
+   "dut": 3
   }
  ]
 }
