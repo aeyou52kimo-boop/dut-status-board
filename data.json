@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:54:02+08:00",
+ "updatedAt": "2026-12-18T17:54:14+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3822,7 +3822,7 @@
           },
           {
            "s": "PASS",
-           "note": "x86 uart"
+           "note": "Temp vr"
           },
           {
            "s": "PASS"
