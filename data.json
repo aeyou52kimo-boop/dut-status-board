@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T12:26:15+08:00",
+ "updatedAt": "2026-12-18T14:10:31+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3408,11 +3408,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "note": "已換pcie,x86 to cmdk eth,riser",
-           "reason": "XL100",
-           "ev": "omx9cg4bs4c62",
-           "since": "2026-12-05T02:55:30+08:00"
+           "s": "PASS",
+           "note": "已換pcie,x86 to cmdk eth,riser,golden"
           },
           {
            "s": "PASS"
@@ -9918,7 +9915,7 @@
    "type": "fail",
    "ts": "2026-12-05T02:55:30+08:00",
    "reason": "XL100",
-   "status": "open",
+   "status": "closed",
    "by": "方成泓",
    "shift": "N",
    "note": "已換pcie,x86 to cmdk eth,riser",
@@ -9927,7 +9924,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R16",
-   "dut": 7
+   "dut": 7,
+   "closedAt": "2026-12-18T14:10:31+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx9cjie2gvgwr",
@@ -11611,6 +11610,22 @@
    "lineId": "W2",
    "rack": "R2",
    "dut": 2
+  },
+  {
+   "id": "omxsla9np2cezr",
+   "type": "resolve",
+   "ts": "2026-12-18T14:10:31+08:00",
+   "reason": "XL100",
+   "ref": "omx9cg4bs4c62",
+   "by": "peimin",
+   "shift": "D",
+   "note": "已換pcie,x86 to cmdk eth,riser,golden",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R16",
+   "dut": 7
   }
  ]
 }
