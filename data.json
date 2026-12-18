@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T18:00:32+08:00",
+ "updatedAt": "2026-12-18T18:00:53+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2893,7 +2893,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "DF01",
+           "ev": "omxstiiw0t6gx",
+           "since": "2026-12-18T18:00:53+08:00"
           },
           {
            "s": "PASS"
@@ -4018,6 +4021,7 @@
   }
  ],
  "reasons": [
+  "DF01",
   "X86 uart connect fail",
   "I2C",
   "L100",
@@ -4030,7 +4034,6 @@
   "X86 DDR",
   "CMDK I2C",
   "XL100",
-  "DF01",
   "會一直斷線",
   "x86",
   "M001",
@@ -12327,6 +12330,21 @@
    "lineId": "W4",
    "rack": "R9",
    "dut": 7
+  },
+  {
+   "id": "omxstiiw0t6gx",
+   "type": "fail",
+   "ts": "2026-12-18T18:00:53+08:00",
+   "reason": "DF01",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R14",
+   "dut": 2
   }
  ]
 }
