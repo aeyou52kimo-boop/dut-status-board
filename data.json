@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T11:17:26+08:00",
- "updatedBy": "peimin",
+ "updatedAt": "2026-12-18T11:48:01+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -3520,7 +3520,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "x86",
+           "ev": "omxsg70myyrpu",
+           "since": "2026-12-18T11:48:01+08:00"
           },
           {
            "s": "PASS"
@@ -3986,6 +3989,7 @@
   }
  ],
  "reasons": [
+  "x86",
   "XL100",
   "CCD十字拍不過",
   "x86 uart",
@@ -3996,7 +4000,6 @@
   "TEMP",
   "CMDK I2C",
   "cmdk待更換",
-  "x86",
   "Get RPi Version Fail.",
   "手臂點位校正",
   "X86 urcable",
@@ -11593,6 +11596,21 @@
    "lineId": "W2",
    "rack": "R3",
    "dut": 1
+  },
+  {
+   "id": "omxsg70myyrpu",
+   "type": "fail",
+   "ts": "2026-12-18T11:48:01+08:00",
+   "reason": "x86",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R2",
+   "dut": 2
   }
  ]
 }
