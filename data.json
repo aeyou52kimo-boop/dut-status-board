@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:53:08+08:00",
+ "updatedAt": "2026-12-18T17:53:27+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3761,9 +3761,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "待換cmdk",
-           "ev": "omxpuhmy1q724",
-           "since": "2026-12-16T16:04:52+08:00"
+           "reason": "CMDK I2C",
+           "ev": "omxst8yocurob",
+           "since": "2026-12-18T17:53:27+08:00"
           }
          ]
         },
@@ -4000,11 +4000,11 @@
   }
  ],
  "reasons": [
+  "CMDK I2C",
   "XL100",
   "DF01",
   "會一直斷線",
   "x86",
-  "CMDK I2C",
   "Get RPI version fail",
   "M001",
   "x86 ssd format fail",
@@ -11387,7 +11387,7 @@
    "type": "fail",
    "ts": "2026-12-16T16:04:52+08:00",
    "reason": "待換cmdk",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
@@ -11395,7 +11395,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R9",
-   "dut": 8
+   "dut": 8,
+   "closedAt": "2026-12-18T17:53:27+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxpun3155h07r",
@@ -12047,6 +12049,21 @@
    "lineId": "W2",
    "rack": "R8",
    "dut": 7
+  },
+  {
+   "id": "omxst8yocurob",
+   "type": "fail",
+   "ts": "2026-12-18T17:53:27+08:00",
+   "reason": "CMDK I2C",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R9",
+   "dut": 8
   }
  ]
 }
