@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:40:33+08:00",
+ "updatedAt": "2026-12-18T17:40:45+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3004,7 +3004,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "XL100",
+           "ev": "omxsssn9ffufq",
+           "since": "2026-12-18T17:40:45+08:00"
           },
           {
            "s": "PASS"
@@ -3986,9 +3989,9 @@
   }
  ],
  "reasons": [
+  "XL100",
   "CMDK RJ45不會亮",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
-  "XL100",
   "x86",
   "CCD十字拍不過",
   "x86 uart",
@@ -11670,6 +11673,21 @@
    "ts": "2026-12-18T17:40:33+08:00",
    "reason": "L100",
    "ref": "omx9p6nd2lmbl",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R4",
+   "dut": 4
+  },
+  {
+   "id": "omxsssn9ffufq",
+   "type": "fail",
+   "ts": "2026-12-18T17:40:45+08:00",
+   "reason": "XL100",
+   "status": "open",
    "by": "",
    "shift": "D",
    "floor": "3F",
