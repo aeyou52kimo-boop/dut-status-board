@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T14:10:45+08:00",
+ "updatedAt": "2026-12-18T15:35:00+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3886,9 +3886,9 @@
           {
            "s": "FAIL",
            "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,CMDK",
-           "reason": "x86 uart",
-           "ev": "omxrbspw0qjnc",
-           "since": "2026-12-17T16:57:09+08:00"
+           "reason": "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
+           "ev": "omxsoawy6igjq",
+           "since": "2026-12-18T15:35:00+08:00"
           },
           {
            "s": "PASS"
@@ -3985,6 +3985,7 @@
   }
  ],
  "reasons": [
+  "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
   "XL100",
   "x86",
   "CCD十字拍不過",
@@ -4020,7 +4021,6 @@
   "Env_check",
   "X86 ping fail",
   "網路尚未處理",
-  "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
   "MNL0",
   "HBM03",
   "MAC",
@@ -11524,7 +11524,7 @@
    "type": "fail",
    "ts": "2026-12-17T16:57:09+08:00",
    "reason": "x86 uart",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,CMDK",
@@ -11533,7 +11533,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R14",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-18T15:35:00+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omxrd5pfdf0tcr",
@@ -11625,6 +11627,22 @@
    "lineId": "W1",
    "rack": "R16",
    "dut": 7
+  },
+  {
+   "id": "omxsoawy6igjq",
+   "type": "fail",
+   "ts": "2026-12-18T15:35:00+08:00",
+   "reason": "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,CMDK",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R14",
+   "dut": 1
   }
  ]
 }
