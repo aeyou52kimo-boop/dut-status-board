@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:59:22+08:00",
+ "updatedAt": "2026-12-18T17:59:42+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2655,7 +2655,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "I2C",
+           "ev": "omxsth0e2cdyc",
+           "since": "2026-12-18T17:59:42+08:00"
           },
           {
            "s": "PASS"
@@ -4016,6 +4019,7 @@
   }
  ],
  "reasons": [
+  "I2C",
   "L100",
   "Temp vr",
   "TEMP",
@@ -12277,6 +12281,21 @@
    "lineId": "W4",
    "rack": "R4",
    "dut": 8
+  },
+  {
+   "id": "omxsth0e2cdyc",
+   "type": "fail",
+   "ts": "2026-12-18T17:59:42+08:00",
+   "reason": "I2C",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R6",
+   "dut": 5
   }
  ]
 }
