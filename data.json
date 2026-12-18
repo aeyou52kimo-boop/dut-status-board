@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:50:26+08:00",
+ "updatedAt": "2026-12-18T17:50:47+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2298,7 +2298,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "CMDK I2C",
+           "ev": "omxst5jioshsh",
+           "since": "2026-12-18T17:50:47+08:00"
           },
           {
            "s": "PASS"
@@ -3998,6 +4001,7 @@
   }
  ],
  "reasons": [
+  "CMDK I2C",
   "XL100",
   "Get RPI version fail",
   "M001",
@@ -4013,7 +4017,6 @@
   "MNM",
   "TEMPS",
   "TEMP",
-  "CMDK I2C",
   "cmdk待更換",
   "Get RPi Version Fail.",
   "手臂點位校正",
@@ -11917,6 +11920,21 @@
    "lineId": "W3",
    "rack": "R9",
    "dut": 4
+  },
+  {
+   "id": "omxst5jioshsh",
+   "type": "fail",
+   "ts": "2026-12-18T17:50:47+08:00",
+   "reason": "CMDK I2C",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R13",
+   "dut": 2
   }
  ]
 }
