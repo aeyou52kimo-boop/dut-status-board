@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:54:26+08:00",
+ "updatedAt": "2026-12-18T17:54:59+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3857,7 +3857,10 @@
            "s": "PASS"
           },
           {
-           "s": "UT"
+           "s": "FAIL",
+           "reason": "Check DUT connect fail",
+           "ev": "omxstay1s7pp4",
+           "since": "2026-12-18T17:54:59+08:00"
           }
          ]
         },
@@ -4002,6 +4005,7 @@
   }
  ],
  "reasons": [
+  "Check DUT connect fail",
   "Temp vr",
   "X86 DDR",
   "CMDK I2C",
@@ -12101,6 +12105,21 @@
    "lineId": "W2",
    "rack": "R11",
    "dut": 7
+  },
+  {
+   "id": "omxstay1s7pp4",
+   "type": "fail",
+   "ts": "2026-12-18T17:54:59+08:00",
+   "reason": "Check DUT connect fail",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R12",
+   "dut": 8
   }
  ]
 }
