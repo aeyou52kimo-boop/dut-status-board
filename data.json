@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:58:53+08:00",
+ "updatedAt": "2026-12-18T17:59:11+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2605,7 +2605,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "L100",
+           "ev": "omxstgcnsirxy",
+           "since": "2026-12-18T17:59:11+08:00"
           }
          ]
         },
@@ -4015,6 +4018,7 @@
   }
  ],
  "reasons": [
+  "L100",
   "Temp vr",
   "TEMP",
   "Get RPI version fail",
@@ -4047,7 +4051,6 @@
   "SYS",
   "Bojay 查修",
   "N100",
-  "L100",
   "CMDK POWER ON FAIL",
   "check uart device usb 沒插好，待確認下次測試結果",
   "DDR",
@@ -12261,6 +12264,21 @@
    "lineId": "W4",
    "rack": "R2",
    "dut": 6
+  },
+  {
+   "id": "omxstgcnsirxy",
+   "type": "fail",
+   "ts": "2026-12-18T17:59:11+08:00",
+   "reason": "L100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R4",
+   "dut": 8
   }
  ]
 }
