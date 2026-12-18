@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:54:59+08:00",
+ "updatedAt": "2026-12-18T17:55:25+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3891,9 +3891,9 @@
           },
           {
            "s": "FAIL",
-           "reason": "X86 urcable",
-           "ev": "omxe9dlfazvww",
-           "since": "2026-12-08T13:28:24+08:00"
+           "reason": "X86 bios version fail",
+           "ev": "omxstbhrkgii1",
+           "since": "2026-12-18T17:55:25+08:00"
           }
          ]
         },
@@ -4005,6 +4005,7 @@
   }
  ],
  "reasons": [
+  "X86 bios version fail",
   "Check DUT connect fail",
   "Temp vr",
   "X86 DDR",
@@ -10895,7 +10896,7 @@
    "type": "fail",
    "ts": "2026-12-08T13:28:24+08:00",
    "reason": "X86 urcable",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
@@ -10903,7 +10904,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R13",
-   "dut": 8
+   "dut": 8,
+   "closedAt": "2026-12-18T17:55:25+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxeav0glrcdjr",
@@ -12119,6 +12122,21 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R12",
+   "dut": 8
+  },
+  {
+   "id": "omxstbhrkgii1",
+   "type": "fail",
+   "ts": "2026-12-18T17:55:25+08:00",
+   "reason": "X86 bios version fail",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R13",
    "dut": 8
   }
  ]
