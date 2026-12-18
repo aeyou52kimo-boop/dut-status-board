@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:58:48+08:00",
+ "updatedAt": "2026-12-18T17:58:53+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2537,9 +2537,9 @@
           {
            "s": "FAIL",
            "note": "ZA50038924 過熱爆板 2026/12/11 21:49",
-           "reason": "TEMP",
-           "ev": "omxstfuwbfkkp",
-           "since": "2026-12-18T17:58:48+08:00"
+           "reason": "Temp vr",
+           "ev": "omxstfyqaqoqh",
+           "since": "2026-12-18T17:58:53+08:00"
           },
           {
            "s": "PASS"
@@ -4015,13 +4015,13 @@
   }
  ],
  "reasons": [
+  "Temp vr",
   "TEMP",
   "Get RPI version fail",
   "CCD十字拍不過",
   "X86 uart connect fail",
   "X86 bios version fail",
   "Check DUT connect fail",
-  "Temp vr",
   "X86 DDR",
   "CMDK I2C",
   "XL100",
@@ -12233,6 +12233,24 @@
    "type": "fail",
    "ts": "2026-12-18T17:58:48+08:00",
    "reason": "TEMP",
+   "status": "closed",
+   "by": "",
+   "shift": "D",
+   "note": "ZA50038924 過熱爆板 2026/12/11 21:49",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R2",
+   "dut": 6,
+   "closedAt": "2026-12-18T17:58:53+08:00",
+   "closedBy": ""
+  },
+  {
+   "id": "omxstfyqaqoqh",
+   "type": "fail",
+   "ts": "2026-12-18T17:58:53+08:00",
+   "reason": "Temp vr",
    "status": "open",
    "by": "",
    "shift": "D",
