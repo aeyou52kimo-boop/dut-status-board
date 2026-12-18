@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T17:55:25+08:00",
+ "updatedAt": "2026-12-18T17:56:13+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3937,10 +3937,7 @@
          "name": "R15",
          "cells": [
           {
-           "s": "FAIL",
-           "reason": "CCD十字拍不過",
-           "ev": "omxpwfsi570jf",
-           "since": "2026-12-16T16:59:26+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -11479,7 +11476,7 @@
    "type": "fail",
    "ts": "2026-12-16T16:59:26+08:00",
    "reason": "CCD十字拍不過",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
@@ -11487,7 +11484,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R15",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-18T17:56:13+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxpwje7viaji",
@@ -12138,6 +12137,21 @@
    "lineId": "W2",
    "rack": "R13",
    "dut": 8
+  },
+  {
+   "id": "omxstcj5ysk83r",
+   "type": "resolve",
+   "ts": "2026-12-18T17:56:13+08:00",
+   "reason": "CCD十字拍不過",
+   "ref": "omxpwfsi570jf",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R15",
+   "dut": 1
   }
  ]
 }
