@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T12:22:01+08:00",
+ "updatedAt": "2026-12-19T12:22:14+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3069,8 +3069,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "驗證中"
+           "s": "PASS"
           },
           {
            "s": "FAIL",
