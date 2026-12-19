@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:48:33+08:00",
+ "updatedAt": "2026-12-19T19:49:58+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2618,6 +2618,7 @@
           },
           {
            "s": "FAIL",
+           "note": "換riser 看看",
            "reason": "I2C",
            "ev": "omxsth0e2cdyc",
            "since": "2026-12-18T17:59:42+08:00"
@@ -3980,6 +3981,7 @@
   }
  ],
  "reasons": [
+  "I2C",
   "X86 uart connect fail",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
   "CMDK I2C",
@@ -3990,7 +3992,6 @@
   "L100",
   "HBM03",
   "DF01",
-  "I2C",
   "Temp vr",
   "TEMP",
   "Get RPI version fail",
@@ -12294,7 +12295,8 @@
    "line": "W4",
    "lineId": "W4",
    "rack": "R6",
-   "dut": 5
+   "dut": 5,
+   "note": "換riser 看看"
   },
   {
    "id": "omxsthd6djb75r",
