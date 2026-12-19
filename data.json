@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:41:35+08:00",
+ "updatedAt": "2026-12-19T19:41:42+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3245,8 +3245,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "已換thermal pad，下壓深度+1mm"
+           "s": "PASS"
           },
           {
            "s": "PASS"
