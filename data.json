@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T15:44:11+08:00",
+ "updatedAt": "2026-12-19T15:44:17+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2272,8 +2272,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "偷開看還有無temp"
+           "s": "PASS"
           },
           {
            "s": "PASS"
