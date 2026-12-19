@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T16:19:44+08:00",
+ "updatedAt": "2026-12-19T16:39:27+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3499,10 +3499,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "會一直斷線",
-           "ev": "omxst7dv0772n",
-           "since": "2026-12-18T17:52:13+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -11998,7 +11995,7 @@
    "type": "fail",
    "ts": "2026-12-18T17:52:13+08:00",
    "reason": "會一直斷線",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -12006,7 +12003,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R1",
-   "dut": 4
+   "dut": 4,
+   "closedAt": "2026-12-19T16:39:27+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxst7pucls2v",
@@ -12498,6 +12497,21 @@
    "lineId": "W2",
    "rack": "R11",
    "dut": 7
+  },
+  {
+   "id": "omxu61njz16tlr",
+   "type": "resolve",
+   "ts": "2026-12-19T16:39:27+08:00",
+   "reason": "會一直斷線",
+   "ref": "omxst7dv0772n",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R1",
+   "dut": 4
   }
  ]
 }
