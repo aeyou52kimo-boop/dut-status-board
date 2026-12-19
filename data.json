@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:45:43+08:00",
+ "updatedAt": "2026-12-19T19:46:47+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3904,7 +3904,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "note": "換樹莓派看看",
+           "reason": "X86 uart connect fail",
+           "ev": "omxucqk77eysf",
+           "since": "2026-12-19T19:46:47+08:00"
           },
           {
            "s": "PASS"
@@ -3986,11 +3990,11 @@
   }
  ],
  "reasons": [
+  "X86 uart connect fail",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
   "CMDK I2C",
   "MNM",
   "X86 ping fail",
-  "X86 uart connect fail",
   "XL100",
   "x86 ssd format fail",
   "L100",
@@ -12657,6 +12661,22 @@
    "lineId": "W1",
    "rack": "R9",
    "dut": 5
+  },
+  {
+   "id": "omxucqk77eysf",
+   "type": "fail",
+   "ts": "2026-12-19T19:46:47+08:00",
+   "reason": "X86 uart connect fail",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "note": "換樹莓派看看",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R14",
+   "dut": 7
   }
  ]
 }
