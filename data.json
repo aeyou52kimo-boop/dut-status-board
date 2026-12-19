@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T15:43:46+08:00",
+ "updatedAt": "2026-12-19T15:43:55+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2290,10 +2290,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "CMDK I2C",
-           "ev": "omxst5jioshsh",
-           "since": "2026-12-18T17:50:47+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -11964,7 +11961,7 @@
    "type": "fail",
    "ts": "2026-12-18T17:50:47+08:00",
    "reason": "CMDK I2C",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -11972,7 +11969,9 @@
    "line": "W3",
    "lineId": "W3",
    "rack": "R13",
-   "dut": 2
+   "dut": 2,
+   "closedAt": "2026-12-19T15:43:55+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxst62bhj4cer",
@@ -12461,6 +12460,21 @@
    "lineId": "W3",
    "rack": "R17",
    "dut": 6
+  },
+  {
+   "id": "omxu428jr39n5r",
+   "type": "resolve",
+   "ts": "2026-12-19T15:43:55+08:00",
+   "reason": "CMDK I2C",
+   "ref": "omxst5jioshsh",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R13",
+   "dut": 2
   }
  ]
 }
