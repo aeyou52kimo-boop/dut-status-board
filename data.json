@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:21:35+08:00",
+ "updatedAt": "2026-12-19T19:30:38+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -1961,10 +1961,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "Get RPi Version Fail.",
-           "ev": "omxj4femvufni",
-           "since": "2026-12-11T23:08:41+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -1996,7 +1993,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "x86 ssd format fail",
+           "ev": "omxuc5sq181ip",
+           "since": "2026-12-19T19:30:38+08:00"
           },
           {
            "s": "PASS"
@@ -3977,6 +3977,7 @@
   }
  ],
  "reasons": [
+  "x86 ssd format fail",
   "L100",
   "HBM03",
   "XL100",
@@ -3994,7 +3995,6 @@
   "會一直斷線",
   "x86",
   "M001",
-  "x86 ssd format fail",
   "x86 ping fail,跟14-1交換樹梅派後x86就ping不到了",
   "CMDK RJ45不會亮",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
@@ -10921,7 +10921,7 @@
    "type": "fail",
    "ts": "2026-12-11T23:08:41+08:00",
    "reason": "Get RPi Version Fail.",
-   "status": "open",
+   "status": "closed",
    "by": "方成泓",
    "shift": "N",
    "floor": "3F",
@@ -10929,7 +10929,9 @@
    "line": "W3",
    "lineId": "W3",
    "rack": "R1",
-   "dut": 5
+   "dut": 5,
+   "closedAt": "2026-12-19T19:26:56+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxmu1znchu6u",
@@ -12568,6 +12570,36 @@
    "lineId": "W3",
    "rack": "R7",
    "dut": 5
+  },
+  {
+   "id": "omxuc11bvixgfr",
+   "type": "resolve",
+   "ts": "2026-12-19T19:26:56+08:00",
+   "reason": "Get RPi Version Fail.",
+   "ref": "omxj4femvufni",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R1",
+   "dut": 5
+  },
+  {
+   "id": "omxuc5sq181ip",
+   "type": "fail",
+   "ts": "2026-12-19T19:30:38+08:00",
+   "reason": "x86 ssd format fail",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R3",
+   "dut": 6
   }
  ]
 }
