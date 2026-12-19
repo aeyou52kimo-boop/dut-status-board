@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:30:38+08:00",
+ "updatedAt": "2026-12-19T19:38:44+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3101,7 +3101,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "note": "換過riser",
+           "reason": "XL100",
+           "ev": "omxucg7h4q6th",
+           "since": "2026-12-19T19:38:44+08:00"
           },
           {
            "s": "PASS"
@@ -3977,10 +3981,10 @@
   }
  ],
  "reasons": [
+  "XL100",
   "x86 ssd format fail",
   "L100",
   "HBM03",
-  "XL100",
   "DF01",
   "X86 uart connect fail",
   "I2C",
@@ -12600,6 +12604,22 @@
    "lineId": "W3",
    "rack": "R3",
    "dut": 6
+  },
+  {
+   "id": "omxucg7h4q6th",
+   "type": "fail",
+   "ts": "2026-12-19T19:38:44+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "note": "換過riser",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R7",
+   "dut": 3
   }
  ]
 }
