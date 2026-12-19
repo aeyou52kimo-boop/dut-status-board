@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T15:34:25+08:00",
+ "updatedAt": "2026-12-19T15:34:33+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -1999,8 +1999,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "等產測測完要檢查\n：測試結果Pass，DUT connect良好，轉卡Connect良好。"
+           "s": "PASS"
           },
           {
            "s": "PASS"
