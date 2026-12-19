@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T13:24:08+08:00",
+ "updatedAt": "2026-12-19T13:24:26+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3129,8 +3129,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "PCIE"
+           "s": "PASS"
           },
           {
            "s": "PASS"
