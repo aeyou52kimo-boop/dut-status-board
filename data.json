@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T15:44:33+08:00",
+ "updatedAt": "2026-12-19T16:19:32+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3792,10 +3792,7 @@
          "name": "R11",
          "cells": [
           {
-           "s": "FAIL",
-           "reason": "X86 DDR",
-           "ev": "omxst9fen27k8",
-           "since": "2026-12-18T17:53:48+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -12095,7 +12092,7 @@
    "type": "fail",
    "ts": "2026-12-18T17:53:48+08:00",
    "reason": "X86 DDR",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -12103,7 +12100,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R11",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-19T16:19:32+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxsta8afsbt0",
@@ -12470,6 +12469,21 @@
    "lineId": "W3",
    "rack": "R13",
    "dut": 2
+  },
+  {
+   "id": "omxu5c1wc1vymr",
+   "type": "resolve",
+   "ts": "2026-12-19T16:19:32+08:00",
+   "reason": "X86 DDR",
+   "ref": "omxst9fen27k8",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R11",
+   "dut": 1
   }
  ]
 }
