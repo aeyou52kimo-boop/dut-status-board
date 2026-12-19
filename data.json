@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T15:35:12+08:00",
+ "updatedAt": "2026-12-19T15:41:02+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3883,8 +3883,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "下壓深度調深"
+           "s": "PASS"
           },
           {
            "s": "PASS"
