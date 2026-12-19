@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T18:02:01+08:00",
+ "updatedAt": "2026-12-19T12:22:01+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3193,10 +3193,7 @@
          "name": "R9",
          "cells": [
           {
-           "s": "FAIL",
-           "reason": "x86",
-           "ev": "omxst0uj9q96f",
-           "since": "2026-12-18T17:47:08+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -11857,7 +11854,7 @@
    "type": "fail",
    "ts": "2026-12-18T17:47:08+08:00",
    "reason": "x86",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -11865,7 +11862,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R9",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-19T12:22:01+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxst2fdswh1zr",
@@ -12397,6 +12396,21 @@
    "lineId": "W4",
    "rack": "R15",
    "dut": 4
+  },
+  {
+   "id": "omxtwulegfw9rr",
+   "type": "resolve",
+   "ts": "2026-12-19T12:22:01+08:00",
+   "reason": "x86",
+   "ref": "omxst0uj9q96f",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R9",
+   "dut": 1
   }
  ]
 }
