@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:42:21+08:00",
+ "updatedAt": "2026-12-19T19:45:08+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3746,6 +3746,7 @@
           },
           {
            "s": "FAIL",
+           "note": "這個要換riser",
            "reason": "CMDK I2C",
            "ev": "omxst8yocurob",
            "since": "2026-12-18T17:53:27+08:00"
@@ -3985,6 +3986,7 @@
   }
  ],
  "reasons": [
+  "CMDK I2C",
   "MNM",
   "X86 ping fail",
   "X86 uart connect fail",
@@ -4001,7 +4003,6 @@
   "X86 bios version fail",
   "Check DUT connect fail",
   "X86 DDR",
-  "CMDK I2C",
   "會一直斷線",
   "x86",
   "M001",
@@ -12087,7 +12088,8 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R9",
-   "dut": 8
+   "dut": 8,
+   "note": "這個要換riser"
   },
   {
    "id": "omxst9fen27k8",
