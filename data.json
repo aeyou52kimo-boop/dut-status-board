@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T15:43:55+08:00",
+ "updatedAt": "2026-12-19T15:44:00+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2316,8 +2316,7 @@
          "name": "R14",
          "cells": [
           {
-           "s": "PASS",
-           "note": "偷開觀察"
+           "s": "PASS"
           },
           {
            "s": "PASS"
