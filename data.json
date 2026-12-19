@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:48:07+08:00",
+ "updatedAt": "2026-12-19T19:48:25+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2504,11 +2504,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "note": "ZA50038924 過熱爆板 2026/12/11 21:49",
-           "reason": "Temp vr",
-           "ev": "omxstfyqaqoqh",
-           "since": "2026-12-18T17:58:53+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -12258,7 +12254,7 @@
    "type": "fail",
    "ts": "2026-12-18T17:58:53+08:00",
    "reason": "Temp vr",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "note": "ZA50038924 過熱爆板 2026/12/11 21:49",
@@ -12267,7 +12263,9 @@
    "line": "W4",
    "lineId": "W4",
    "rack": "R2",
-   "dut": 6
+   "dut": 6,
+   "closedAt": "2026-12-19T19:48:25+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxstgcnsirxy",
@@ -12692,6 +12690,21 @@
    "lineId": "W4",
    "rack": "R1",
    "dut": 4
+  },
+  {
+   "id": "omxucso1opwdtr",
+   "type": "resolve",
+   "ts": "2026-12-19T19:48:25+08:00",
+   "reason": "Temp vr",
+   "ref": "omxstfyqaqoqh",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R2",
+   "dut": 6
   }
  ]
 }
