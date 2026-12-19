@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:46:47+08:00",
+ "updatedAt": "2026-12-19T19:48:07+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2468,11 +2468,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "note": "頻發載板到位輕觸開關異常",
-           "reason": "Get RPI version fail",
-           "ev": "omxstf8pxaa7h",
-           "since": "2026-12-18T17:58:20+08:00"
+           "s": "PASS",
+           "note": "頻發載板到位輕觸開關異常"
           },
           {
            "s": "PASS"
@@ -12225,7 +12222,7 @@
    "type": "fail",
    "ts": "2026-12-18T17:58:20+08:00",
    "reason": "Get RPI version fail",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "note": "頻發載板到位輕觸開關異常",
@@ -12234,7 +12231,9 @@
    "line": "W4",
    "lineId": "W4",
    "rack": "R1",
-   "dut": 4
+   "dut": 4,
+   "closedAt": "2026-12-19T19:48:07+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxstfuwbfkkp",
@@ -12677,6 +12676,22 @@
    "lineId": "W2",
    "rack": "R14",
    "dut": 7
+  },
+  {
+   "id": "omxucsafla15br",
+   "type": "resolve",
+   "ts": "2026-12-19T19:48:07+08:00",
+   "reason": "Get RPI version fail",
+   "ref": "omxstf8pxaa7h",
+   "by": "",
+   "shift": "D",
+   "note": "頻發載板到位輕觸開關異常",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R1",
+   "dut": 4
   }
  ]
 }
