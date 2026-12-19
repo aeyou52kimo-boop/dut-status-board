@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T16:19:38+08:00",
+ "updatedAt": "2026-12-19T16:19:44+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3810,8 +3810,7 @@
            "s": "PASS"
           },
           {
-           "s": "PASS",
-           "note": "Temp vr"
+           "s": "PASS"
           },
           {
            "s": "PASS"
