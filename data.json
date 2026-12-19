@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:41:42+08:00",
+ "updatedAt": "2026-12-19T19:42:21+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3275,6 +3275,7 @@
           },
           {
            "s": "FAIL",
+           "note": "這個要換riser",
            "reason": "MNM",
            "ev": "omxpjnlr9lofg",
            "since": "2026-12-16T11:01:35+08:00"
@@ -3984,6 +3985,7 @@
   }
  ],
  "reasons": [
+  "MNM",
   "X86 ping fail",
   "X86 uart connect fail",
   "XL100",
@@ -4009,7 +4011,6 @@
   "x86 uart",
   "待換cmdk",
   "少x86 to cmdk的eth",
-  "MNM",
   "TEMPS",
   "cmdk待更換",
   "Get RPi Version Fail.",
@@ -11350,7 +11351,8 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R12",
-   "dut": 6
+   "dut": 6,
+   "note": "這個要換riser"
   },
   {
    "id": "omxpk655x54fzr",
