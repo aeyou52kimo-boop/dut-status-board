@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:14:06+08:00",
+ "updatedAt": "2026-12-19T19:21:32+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -2107,10 +2107,7 @@
            "since": "2026-12-18T17:49:25+08:00"
           },
           {
-           "s": "FAIL",
-           "reason": "Get RPI version fail",
-           "ev": "omxst4k1sq6v6",
-           "since": "2026-12-18T17:50:01+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -11897,7 +11894,7 @@
    "type": "fail",
    "ts": "2026-12-18T17:50:01+08:00",
    "reason": "Get RPI version fail",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -11905,7 +11902,9 @@
    "line": "W3",
    "lineId": "W3",
    "rack": "R7",
-   "dut": 3
+   "dut": 3,
+   "closedAt": "2026-12-19T19:21:32+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxst4s7aryzk",
@@ -12540,6 +12539,21 @@
    "lineId": "W3",
    "rack": "R7",
    "dut": 1
+  },
+  {
+   "id": "omxubu3hhnj9dr",
+   "type": "resolve",
+   "ts": "2026-12-19T19:21:32+08:00",
+   "reason": "Get RPI version fail",
+   "ref": "omxst4k1sq6v6",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R7",
+   "dut": 3
   }
  ]
 }
