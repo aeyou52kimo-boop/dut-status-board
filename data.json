@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T19:39:44+08:00",
+ "updatedAt": "2026-12-19T19:41:11+08:00",
  "updatedBy": "",
  "floors": [
   {
@@ -3178,7 +3178,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "X86 ping fail",
+           "ev": "omxucjcv9ob5f",
+           "since": "2026-12-19T19:41:11+08:00"
           },
           {
            "s": "PASS"
@@ -3984,6 +3987,7 @@
   }
  ],
  "reasons": [
+  "X86 ping fail",
   "X86 uart connect fail",
   "XL100",
   "x86 ssd format fail",
@@ -4032,7 +4036,6 @@
   "VRV",
   "X86 error",
   "Env_check",
-  "X86 ping fail",
   "網路尚未處理",
   "MNL0",
   "MAC",
@@ -12638,6 +12641,21 @@
    "lineId": "W1",
    "rack": "R5",
    "dut": 2
+  },
+  {
+   "id": "omxucjcv9ob5f",
+   "type": "fail",
+   "ts": "2026-12-19T19:41:11+08:00",
+   "reason": "X86 ping fail",
+   "status": "open",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R9",
+   "dut": 5
   }
  ]
 }
