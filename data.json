@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-21T11:00:53+08:00",
+ "updatedAt": "2026-12-21T13:45:44+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3874,10 +3874,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "x86 ping fail,跟14-1交換樹梅派後x86就ping不到了",
-           "ev": "omxsswth8k2ei",
-           "since": "2026-12-18T17:44:00+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -11745,7 +11742,7 @@
    "type": "fail",
    "ts": "2026-12-18T17:44:00+08:00",
    "reason": "x86 ping fail,跟14-1交換樹梅派後x86就ping不到了",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
@@ -11753,7 +11750,9 @@
    "line": "W2",
    "lineId": "W2",
    "rack": "R14",
-   "dut": 5
+   "dut": 5,
+   "closedAt": "2026-12-21T13:45:44+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omxst0ezkx7m4r",
@@ -12793,6 +12792,21 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R9",
+   "dut": 5
+  },
+  {
+   "id": "omxwupyxff55dr",
+   "type": "resolve",
+   "ts": "2026-12-21T13:45:44+08:00",
+   "reason": "x86 ping fail,跟14-1交換樹梅派後x86就ping不到了",
+   "ref": "omxsswth8k2ei",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R14",
    "dut": 5
   }
  ]
