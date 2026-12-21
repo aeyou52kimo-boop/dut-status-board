@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-21T13:48:39+08:00",
+ "updatedAt": "2026-12-21T14:00:21+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3859,7 +3859,7 @@
          "cells": [
           {
            "s": "FAIL",
-           "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,SD卡,CMDK,x86 power cable,PSU,\n有發現好的x86換上去後都會讓x86壞掉(變成讀不到DDR的嘟嘟叫)",
+           "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,SD卡,CMDK,x86 power cable,PSU,",
            "reason": "x86 ping fail",
            "ev": "omxwutphztdxl",
            "since": "2026-12-21T13:48:39+08:00"
@@ -12820,7 +12820,7 @@
    "status": "open",
    "by": "peimin",
    "shift": "D",
-   "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,SD卡,CMDK,x86 power cable,PSU,\n有發現好的x86換上去後都會讓x86壞掉(變成讀不到DDR的嘟嘟叫)",
+   "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,SD卡,CMDK,x86 power cable,PSU,",
    "floor": "3F",
    "zone": "Zone3-3",
    "line": "W2",
