@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-21T15:00:21+08:00",
+ "updatedAt": "2026-12-21T16:26:16+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2174,7 +2174,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "切手動，待pe驗證",
+           "ev": "omxx0gf18fr3y",
+           "since": "2026-12-21T16:26:16+08:00"
           },
           {
            "s": "PASS"
@@ -3963,6 +3966,7 @@
   }
  ],
  "reasons": [
+  "切手動，待pe驗證",
   "x86 ping fail",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
   "Temp vr",
@@ -12842,6 +12846,21 @@
    "lineId": "W2",
    "rack": "R14",
    "dut": 1
+  },
+  {
+   "id": "omxx0gf18fr3y",
+   "type": "fail",
+   "ts": "2026-12-21T16:26:16+08:00",
+   "reason": "切手動，待pe驗證",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W3",
+   "lineId": "W3",
+   "rack": "R9",
+   "dut": 6
   }
  ]
 }
