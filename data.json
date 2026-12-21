@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-21T14:00:21+08:00",
+ "updatedAt": "2026-12-21T15:00:21+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3858,11 +3858,8 @@
          "name": "R14",
          "cells": [
           {
-           "s": "FAIL",
-           "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,SD卡,CMDK,x86 power cable,PSU,",
-           "reason": "x86 ping fail",
-           "ev": "omxwutphztdxl",
-           "since": "2026-12-21T13:48:39+08:00"
+           "s": "PASS",
+           "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,SD卡,CMDK,x86 power cable,PSU,"
           },
           {
            "s": "PASS"
@@ -12817,7 +12814,25 @@
    "type": "fail",
    "ts": "2026-12-21T13:48:39+08:00",
    "reason": "x86 ping fail",
-   "status": "open",
+   "status": "closed",
+   "by": "peimin",
+   "shift": "D",
+   "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,SD卡,CMDK,x86 power cable,PSU,",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W2",
+   "lineId": "W2",
+   "rack": "R14",
+   "dut": 1,
+   "closedAt": "2026-12-21T15:00:21+08:00",
+   "closedBy": "peimin"
+  },
+  {
+   "id": "omxwxdxd1jstcr",
+   "type": "resolve",
+   "ts": "2026-12-21T15:00:21+08:00",
+   "reason": "x86 ping fail",
+   "ref": "omxwutphztdxl",
    "by": "peimin",
    "shift": "D",
    "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,SD卡,CMDK,x86 power cable,PSU,",
