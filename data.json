@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-21T10:08:31+08:00",
+ "updatedAt": "2026-12-21T11:00:53+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3859,7 +3859,7 @@
          "cells": [
           {
            "s": "FAIL",
-           "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,CMDK,把x86 power cable 換掉看看",
+           "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,CMDK,x86 power cable,PSU",
            "reason": "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
            "ev": "omxsoawy6igjq",
            "since": "2026-12-18T15:35:00+08:00"
@@ -3969,10 +3969,10 @@
   }
  ],
  "reasons": [
+  "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
   "Temp vr",
   "I2C",
   "X86 uart connect fail",
-  "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
   "CMDK I2C",
   "MNM",
   "X86 ping fail",
@@ -11668,7 +11668,7 @@
    "status": "open",
    "by": "peimin",
    "shift": "D",
-   "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,CMDK,把x86 power cable 換掉看看",
+   "note": "已換x86,uart cable,PCIE,x86 to cmdk eth,樹莓派,CMDK,x86 power cable,PSU",
    "floor": "3F",
    "zone": "Zone3-3",
    "line": "W2",
