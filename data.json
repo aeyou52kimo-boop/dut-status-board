@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-22T11:30:02+08:00",
+ "updatedAt": "2026-12-22T14:29:42+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2812,7 +2812,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "流量剩1.x 勿開（12/23 bojay會維修）",
+           "ev": "omxybqcq7rwgt",
+           "since": "2026-12-22T14:29:42+08:00"
           },
           {
            "s": "PASS"
@@ -3973,6 +3976,7 @@
   }
  ],
  "reasons": [
+  "流量剩1.x 勿開（12/23 bojay會維修）",
   "CCD十字要換",
   "MNL0",
   "切手動，待pe驗證",
@@ -12918,6 +12922,21 @@
    "lineId": "W2",
    "rack": "R15",
    "dut": 1
+  },
+  {
+   "id": "omxybqcq7rwgt",
+   "type": "fail",
+   "ts": "2026-12-22T14:29:42+08:00",
+   "reason": "流量剩1.x 勿開（12/23 bojay會維修）",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R12",
+   "dut": 5
   }
  ]
 }
