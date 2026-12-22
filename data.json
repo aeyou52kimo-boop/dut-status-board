@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-21T16:26:47+08:00",
+ "updatedAt": "2026-12-22T11:25:23+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2650,7 +2650,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "note": "12/22 10:00 已換DDR",
+           "reason": "MNL0",
+           "ev": "omxy55b8d0jtc",
+           "since": "2026-12-22T11:25:23+08:00"
           },
           {
            "s": "PASS"
@@ -3966,6 +3970,7 @@
   }
  ],
  "reasons": [
+  "MNL0",
   "切手動，待pe驗證",
   "x86 ping fail",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
@@ -4018,7 +4023,6 @@
   "X86 error",
   "Env_check",
   "網路尚未處理",
-  "MNL0",
   "MAC",
   "XSD",
   "待換載盤",
@@ -12879,6 +12883,22 @@
    "lineId": "W1",
    "rack": "R12",
    "dut": 6
+  },
+  {
+   "id": "omxy55b8d0jtc",
+   "type": "fail",
+   "ts": "2026-12-22T11:25:23+08:00",
+   "reason": "MNL0",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "note": "12/22 10:00 已換DDR",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R7",
+   "dut": 4
   }
  ]
 }
