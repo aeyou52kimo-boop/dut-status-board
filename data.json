@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-22T14:58:48+08:00",
+ "updatedAt": "2026-12-22T14:58:57+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3260,11 +3260,8 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "note": "這個要換riser",
-           "reason": "切手動，待pe驗證",
-           "ev": "omxx0h2fd15d1",
-           "since": "2026-12-21T16:26:47+08:00"
+           "s": "PASS",
+           "note": "這個要換riser"
           },
           {
            "s": "PASS"
@@ -12880,7 +12877,7 @@
    "type": "fail",
    "ts": "2026-12-21T16:26:47+08:00",
    "reason": "切手動，待pe驗證",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "note": "這個要換riser",
@@ -12889,7 +12886,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R12",
-   "dut": 6
+   "dut": 6,
+   "closedAt": "2026-12-22T14:58:57+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omxy55b8d0jtc",
@@ -12950,6 +12949,22 @@
    "line": "W3",
    "lineId": "W3",
    "rack": "R9",
+   "dut": 6
+  },
+  {
+   "id": "omxycryx29ce3r",
+   "type": "resolve",
+   "ts": "2026-12-22T14:58:57+08:00",
+   "reason": "切手動，待pe驗證",
+   "ref": "omxx0h2fd15d1",
+   "by": "peimin",
+   "shift": "D",
+   "note": "這個要換riser",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R12",
    "dut": 6
   }
  ]
