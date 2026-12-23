@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-22T14:58:57+08:00",
+ "updatedAt": "2026-12-23T10:18:19+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2913,10 +2913,7 @@
            "s": "PASS"
           },
           {
-           "s": "FAIL",
-           "reason": "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
-           "ev": "omx5keiic2w3i",
-           "since": "2026-12-02T11:27:07+08:00"
+           "s": "PASS"
           }
          ]
         },
@@ -7440,7 +7437,7 @@
    "type": "fail",
    "ts": "2026-12-02T11:27:07+08:00",
    "reason": "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
-   "status": "open",
+   "status": "closed",
    "by": "peimin",
    "shift": "D",
    "floor": "3F",
@@ -7448,7 +7445,9 @@
    "line": "W4",
    "lineId": "W4",
    "rack": "R15",
-   "dut": 8
+   "dut": 8,
+   "closedAt": "2026-12-23T10:18:19+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx5kr4cqr4rur",
@@ -12966,6 +12965,21 @@
    "lineId": "W1",
    "rack": "R12",
    "dut": 6
+  },
+  {
+   "id": "omxzi6xl8u12lr",
+   "type": "resolve",
+   "ts": "2026-12-23T10:18:19+08:00",
+   "reason": "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
+   "ref": "omx5keiic2w3i",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R15",
+   "dut": 8
   }
  ]
 }
