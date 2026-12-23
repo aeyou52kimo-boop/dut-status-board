@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-23T16:41:14+08:00",
+ "updatedAt": "2026-12-23T16:41:54+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3296,7 +3296,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "已換cmdk，待驗證XL100小工具",
+           "ev": "omxzvw83kbtl4",
+           "since": "2026-12-23T16:41:54+08:00"
           }
          ]
         },
@@ -3967,6 +3970,7 @@
   }
  ],
  "reasons": [
+  "已換cmdk，待驗證XL100小工具",
   "XL100，已換cmdk",
   "cmdk已更換，待驗證XL100小工具",
   "流量剩1.x 勿開（12/23 bojay會維修）",
@@ -13016,6 +13020,21 @@
    "lineId": "W1",
    "rack": "R9",
    "dut": 7
+  },
+  {
+   "id": "omxzvw83kbtl4",
+   "type": "fail",
+   "ts": "2026-12-23T16:41:54+08:00",
+   "reason": "已換cmdk，待驗證XL100小工具",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R13",
+   "dut": 8
   }
  ]
 }
