@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-23T10:18:19+08:00",
+ "updatedAt": "2026-12-23T16:40:29+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3273,9 +3273,9 @@
          "cells": [
           {
            "s": "FAIL",
-           "reason": "cmdk待更換",
-           "ev": "omx376rt1y9ho",
-           "since": "2026-11-30T19:41:39+08:00"
+           "reason": "cmdk已更換，待驗證XL100小工具",
+           "ev": "omxzvuegshh5i",
+           "since": "2026-12-23T16:40:29+08:00"
           },
           {
            "s": "PASS"
@@ -3967,6 +3967,7 @@
   }
  ],
  "reasons": [
+  "cmdk已更換，待驗證XL100小工具",
   "流量剩1.x 勿開（12/23 bojay會維修）",
   "CCD十字要換",
   "MNL0",
@@ -6648,7 +6649,7 @@
    "type": "fail",
    "ts": "2026-11-30T19:41:39+08:00",
    "reason": "cmdk待更換",
-   "status": "open",
+   "status": "closed",
    "by": "yuxiang",
    "shift": "D",
    "floor": "3F",
@@ -6656,7 +6657,9 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R13",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-23T16:40:29+08:00",
+   "closedBy": "peimin"
   },
   {
    "id": "omx377rx9xvnk",
@@ -12980,6 +12983,21 @@
    "lineId": "W4",
    "rack": "R15",
    "dut": 8
+  },
+  {
+   "id": "omxzvuegshh5i",
+   "type": "fail",
+   "ts": "2026-12-23T16:40:29+08:00",
+   "reason": "cmdk已更換，待驗證XL100小工具",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R13",
+   "dut": 1
   }
  ]
 }
