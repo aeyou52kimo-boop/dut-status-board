@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-24T15:19:50+08:00",
+ "updatedAt": "2026-12-24T16:55:04+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3249,7 +3249,10 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "待bojay換料",
+           "ev": "omy1bt00jaq47",
+           "since": "2026-12-24T16:55:04+08:00"
           },
           {
            "s": "PASS"
@@ -3968,6 +3971,7 @@
   }
  ],
  "reasons": [
+  "待bojay換料",
   "XL100",
   "已換cmdk，待驗證XL100小工具",
   "XL100，已換cmdk",
@@ -13115,6 +13119,21 @@
    "lineId": "W4",
    "rack": "R2",
    "dut": 6
+  },
+  {
+   "id": "omy1bt00jaq47",
+   "type": "fail",
+   "ts": "2026-12-24T16:55:04+08:00",
+   "reason": "待bojay換料",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R12",
+   "dut": 3
   }
  ]
 }
