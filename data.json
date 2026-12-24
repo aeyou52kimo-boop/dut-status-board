@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-24T16:55:04+08:00",
+ "updatedAt": "2026-12-24T16:55:13+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -3265,7 +3265,10 @@
            "note": "這個要換riser"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "reason": "待bojay換料",
+           "ev": "omy1bt7am7krj",
+           "since": "2026-12-24T16:55:13+08:00"
           },
           {
            "s": "PASS"
@@ -13134,6 +13137,21 @@
    "lineId": "W1",
    "rack": "R12",
    "dut": 3
+  },
+  {
+   "id": "omy1bt7am7krj",
+   "type": "fail",
+   "ts": "2026-12-24T16:55:13+08:00",
+   "reason": "待bojay換料",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W1",
+   "lineId": "W1",
+   "rack": "R12",
+   "dut": 7
   }
  ]
 }
