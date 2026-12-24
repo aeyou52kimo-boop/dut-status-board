@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-24T16:55:13+08:00",
+ "updatedAt": "2026-12-24T17:26:09+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2505,7 +2505,7 @@
           },
           {
            "s": "FAIL",
-           "note": "已換riser,pcie,cmdk,",
+           "note": "已換riser,pcie,cmdk,type c轉usb線,x86,,x86 to cmdk的eth",
            "reason": "XL100",
            "ev": "omy18eiyy4dpf",
            "since": "2026-12-24T15:19:50+08:00"
@@ -3974,8 +3974,8 @@
   }
  ],
  "reasons": [
-  "待bojay換料",
   "XL100",
+  "待bojay換料",
   "已換cmdk，待驗證XL100小工具",
   "XL100，已換cmdk",
   "cmdk已更換，待驗證XL100小工具",
@@ -13115,7 +13115,7 @@
    "status": "open",
    "by": "peimin",
    "shift": "D",
-   "note": "已換riser,pcie,cmdk,",
+   "note": "已換riser,pcie,cmdk,type c轉usb線,x86,,x86 to cmdk的eth",
    "floor": "3F",
    "zone": "Zone3-3",
    "line": "W4",
