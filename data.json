@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-24T15:14:15+08:00",
+ "updatedAt": "2026-12-24T15:19:50+08:00",
  "updatedBy": "peimin",
  "floors": [
   {
@@ -2504,7 +2504,11 @@
            "s": "PASS"
           },
           {
-           "s": "PASS"
+           "s": "FAIL",
+           "note": "已換riser,pcie,cmdk,",
+           "reason": "XL100",
+           "ev": "omy18eiyy4dpf",
+           "since": "2026-12-24T15:19:50+08:00"
           },
           {
            "s": "PASS"
@@ -3964,6 +3968,7 @@
   }
  ],
  "reasons": [
+  "XL100",
   "已換cmdk，待驗證XL100小工具",
   "XL100，已換cmdk",
   "cmdk已更換，待驗證XL100小工具",
@@ -3979,7 +3984,6 @@
   "CMDK I2C",
   "MNM",
   "X86 ping fail",
-  "XL100",
   "x86 ssd format fail",
   "L100",
   "HBM03",
@@ -13095,6 +13099,22 @@
    "lineId": "W1",
    "rack": "R13",
    "dut": 8
+  },
+  {
+   "id": "omy18eiyy4dpf",
+   "type": "fail",
+   "ts": "2026-12-24T15:19:50+08:00",
+   "reason": "XL100",
+   "status": "open",
+   "by": "peimin",
+   "shift": "D",
+   "note": "已換riser,pcie,cmdk,",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R2",
+   "dut": 6
   }
  ]
 }
