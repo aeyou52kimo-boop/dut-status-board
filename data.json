@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-26T08:36:40+08:00",
- "updatedBy": "",
+ "updatedAt": "2026-12-28T05:45:01+08:00",
+ "updatedBy": "方成泓",
  "floors": [
   {
    "id": "3F",
@@ -2802,6 +2802,7 @@
           },
           {
            "s": "FAIL",
+           "note": "調整下壓深度從69變成71並更換Thermal pad再觀察測試結果",
            "reason": "Temp vr",
            "ev": "omxwl8kpwvz1f",
            "since": "2026-12-21T09:20:16+08:00"
@@ -3971,6 +3972,7 @@
   }
  ],
  "reasons": [
+  "Temp vr",
   "XL100",
   "待bojay換料",
   "已換cmdk，待驗證XL100小工具",
@@ -3982,7 +3984,6 @@
   "切手動，待pe驗證",
   "x86 ping fail",
   "x86 ping fail已換x86,DDR,CMDK,uart cable,x86 4pin power cable,pcie cable,x86 to cmdk eth,",
-  "Temp vr",
   "I2C",
   "X86 uart connect fail",
   "CMDK I2C",
@@ -12802,7 +12803,8 @@
    "line": "W4",
    "lineId": "W4",
    "rack": "R12",
-   "dut": 2
+   "dut": 2,
+   "note": "調整下壓深度從69變成71並更換Thermal pad再觀察測試結果"
   },
   {
    "id": "omxwmym3ggilrr",
