@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-28T05:45:01+08:00",
- "updatedBy": "方成泓",
+ "updatedAt": "2026-12-28T14:54:00+08:00",
+ "updatedBy": "",
  "floors": [
   {
    "id": "3F",
@@ -2456,10 +2456,7 @@
          "name": "R1",
          "cells": [
           {
-           "s": "FAIL",
-           "reason": "CCD十字拍不過",
-           "ev": "omxstekpg6q4y",
-           "since": "2026-12-18T17:57:49+08:00"
+           "s": "PASS"
           },
           {
            "s": "PASS"
@@ -12216,7 +12213,7 @@
    "type": "fail",
    "ts": "2026-12-18T17:57:49+08:00",
    "reason": "CCD十字拍不過",
-   "status": "open",
+   "status": "closed",
    "by": "",
    "shift": "D",
    "floor": "3F",
@@ -12224,7 +12221,9 @@
    "line": "W4",
    "lineId": "W4",
    "rack": "R1",
-   "dut": 1
+   "dut": 1,
+   "closedAt": "2026-12-28T14:54:00+08:00",
+   "closedBy": ""
   },
   {
    "id": "omxstf8pxaa7h",
@@ -13167,6 +13166,21 @@
    "line": "W1",
    "lineId": "W1",
    "rack": "R3",
+   "dut": 1
+  },
+  {
+   "id": "omy6x8pyr5amqr",
+   "type": "resolve",
+   "ts": "2026-12-28T14:54:00+08:00",
+   "reason": "CCD十字拍不過",
+   "ref": "omxstekpg6q4y",
+   "by": "",
+   "shift": "D",
+   "floor": "3F",
+   "zone": "Zone3-3",
+   "line": "W4",
+   "lineId": "W4",
+   "rack": "R1",
    "dut": 1
   }
  ]
